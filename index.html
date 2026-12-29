@@ -3881,7 +3881,8 @@
       .ctm .ok { border: 1.5px dashed var(--mute); }
       .ctm .lk svg { opacity: 0.4; }
       .ctm .sel { outline: 2.5px solid var(--accent); outline-offset: 1px; }
-      .stg .pz { position: absolute; left: 4px; bottom: 4px; width: 9px; height: 9px; border-radius: 3px; background: #fff; border: 1.5px solid var(--card); }
+      .stg .pz { position: absolute; right: 4px; bottom: 4px; width: 9px; height: 9px; border-radius: 3px; background: #fff; border: 1.5px solid var(--card); }
+      .stg.w6 .pz { right: 2px; bottom: 3px; width: 7px; height: 7px; }
       .stg .pz.r4 { background: #b06be0; } .stg .pz.r5 { background: #e9b750; } .stg .pz.r3 { background: #5aa0e6; }
       .lkh2 { font-style: normal; color: #ef8f80; margin-left: 4px; font-size: 11px; letter-spacing: 1px; }
       .stal { display: grid; gap: 6px; margin-top: 8px; }
@@ -18008,7 +18009,9 @@ function Kf(e, t) {
           : l
             ? '<b>' +
               (l - i) +
-              ' more visitors for ' +
+              ' more visitor' +
+              (l - i === 1 ? '' : 's') +
+              ' for ' +
               (r ? 'another star' : 'a star') +
               '</b><p>Tap a building, then the plot to swap it with. The best spots aren’t always one swap away.</p>'
             : '<b>All three stars</b><p>This street’s as good as it needs to be.</p>') +
@@ -31430,7 +31433,7 @@ function Kx() {
   ];
   const t = (e) => yk || vk === e;
   let s =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 28 C · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 29 A · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Qm()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
