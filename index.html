@@ -16727,7 +16727,7 @@ const $h = 20,
       p: 630,
       a: 2e12,
       r: 1.94,
-      s: [116, 173, 204],
+      s: [116, 164, 185],
     },
     {
       n: 'Old Harbour',
@@ -16745,7 +16745,7 @@ const $h = 20,
       p: 1e3,
       a: 25e11,
       r: 2.02,
-      s: [90, 117, 135],
+      s: [90, 110, 124],
     },
     {
       n: 'Theatre Row',
@@ -16763,7 +16763,7 @@ const $h = 20,
       p: 1600,
       a: 59e11,
       r: 1.82,
-      s: [121, 148, 158],
+      s: [121, 131, 147],
     },
     {
       n: 'Canal Street',
@@ -16782,7 +16782,7 @@ const $h = 20,
       p: 3300,
       a: 31e11,
       r: 1.88,
-      s: [92, 119, 131],
+      s: [92, 108, 121],
     },
     {
       n: 'Long Acre',
@@ -16800,7 +16800,7 @@ const $h = 20,
       p: 5400,
       a: 11e12,
       r: 2.02,
-      s: [108, 134, 143],
+      s: [108, 118, 133],
     },
     {
       n: 'Market Cross',
@@ -16818,7 +16818,7 @@ const $h = 20,
       p: 8700,
       a: 31e12,
       r: 1.88,
-      s: [136, 182, 199],
+      s: [136, 162, 182],
     },
     {
       n: 'The Wharf',
@@ -16836,7 +16836,7 @@ const $h = 20,
       p: 14e3,
       a: 72e11,
       r: 2.02,
-      s: [83, 109, 119],
+      s: [83, 99, 111],
     },
     {
       n: 'King’s Parade',
@@ -16854,7 +16854,7 @@ const $h = 20,
       p: 23e3,
       a: 25e12,
       r: 2.2,
-      s: [108, 150, 165],
+      s: [108, 133, 150],
     },
     {
       n: 'Lantern Hill',
@@ -16873,7 +16873,7 @@ const $h = 20,
       p: 37e3,
       a: 15e12,
       r: 2.2,
-      s: [87, 112, 119],
+      s: [87, 100, 112],
     },
     {
       n: 'Cathedral Close',
@@ -16891,7 +16891,7 @@ const $h = 20,
       p: 59e3,
       a: 3e13,
       r: 1.94,
-      s: [118, 160, 180],
+      s: [118, 150, 169],
     },
     {
       n: 'The Old Town',
@@ -16910,7 +16910,7 @@ const $h = 20,
       p: 96e3,
       a: 35e12,
       r: 1.88,
-      s: [106, 144, 172],
+      s: [106, 138, 155],
     },
     {
       n: 'Hammer Street',
@@ -16929,7 +16929,7 @@ const $h = 20,
       p: 15e4,
       a: 51e12,
       r: 1.66,
-      s: [124, 156, 169],
+      s: [124, 140, 158],
     },
   ];
 
@@ -17349,6 +17349,23 @@ function Uu() {
   }
   let t = 0;
   e.dn.forEach((e) => e && (e.o == null && (e.o = t), t++));
+  if (!e.s2) {
+    e.s2 = 1;
+    let t = 0;
+    e.dn.forEach((e, s) => {
+      if (!e || !e.b || !e.b.length) {
+        return;
+      }
+      const n = qf(s, nu(su(s, e.b)));
+      if (n > e.s) {
+        ((t += n - e.s), (e.s = n));
+      }
+    });
+    if (t) {
+      l('toast').textContent =
+        'Star targets are lower now. Your finished streets earned ' + Rw(t, 'more star', 'more stars') + '.';
+    }
+  }
   if (e.o == null) {
     e.o = t;
   }
@@ -31433,7 +31450,7 @@ function Kx() {
   ];
   const t = (e) => yk || vk === e;
   let s =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 29 A · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 29 B · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Qm()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
