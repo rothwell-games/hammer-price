@@ -18452,25 +18452,31 @@ function vp(e) {
     n = 0;
   e.forEach((e) => ju(e, () => t.ow.filter(Boolean).length < su(e).P.length && (s = Math.min(s, $f()))));
   if (ap()) {
-    s = 2 * kf(t.ds.D.length - 1);
+    s = 0;
   } else if (s === Infinity) {
     s = Qf[Math.min($h - 1, pu() + e.length)];
   }
-  const o = (e) => e <= t.g && e <= mp * s;
+  const o = (e) => e <= t.g && e <= (ap() ? 0.1 * t.g : mp * s);
   for (; n < 60; n++) {
     const e = np(),
       s = cu
-        .map((t) => ({
-          k: t[0],
-          c: op(t),
-          p: op(t) / Math.max(1e-9, e * (tp(t[0], 1) / tp(t[0]) - 1)),
-        }))
+        .map((s) => {
+          const n = ap() && s[0] === 'go' ? 10 - ((t.u.go || 0) % 10) : 1,
+            o = op(s),
+            a = (o * (Math.pow(s[4], n) - 1)) / (s[4] - 1);
+          return {
+            k: s[0],
+            c: n > 1 ? a : o,
+            p: a / Math.max(1e-9, e * (tp(s[0], n) / tp(s[0]) - 1)),
+            one: o,
+          };
+        })
         .filter((e) => o(e.c) && e.p <= gp)
         .sort((e, t) => e.p - t.p)[0];
     if (!s) {
       break;
     }
-    t.g -= s.c;
+    t.g -= s.one;
     t.u[s.k]++;
   }
   const a = sp() * Ou;
@@ -32402,7 +32408,7 @@ function DM() {
   ];
   const t = (e) => dx || cx === e;
   let s =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 30 A · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 30 B · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Yg()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
