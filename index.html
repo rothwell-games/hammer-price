@@ -4438,7 +4438,7 @@ const N = {
   ],
 };
 
-const P = [
+const B = [
   'Bristol',
   'Leiden',
   'Lyon',
@@ -4465,7 +4465,7 @@ const P = [
   'Porto',
 ];
 
-const B = (t) => Math.round(t * 10) / 10;
+const P = (t) => Math.round(t * 10) / 10;
 
 const j = {
   a: [
@@ -4499,7 +4499,7 @@ function W() {
     return;
   }
   const t = 2.5 + 2 * Math.random();
-  if (Math.random() >= ((Ky() / Math.pow(1.2, v('hey')) / Tl()) * (c.ow && c.ow.mu ? dl() : 1)) / (t * In)) {
+  if (Math.random() >= ((Jy() / Math.pow(1.2, v('hey')) / Tl()) * (c.ow && c.ow.mu ? dl() : 1)) / (t * In)) {
     return;
   }
   const e = [];
@@ -4517,18 +4517,18 @@ function W() {
   c.tr = {
     v: n[0],
     x: Y(n[0]),
-    z: B(t * 100) / 100,
+    z: P(t * 100) / 100,
     nm: n[1],
     p: Hn(t),
-    res: Math.round((Kn * t * Qn()) / 1e3) * 1e3,
+    res: Math.round((Jn * t * Qn()) / 1e3) * 1e3,
     m: 1 + (I - 1) * Math.pow(Math.random(), 2),
     mx: I,
     who: D[Math.floor(Math.random() * D.length)],
   };
-  PM(true);
+  BM(true);
 }
 
-const V = (t) => (t.res > 0 ? t.res : (t.res = Math.round((Kn * (t.z || 3.5)) / 1e3) * 1e3));
+const V = (t) => (t.res > 0 ? t.res : (t.res = Math.round((Jn * (t.z || 3.5)) / 1e3) * 1e3));
 
 function z(t) {
   const e = c.tr;
@@ -4581,7 +4581,7 @@ function z(t) {
       '×. You paid nothing. It is on loan there now, and it may be a long while before another is listed.</p></section>';
   }
   l('recap').innerHTML = n;
-  PM(true);
+  BM(true);
   mM();
   window.scrollTo(0, 0);
 }
@@ -4698,8 +4698,8 @@ function _() {
 
 const X = () => 4 + C.filter((t) => c.st.won >= t).length + w('xsl');
 
-const J = (t) => c.inv.find((e) => e.i === t),
-  K = () => c.eq.map(J).filter(Boolean),
+const K = (t) => c.inv.find((e) => e.i === t),
+  J = () => c.eq.map(K).filter(Boolean),
   Q = (t) => c.eq.indexOf(t) >= 0;
 
 function $() {
@@ -4756,7 +4756,7 @@ function rt() {
       e: 0,
       s: 0,
     };
-    K().forEach((t) => it(Z, t, 1));
+    J().forEach((t) => it(Z, t, 1));
   }
   return Z;
 }
@@ -4765,7 +4765,7 @@ const lt = (t, e) => 1 + a[t] * (rt()[t] + (e || 0));
 
 const ct = () => {
   const t = rt();
-  return B(t.a + t.b + t.q + t.e + t.s);
+  return P(t.a + t.b + t.q + t.e + t.s);
 };
 
 const ht = (t) =>
@@ -4935,9 +4935,9 @@ function At(t, e) {
 const Nt = (t) =>
     'ƒ' +
     (!(t > 0) ? '0' : t < 10 ? t.toFixed(2) : t < 100 ? t.toFixed(1) : t < 1e6 ? vt(Math.floor(t)) : Et(t)),
-  Pt = (t) => (t < te ? Nt(Math.pow(10, t)) : 'ƒ' + At(t));
+  Bt = (t) => (t < te ? Nt(Math.pow(10, t)) : 'ƒ' + At(t));
 
-const Bt = {
+const Pt = {
   a: {
     t: 'Workshop',
     ups: [
@@ -5196,8 +5196,8 @@ const Bt = {
 
 const jt = {};
 
-Object.keys(Bt).forEach((t) =>
-  Bt[t].ups.forEach((e) => {
+Object.keys(Pt).forEach((t) =>
+  Pt[t].ups.forEach((e) => {
     jt[e[0]] = {
       id: e[0],
       g: t,
@@ -5507,11 +5507,11 @@ const zt = Math.log10,
   }),
   _t = (t) => (typeof t === 'number' ? zt(t) : t.l),
   Xt = (t) => (t > 18 ? t : zt(1 + Gt(t))),
-  Jt = (t, e) => {
+  Kt = (t, e) => {
     const n = Math.max(t, e);
     return n + Xt(Math.min(t, e) - n);
   },
-  Kt = (t) => t.reduce((t, e) => t + _t(e[1]), 0),
+  Jt = (t) => t.reduce((t, e) => t + _t(e[1]), 0),
   Qt = (t) => Gt(Math.min(300, t)),
   $t = -30,
   Zt = (t, e) =>
@@ -5545,7 +5545,7 @@ const te = 290,
         oe(zt(c.D));
       }
     } else {
-      oe(Jt(ne(), t + zt(e)));
+      oe(Kt(ne(), t + zt(e)));
     }
   },
   re = (t) => {
@@ -5578,7 +5578,7 @@ const ce = () => [
   ['legacy', Ut(2, w('lga'))],
 ];
 
-const he = () => Kt(ce());
+const he = () => Jt(ce());
 
 const de = () =>
     zt(0.02 * (1 + g('r'))) + g('r') * zt(Yt) + ((g('brm') + g('blv')) / 4 + g('bto') / 2) * zt(1.5),
@@ -5595,7 +5595,7 @@ const fe = () => [
   ['legacy', Ut(2, w('lgb'))],
 ];
 
-const pe = () => Kt(fe());
+const pe = () => Jt(fe());
 
 const be = 0.003,
   me = 0.35,
@@ -5623,7 +5623,7 @@ const ke = () => [
   ['legacy', Ut(2, w('lgq'))],
 ];
 
-const xe = () => Kt(ke());
+const xe = () => Jt(ke());
 
 const Me = () => Math.max(0, c.qL + zt(0.5 + 0.02 * g('ere')));
 
@@ -5641,9 +5641,9 @@ const Te = 0.12,
 const Ee = (t) => zt(Se) + qe * Math.max(-9, t),
   Ae = (t) => (t < 6 ? Et(Gt(t)) : At(t)),
   Ne = () => (1 + 0.02 * w('lge')) * Math.pow(5, v('htm')),
-  Pe = () => Ee(c.eL) + zt(Ne()),
-  Be = () => (1 + 0.05 * g('eca')) * (1 + 0.01 * g('erf') * X()),
-  je = () => c.qL + zt(Be()),
+  Be = () => Ee(c.eL) + zt(Ne()),
+  Pe = () => (1 + 0.05 * g('eca')) * (1 + 0.01 * g('erf') * X()),
+  je = () => c.qL + zt(Pe()),
   Oe = () => c.qL >= 1 && je() > c.eL + 1e-9,
   He = () => (Oe() ? ee(Ee(je()), Ee(c.eL)) + zt(Ne()) : -Infinity);
 
@@ -5668,13 +5668,13 @@ const ze = () => [
 
 const Ge = 0.003,
   Ue = 500,
-  _e = () => Kt(ze()),
+  _e = () => Jt(ze()),
   Xe = () => {
     const t = _e();
-    return t + ge(Je() - zt(Ge) - t);
+    return t + ge(Ke() - zt(Ge) - t);
   },
-  Je = () => zt(0.002 * (1 + g('hs'))) + g('hs') * zt(Yt) + ((g('sbe') + g('sdr')) / 2) * zt(1.5),
-  Ke = () => Gt(Math.min(300, Je())),
+  Ke = () => zt(0.002 * (1 + g('hs'))) + g('hs') * zt(Yt) + ((g('sbe') + g('sdr')) / 2) * zt(1.5),
+  Je = () => Gt(Math.min(300, Ke())),
   Qe = () => 0.05 + 0.005 * g('spr'),
   $e = () => 10 + g('srp') + 5 * w('gst'),
   Ze = () => 1 + Qe() * Math.min(c.streak, $e()),
@@ -5709,7 +5709,7 @@ const rn = () => ({
     6 * ((c.ow && c.ow.ne && c.ow.ne.beat) || 0);
 
 function hn() {
-  return cn(rn(), rt(), Pe());
+  return cn(rn(), rt(), Be());
 }
 
 function dn() {
@@ -5811,7 +5811,7 @@ function vn(t) {
     c.st.recX = c.DX;
   }
   if (bn('q') && t > 0) {
-    c.qL = Jt(c.qL, xe() + zt(t));
+    c.qL = Kt(c.qL, xe() + zt(t));
   }
   c.ft += 0.01 * g('aap') * t;
   c.ff += 0.01 * g('qaf') * t;
@@ -5834,7 +5834,7 @@ function vn(t) {
     if (c.hL > e) {
       c.hL = Math.max(n, c.hL - t / Ue / Math.LN10);
     } else {
-      const o = Gt(Math.min(300, Je() - e)) + Ge,
+      const o = Gt(Math.min(300, Ke() - e)) + Ge,
         s = Gt(Math.max(-300, Math.min(300, c.hL - n)));
       c.hL = Math.max($t, n + zt(Math.max(1e-300, 1 + (s - 1) * Math.exp(-o * t))));
     }
@@ -5900,7 +5900,7 @@ function An(t, e) {
   }
   if (n) {
     iT('coin');
-    PM(true);
+    BM(true);
     mM();
   }
   return n;
@@ -5913,7 +5913,7 @@ function Nn(t) {
   for (; o < 2e3; o++) {
     const o = t
       .filter((t) => bn(t))
-      .flatMap((t) => Bt[t].ups.map((t) => jt[t[0]]))
+      .flatMap((t) => Pt[t].ups.map((t) => jt[t[0]]))
       .filter((t) => Cn(t) && Gt(ne() - e) - Gt(Tn(t) - e) >= n - 1e-12)
       .sort((t, e) => Tn(t) - Tn(e))[0];
     if (!o) {
@@ -5925,21 +5925,21 @@ function Nn(t) {
   l('toast').textContent = o ? 'Bought ' + dk(o, 'upgrade') + '.' : 'Nothing you can buy yet.';
   if (o) {
     iT('coin');
-    PM(true);
+    BM(true);
     mM();
   }
 }
 
-const Pn = ['a', 'q', 'b', 's', 'e'],
-  Bn = (t) => Pn.indexOf(t) >= 0 && Pn.indexOf(t) < w('aut');
+const Bn = ['a', 'q', 'b', 's', 'e'],
+  Pn = (t) => Bn.indexOf(t) >= 0 && Bn.indexOf(t) < w('aut');
 
 function jn() {
-  Pn.forEach((t) => {
-    if (!Bn(t) || !c.auto[t] || !bn(t)) {
+  Bn.forEach((t) => {
+    if (!Pn(t) || !c.auto[t] || !bn(t)) {
       return;
     }
     for (let e = 0; e < 200; e++) {
-      const e = Bt[t].ups
+      const e = Pt[t].ups
         .map((t) => jt[t[0]])
         .filter((t) => Cn(t) && Tn(t) <= ne() + zt(Ln().abs))
         .sort((t, e) => Tn(t) - Tn(e))[0];
@@ -5953,8 +5953,8 @@ function jn() {
 }
 
 const On = () => (s.reduce((t, e) => t + e[1], 0) / s.length + 1.4) * (1 + y() / E) * S[4] * T,
-  Hn = (t) => B((t || 3.5) * On()),
-  Rn = () => B(5 * (1 + y() / E) * S[4] * T),
+  Hn = (t) => P((t || 3.5) * On()),
+  Rn = () => P(5 * (1 + y() / E) * S[4] * T),
   In = 660;
 
 function Fn() {
@@ -5967,7 +5967,7 @@ function Fn() {
         t = 1;
       }
     } else if (e.rf) {
-      const n = B(e.rf * Oa(e));
+      const n = P(e.rf * Oa(e));
       if (e.p < n) {
         e.p = n;
         t = 1;
@@ -6014,8 +6014,8 @@ const Un = 0.01;
 const _n = () => (Zn() >= 0.005 ? ' · +' + Math.round(100 * Zn()) + '% from your florins' : '');
 
 const Xn = [0, 1, 2, 3, 4].map((t) => (22 * S[t]) / M[t]),
-  Jn = 0.5,
-  Kn = 14e5,
+  Kn = 0.5,
+  Jn = 14e5,
   Qn = () => 1 + y() / E,
   $n = 15,
   Zn = () => Un * Math.max(0, Xt(se())),
@@ -6026,7 +6026,7 @@ const Xn = [0, 1, 2, 3, 4].map((t) => (22 * S[t]) / M[t]),
     Math.pow(Qn(), 1.2) *
     (1 + 0.1 * w('ldg')) *
     (1 + Zn()) *
-    Bi() *
+    Pi() *
     Qr() *
     (c.ow && c.ow.mu ? hl() : 1) *
     Math.pow(1.25, bl('broke') + (gl('d', 1) ? 1 : 0)) *
@@ -8591,15 +8591,15 @@ function yo(t, e, n, o) {
   );
 }
 
-const ko = () => (1 - Math.exp(-Ps())) * dn(),
+const ko = () => (1 - Math.exp(-Bs())) * dn(),
   xo = () => {
-    const t = Ps(),
+    const t = Bs(),
       e = c.sale.lot.V;
     if (!(t > 1e-12)) {
       return 0;
     }
     const n = c.sale.refU > 0 ? c.sale.refU : c.refU > 0 ? c.refU : t / e;
-    return t / (e * n * Jn);
+    return t / (e * n * Kn);
   };
 
 const Mo = 4;
@@ -8734,7 +8734,7 @@ const Ao = (t) =>
 
 const No = (t) => (t.rm === 'after' ? 1 : To(Ao(t), t.vi, t.k, t.rho));
 
-function Po(t, e) {
+function Bo(t, e) {
   if (t.rm !== 'after') {
     return e >= No(t);
   }
@@ -8742,7 +8742,7 @@ function Po(t, e) {
   return (1 - n) * Math.max(0, e - 0.5) + n * Math.max(0, e - Math.max(t.vi, 0.5)) >= t.k;
 }
 
-const Bo = 3,
+const Po = 3,
   jo = 2,
   Oo = (() => {
     let t = 0,
@@ -8765,9 +8765,9 @@ const Ho = (t) => (t <= 1 ? Math.pow(t, jo + 1) / (jo + 1) : 1 / (jo + 1) + (t -
     return Math.pow(t, jo) - (jo * Math.pow(t, jo + 1)) / (jo + 1);
   },
   Fo = (t, e, n) =>
-    Math.pow(t, Bo) -
-    (Bo * Math.pow(t, Bo + 1)) / (Bo + 1) -
-    Math.pow(t, Bo) * (Io(n) - Math.pow(e, jo) * (1 - e));
+    Math.pow(t, Po) -
+    (Po * Math.pow(t, Po + 1)) / (Po + 1) -
+    Math.pow(t, Po) * (Io(n) - Math.pow(e, jo) * (1 - e));
 
 function Do(t, e, n, o) {
   const s = ((1 - n) * (e - t)) / o + (t === 0 ? n : 0);
@@ -8871,7 +8871,7 @@ function zo(t) {
 function Go(t) {
   const e = ro(c.seed + t.n * 7919 + 131 * (t.j + 1) + c.st.prest * 104729),
     n = [];
-  for (let o = 0; o < (t.j === 0 ? Bo : jo); o++) {
+  for (let o = 0; o < (t.j === 0 ? Po : jo); o++) {
     n.push(lo(e()));
   }
   const o = t.r > 0 && !t.gone ? (t.j === 0 ? Ro(t.r) : t.r) : -1;
@@ -8904,7 +8904,7 @@ const _o = 6,
     return e >= 4 ? 7200 : e >= 3 ? 1200 : 150 + 90 * Math.random();
   };
 
-function Jo() {
+function Ko() {
   const t = c.sale,
     e = c.saleN,
     n = c.refU;
@@ -8923,8 +8923,8 @@ function Jo() {
   return o;
 }
 
-const Ko = 0.1,
-  Qo = (t) => Math.round(Ko * t.lot.V * t.u),
+const Jo = 0.1,
+  Qo = (t) => Math.round(Jo * t.lot.V * t.u),
   $o = () => c.board.concat(...Object.values(c.rb || {})).find((t) => t && t.held) || null,
   Zo = (t) => c.lb + ((t && t.held) || 0);
 
@@ -8936,7 +8936,7 @@ function ts() {
   t.held = Qo(t);
   t.left = ls(t);
   c.lb -= t.held;
-  PM(true);
+  BM(true);
   return true;
 }
 
@@ -8947,7 +8947,7 @@ function es() {
   }
   t.held = 0;
   t.ends = (c.bt || 0) + Math.max(60, t.left || 0);
-  PM(true);
+  BM(true);
   return true;
 }
 
@@ -8998,7 +8998,7 @@ function ss() {
 function as() {
   let t = 0;
   while (c.board.length + os().length < _o && t < _o) {
-    Jo();
+    Ko();
     t++;
   }
 }
@@ -9531,11 +9531,11 @@ function Ns(t) {
   return Es;
 }
 
-function Ps() {
+function Bs() {
   return Ns().g;
 }
 
-function Bs(t, e) {
+function Ps(t, e) {
   $();
   e = 0;
   const n = vs(),
@@ -9549,7 +9549,7 @@ function Bs(t, e) {
     o: null,
   };
   c.eq.forEach((r, l) => {
-    const c = r ? J(r) : null,
+    const c = r ? K(r) : null,
       h = Object.assign({}, o);
     if (c) {
       it(h, c, -1);
@@ -9757,7 +9757,7 @@ function Xs(t) {
   }
 }
 
-function Js() {
+function Ks() {
   if (!Fs || Fs.me) {
     return;
   }
@@ -9823,7 +9823,7 @@ function Js() {
   ha();
 }
 
-function Ks(t) {
+function Js(t) {
   if (!t || c.sale || !(c.cool > 0)) {
     return;
   }
@@ -9930,7 +9930,7 @@ function oa() {
     (a ? '<p class="rn">' + a + '</p>' : '') +
     '</section>';
   mM();
-  PM(true);
+  BM(true);
   window.scrollTo(0, 0);
 }
 
@@ -10238,14 +10238,14 @@ function ba(t) {
   }
   const e = []
     .concat(ua)
-    .map(J)
+    .map(K)
     .filter((t) => t && t.r === 4);
   if (e.length) {
     const t = Rn(),
       n = e[0],
       o = n.p;
     e.forEach((e) => {
-      e.p = Math.max(e.p, Math.min(t, B(e.p * 1.5)));
+      e.p = Math.max(e.p, Math.min(t, P(e.p * 1.5)));
       if (e.p >= t) {
         Ha(e);
       }
@@ -10255,7 +10255,7 @@ function ba(t) {
   }
   const n = []
     .concat(ua)
-    .map(J)
+    .map(K)
     .filter((t) => t && t.r < 3);
   if (!n.length) {
     return '';
@@ -10264,7 +10264,7 @@ function ba(t) {
     t.r++;
     delete t.rf;
     t.q = 0;
-    t.p = B(t.p * 1.5);
+    t.p = P(t.p * 1.5);
     t.m.push(null);
     Lx(t);
   });
@@ -10359,7 +10359,7 @@ function xa(t) {
   delete c.rb[t];
   c.sale = null;
   c.boardAt = 0;
-  PM(true);
+  BM(true);
   mM();
 }
 
@@ -10379,7 +10379,7 @@ function Ma() {
   c.sale = null;
   c.boardAt = 0;
   iT('coin');
-  PM(true);
+  BM(true);
   mM();
 }
 
@@ -10390,12 +10390,12 @@ function Ta(t, e, n) {
     r = i[1] + 1 + (t() < 0.4 ? 1 : 0),
     l = 0.8 + 0.5 * t(),
     h = t(),
-    d = (1 + 0.25 * Math.min(c.dry || 0, 12)) * Ky(),
+    d = (1 + 0.25 * Math.min(c.dry || 0, 12)) * Jy(),
     u = wa[ya()][2].map((t) => Math.pow(t, (e ? 1.8 : 1) * d)),
     f = n ? n.rr : h < u[0] ? 0 : h < u[1] ? 1 : h < u[2] ? 2 : h < u[3] || ya() < 3 ? 3 : 4,
     p = N[i[0]],
     b = t(),
-    m = Jy[f].map((t) => Math.pow(t, d)),
+    m = Ky[f].map((t) => Math.pow(t, d)),
     g = n ? n.nx : b < m[0] ? 0 : b < m[1] ? 1 : b < m[2] ? 2 : b < m[3] ? 3 : 4,
     w = o.filter((t) => t !== i[0]),
     v = [];
@@ -10412,13 +10412,13 @@ function Ta(t, e, n) {
     v: i[0],
     x: v,
     k: C,
-    n: B(r * (1 + y() / E) * S[f] * j),
+    n: P(r * (1 + y() / E) * S[f] * j),
     r: f,
     q: lo(A),
     nm:
       p[Math.floor(t() * p.length)] +
       ', ' +
-      P[Math.floor(t() * P.length)] +
+      B[Math.floor(t() * B.length)] +
       ', ' +
       (1620 + Math.floor(t() * 270)),
     V: lo((((r / 3) * l * M[f] * (1 + g) * L * j) / q) * Qn()),
@@ -10446,7 +10446,7 @@ function Sa(t, e) {
     Ns(true);
     o.push({
       l: n,
-      raw: Ps() / n.V,
+      raw: Bs() / n.V,
     });
   }
   const a = o
@@ -10526,10 +10526,10 @@ const Ca = (t) => c.lo.some((e) => e.eq.indexOf(t) >= 0),
 const Aa = 0.3,
   Na = (t) => Math.round(Aa * 16 * t.p * pt(t).length * Math.pow(0.95, w('sco')));
 
-const Pa = 0.1,
-  Ba = 0.5,
+const Ba = 0.1,
+  Pa = 0.5,
   ja = 1.5,
-  Oa = (t) => (t.r >= 4 ? Rn() : B(18 * (1 + y() / E) * S[t.r || 0])),
+  Oa = (t) => (t.r >= 4 ? Rn() : P(18 * (1 + y() / E) * S[t.r || 0])),
   Ha = (t) => (t.rf = Math.min(1, t.p / Oa(t))),
   Ra = (t) => {
     if (t.rf || t.r >= 5 || (!t.rs && t.r < 4)) {
@@ -10544,13 +10544,13 @@ const Pa = 0.1,
       Ha(t);
     }
   },
-  Ia = (t) => Math.min(Oa(t), B(t.p * (1 + Pa))),
-  Fa = (t) => Math.round(Ba * 16 * t.p * pt(t).length * Math.pow(ja, t.rs || 0)),
+  Ia = (t) => Math.min(Oa(t), P(t.p * (1 + Ba))),
+  Fa = (t) => Math.round(Pa * 16 * t.p * pt(t).length * Math.pow(ja, t.rs || 0)),
   Da = () => ka() >= 3,
   Ya = (t) => t && t.r < 5 && Ia(t) > t.p;
 
 function Wa(t) {
-  const e = J(t);
+  const e = K(t);
   if (!Da() || !Ya(e) || _y(t) || c.lb < Fa(e)) {
     return false;
   }
@@ -10613,7 +10613,7 @@ const za = {
   _a = () => (ka() < 2 ? 2 : ka() < 4 ? 3 : 4),
   Xa = (t) => Math.pow(4, t.q === undefined ? 0.25 : t.q);
 
-function Ja(t) {
+function Ka(t) {
   if (!c.mkt) {
     c.mkt = {};
   }
@@ -10632,7 +10632,7 @@ function Ja(t) {
   return e;
 }
 
-const Ka = (t) => (za.LO + za.HI) / 2 + ((za.HI - za.LO) / 2) * t.x;
+const Ja = (t) => (za.LO + za.HI) / 2 + ((za.HI - za.LO) / 2) * t.x;
 
 function Qa(t) {
   let e =
@@ -10643,7 +10643,7 @@ function Qa(t) {
       Math.cos(6.283185 * Math.random());
   t.x = Math.max(-1, Math.min(1, e));
   const n = [Math.random(), Math.random(), Math.random()].sort((t, e) => e - t);
-  t.h.push(lo(n[1] * Ka(t)));
+  t.h.push(lo(n[1] * Ja(t)));
   if (t.h.length > za.HIST) {
     t.h.shift();
   }
@@ -10654,7 +10654,7 @@ function $a(t) {
     return;
   }
   k.forEach((e) => {
-    const n = Ja(e);
+    const n = Ka(e);
     n.w = 1 - (1 - n.w) * Math.exp(-t / za.BACK);
     while ((c.bt || 0) - n.t >= za.STEP) {
       n.t += za.STEP;
@@ -10667,7 +10667,7 @@ function $a(t) {
 }
 
 const Za = (t, e) =>
-  Ka(Ja(t.v)) * Ja(t.v).w * Math.pow(za.STALE, t.st || 0) * (e || t.ct ? 1 : Math.min(1, za.SEEN / Xa(t)));
+  Ja(Ka(t.v)) * Ka(t.v).w * Math.pow(za.STALE, t.st || 0) * (e || t.ct ? 1 : Math.min(1, za.SEEN / Xa(t)));
 
 function ti(t, e, n, o) {
   const s = Math.min(1, Math.max(0, n / t)),
@@ -10698,7 +10698,7 @@ function oi(t, e) {
 }
 
 function si(t, e, n) {
-  const o = J(t);
+  const o = K(t);
   if (!o || c.con || Q(t) || o.r >= 5 || !Ga()) {
     return false;
   }
@@ -10740,7 +10740,7 @@ function si(t, e, n) {
 
 function ai() {
   const t = c.con,
-    e = J(t.id);
+    e = K(t.id);
   c.con = null;
   if (!e || Q(e.i)) {
     return;
@@ -10758,7 +10758,7 @@ function ai() {
       }
     });
     c.inv.splice(c.inv.indexOf(e), 1);
-    Ja(e.v).w *= za.COOL;
+    Ka(e.v).w *= za.COOL;
   } else {
     e.st = (e.st || 0) + 1;
   }
@@ -10796,7 +10796,7 @@ function li(t, e) {
       ct: 0,
     };
   }
-  const n = Ja(t.v),
+  const n = Ka(t.v),
     o = Ua(t),
     s = oi(t, ii.ct),
     a = Math.round(100 * (1 - n.w)),
@@ -10879,7 +10879,7 @@ document.addEventListener('input', (t) => {
     return;
   }
   ii.p = +t.target.value;
-  const e = J(ii.id);
+  const e = K(ii.id);
   if (e) {
     l('conT').innerHTML = '<b>' + ri(e) + '</b>';
   }
@@ -10999,7 +10999,7 @@ const mi = (t) => (c.ow && c.ow.up[t]) || 0,
   Ai = (t) => (t.own || t.r < 3 ? 1 : t.r === 3 ? 1.5 : 3) * (t.xm || 1),
   Ni = (t) => Math.round(t[3] * $n * Qn() * Math.pow(t[4], mi(t[0])));
 
-function Pi() {
+function Bi() {
   let t = 0,
     e = (c.ow && c.ow.rp) || 0;
   if (c.ow && c.ow.nv !== 3) {
@@ -11024,11 +11024,11 @@ function Pi() {
   };
 }
 
-const Bi = () => (c.ow && c.ow.rp ? 1 + ci.INC * Pi().l : 1);
+const Pi = () => (c.ow && c.ow.rp ? 1 + ci.INC * Bi().l : 1);
 
 function ji() {
   const t = bi(),
-    e = Pi().l,
+    e = Bi().l,
     n = Math.random(),
     o = ka() >= 3 ? Math.min(0.25, 0.05 + 0.006 * e) : 0,
     s = n < o ? 4 : n < o + 0.4 + 0.02 * e ? 3 : 2,
@@ -11098,7 +11098,7 @@ function Oi() {
 const Hi = (t) => !!(c.ow && c.ow.cat.some((e) => e.own === t)),
   Ri = (t) => Math.round(100 * t) + '%',
   Ii = (t) => {
-    const e = Ja(t).h;
+    const e = Ka(t).h;
     return e.reduce((t, e) => t + e, 0) / e.length;
   };
 
@@ -11108,7 +11108,7 @@ function Fi() {
     if (!e.own) {
       return t.cl.some((t) => t.id === e.id);
     }
-    const n = J(e.own);
+    const n = K(e.own);
     return n && !Q(n.i) && n.r < 5;
   });
   return t.cat.map((e) => {
@@ -11118,7 +11118,7 @@ function Fi() {
         t.cl.find((t) => t.id === e.id),
       );
     }
-    const n = J(e.own);
+    const n = K(e.own);
     return {
       own: n.i,
       who: '',
@@ -11151,7 +11151,7 @@ function Yi() {
     if (!t.own) {
       return;
     }
-    t.it = J(t.own);
+    t.it = K(t.own);
     c.inv.splice(c.inv.indexOf(t.it), 1);
   });
   t.cl = t.cl.filter((t) => !e.some((e) => !e.own && e.id === t.id));
@@ -11182,8 +11182,8 @@ const Wi = (t, e) => {
   return (
     e.s *
     (1 + 0.02 * Iy(e.i)) *
-    Ka(Ja(n.k)) *
-    Ja(n.k).w *
+    Ja(Ka(n.k)) *
+    Ka(n.k).w *
     t.heat *
     (t.tire || 1) *
     (t.boost || 1) *
@@ -11236,7 +11236,7 @@ function _i(t) {
 
 const Xi = (t) => (t.hold < 0 ? di.map((e) => lo(t.lots[t.i].min + e)) : hi.map((e) => lo(t.p + e)));
 
-function Ji(t) {
+function Ki(t) {
   const e = c.ow.L;
   if (!e || e.ph !== 'call') {
     return;
@@ -11248,7 +11248,7 @@ function Ji(t) {
   iT('rap');
 }
 
-function Ki() {
+function Ji() {
   const t = c.ow.L,
     e = t.room.filter((e) => e.i !== t.hold && Wi(t, e) >= t.ask).map((t) => t.i);
   if (!t.one) {
@@ -11291,7 +11291,7 @@ function Qi() {
     const o = t.reg[e.hold];
     o.won[n.k] = (o.won[n.k] || 0) + 1;
     e.room = e.room.filter((t) => t.i !== e.hold);
-    Ja(n.k).w *= ci.COOL;
+    Ka(n.k).w *= ci.COOL;
     if (n.it) {
       n.it.m.forEach((t) => t && c.inl.push(t));
     }
@@ -11325,7 +11325,7 @@ function Qi() {
   e.ph = 'sold';
   e.t = 0;
   nt();
-  PM(true);
+  BM(true);
 }
 
 function $i() {
@@ -11346,7 +11346,7 @@ function $i() {
   const n = e.b > 0 ? e.h / e.b : e.h > 0 ? 1 : 0,
     o = e.v > 0 ? e.h / e.v : 0,
     s = n >= 1.12 || o >= 1.1 ? 'S' : n >= 0.97 || o >= 0.85 ? 'A' : n >= 0.85 || o >= 0.65 ? 'B' : 'C',
-    a = Pi().l,
+    a = Bi().l,
     i = {
       S: 4,
       A: 3,
@@ -11377,11 +11377,11 @@ function $i() {
     wn: p,
     got: e.got,
     res: e.res,
-    lv: Pi().l > a ? Pi().l : 0,
+    lv: Bi().l > a ? Bi().l : 0,
   };
   t.L = null;
   gc(s, f);
-  PM(true);
+  BM(true);
 }
 
 let Zi = 0;
@@ -11408,7 +11408,7 @@ setInterval(() => {
   }
   t.t += n;
   if (o === 'wait' && t.t >= ci.ANS) {
-    Ki();
+    Ji();
     sr();
   } else if (o === 'call' && t.t >= ci.CLOCK) {
     Qi();
@@ -11457,7 +11457,7 @@ function sr() {
   }
   const t = bi(),
     e = t.L,
-    n = Pi();
+    n = Bi();
   l('coach').textContent = '';
   let o = '';
   if (t.v === 'rest') {
@@ -11470,7 +11470,7 @@ function sr() {
       ? t.v || 'house'
       : 'house';
   if (s === 'ring') {
-    o = wr() + Pr();
+    o = wr() + Br();
   } else if (s === 'ex') {
     o = wr() + $r();
   } else if (s === 'mu') {
@@ -11486,7 +11486,7 @@ function sr() {
   } else if (s === 'desk') {
     o = wr() + Cd();
   } else if (s === 'nem') {
-    o = wr() + Bd();
+    o = wr() + Pd();
   } else if (s === 'city') {
     o = wr() + Yd();
   } else if (s === 'gen') {
@@ -11497,7 +11497,7 @@ function sr() {
     o = wr() + Dy();
   } else if (e) {
     const n = e.lots[e.i],
-      s = Ja(n.k);
+      s = Ka(n.k);
     o =
       '<div class="owtop"><b>Lot ' +
       (e.i + 1) +
@@ -11784,7 +11784,7 @@ function sr() {
   l('stage').innerHTML = o;
   const a = l('owNm');
   if (a) {
-    a.onchange = () => ((t.nm = a.value.trim()), PM(true));
+    a.onchange = () => ((t.nm = a.value.trim()), BM(true));
   }
   ar();
   l('stage').onclick = (e) => {
@@ -11844,7 +11844,7 @@ function sr() {
             }),
           );
       }
-      PM();
+      BM();
       sr();
       const e = document.querySelector('[data-ow="start"]');
       if (e) {
@@ -11869,7 +11869,7 @@ function sr() {
     } else if (o === 'open') {
       Vi();
     } else if (o === 'ask') {
-      Ji(+n.dataset.j);
+      Ki(+n.dataset.j);
     } else if (o === 'ham') {
       Qi();
     } else if (o === 'next') {
@@ -11877,13 +11877,13 @@ function sr() {
     } else if (o === 'up') {
       const e = pi.find((t) => t[0] === n.dataset.k),
         o = Ni(e);
-      if (mi(e[0]) < e[5] && Pi().l >= Ci(e[0]) && c.lb >= o) {
+      if (mi(e[0]) < e[5] && Bi().l >= Ci(e[0]) && c.lb >= o) {
         c.lb -= o;
         t.up[e[0]] = mi(e[0]) + 1;
         iT('coin');
       }
     }
-    PM();
+    BM();
     sr();
   };
 }
@@ -11998,7 +11998,7 @@ function gr(t) {
     );
   } else if (t === 'req' && Ny().cs.length < 8) {
     Ny().cs.push(
-      Object.assign(Py(), {
+      Object.assign(By(), {
         x: 1,
       }),
     );
@@ -12225,13 +12225,13 @@ function Er(t) {
   }
 }
 
-const Ar = (t) => Math.round(dr(t) * Ml(Math.max(8, 4 * Pi().l) * sh('ring'))),
+const Ar = (t) => Math.round(dr(t) * Ml(Math.max(8, 4 * Bi().l) * sh('ring'))),
   Nr = () =>
     1 +
     0.01 * Math.min(20, (c.ow && c.ow.rg && c.ow.rg.won) || 0) +
     0.05 * Math.min(5, (c.ow && c.ow.rg && c.ow.rg.boss) || 0);
 
-function Pr() {
+function Br() {
   const t = kr(),
     e = t.cs[0],
     n = t.last;
@@ -12263,7 +12263,7 @@ function Pr() {
   const s =
     qc() + Al('ring') + (rr('ex') ? Nl('r', 'Detective', 'solves a case when no more fit, for half') : '');
   if (t.uc) {
-    return o + Ec(t.uc) + s + Br();
+    return o + Ec(t.uc) + s + Pr();
   }
   if (!e) {
     return (
@@ -12273,7 +12273,7 @@ function Pr() {
       '</span></p>' +
       mr('ring', 'Take another case') +
       s +
-      Br()
+      Pr()
     );
   }
   const a = e.bids.length,
@@ -12356,10 +12356,10 @@ function Pr() {
         (yl('plant') - (e.pl || []).length) +
         ' left</small></button>'
       : '');
-  return o + s + Br();
+  return o + s + Pr();
 }
 
-const Br = () =>
+const Pr = () =>
   '<details class="guide"><summary>How a ring works</summary><ol><li><b>They never bid against each other.</b> In every sale one of them bids and the others sit out.</li><li><b>Honest people</b> come and go, so sooner or later any two of them turn up in the same sale. That clears at least one of the two.</li><li><b>You can always solve it.</b> The sales you start with leave one answer. Seeing another makes it easier and takes 10% off the prize.</li>' +
   '<li><b>Break it</b> for the prize and renown, and every ring broken makes bidders in your house go 1% higher, up to 20%. Name the wrong people twice and they get away.</li><li><b>Go undercover</b> to join them instead: every night adds to the pot and to the risk. Get caught and it’s all gone, with 15 renown.</li><li><b>Someone runs them all.</b> Every ring you break rules out one or two names. Name the boss when you’re sure enough. A wrong guess costs 20 renown and starts the hunt over.</li></ol></details>';
 
@@ -12484,7 +12484,7 @@ const Dr = (t) => (t >= 0.95 ? 'S' : t >= 0.85 ? 'A' : t >= 0.65 ? 'B' : 'C'),
   Yr = (t) =>
     Ml(
       sh('ex') *
-        Math.max(20, jr.REN * Pi().l) *
+        Math.max(20, jr.REN * Bi().l) *
         {
           S: 1,
           A: 0.6,
@@ -12527,12 +12527,12 @@ function Xr() {
   iT('coin');
 }
 
-function Jr() {
+function Kr() {
   const t = Or().ru;
   delete t.q;
   t.all = t.g.length === jr.RUN && t.g.every((t) => t === 'S');
   if (t.all) {
-    const e = Math.round(t.xm * 1.5 * Pc()),
+    const e = Math.round(t.xm * 1.5 * Bc()),
       n = Math.round(t.xm * Yr('S'));
     c.lb += e;
     c.ow.rp += n;
@@ -12542,12 +12542,12 @@ function Jr() {
   }
 }
 
-function Kr() {
+function Jr() {
   const t = Or(),
     e = _r(),
     n = Wr() ? t.ru : null;
   if (n && c.bt >= n.end) {
-    return Jr();
+    return Kr();
   }
   if (!e || !e.seq.length) {
     return;
@@ -12559,7 +12559,7 @@ function Kr() {
     r = n ? (n.x ? n.xm : 1) : dr(e),
     l = Math.round(r * Yr(a)),
     h = Nc(),
-    d = Math.round(r * Pc() * s * (a === 'S' ? 1.5 * (n ? Ur(n.st) : 1) : 1));
+    d = Math.round(r * Bc() * s * (a === 'S' ? 1.5 * (n ? Ur(n.st) : 1) : 1));
   t.xp =
     (t.xp || 0) +
     {
@@ -12595,7 +12595,7 @@ function Kr() {
     n.pay += d;
     n.rn += l;
     if (!n.q.length) {
-      Jr();
+      Kr();
     }
   } else {
     t.bl.shift();
@@ -12682,7 +12682,7 @@ function $r() {
       '<div class="exh"><div><small>5 blocks in 3 minutes' +
       (Vr() ? '' : ' · full pay again tomorrow') +
       '</small><b>Rush</b></div><span>S five times<br><b class="xp">' +
-      eo(zr() * 1.5 * Pc() * (jr.RUN * Ur(2) + 1)) +
+      eo(zr() * 1.5 * Bc() * (jr.RUN * Ur(2) + 1)) +
       '</b></span><button data-ow="rush">Start</button></div>';
   }
   if (!e) {
@@ -12717,7 +12717,7 @@ function $r() {
   s += n ? '' : br(e, 'ex');
   s +=
     '<div class="xcs"><span>An S pays <b>' +
-    eo(1.5 * Pc() * (n ? Ur(n.st) * n.xm : dr(e))) +
+    eo(1.5 * Bc() * (n ? Ur(n.st) * n.xm : dr(e))) +
     '</b></span><span>Renown <b>+' +
     Math.round((n ? n.xm : dr(e)) * Yr('S')) +
     '</b></span></div>' +
@@ -13147,14 +13147,14 @@ const Nl = (t, e, n) =>
   (kl(t) ? 'on' : 'off') +
   '</button></div>';
 
-const Pl = (t, e) =>
+const Bl = (t, e) =>
   '<div class="owtop"><button class="cchip bk" data-ow="view" data-k="house">‹ House</button><b>' +
   t +
   '</b><span>' +
   e +
   '</span></div>';
 
-const Bl = (t, e, n, o) =>
+const Pl = (t, e, n, o) =>
   '<div class="owbid"><small>' +
   e +
   '</small><b id="bdV">' +
@@ -13210,7 +13210,7 @@ const jl = [
   ];
 
 const Dl = (t, e) => Rl[t][e - 1],
-  Yl = (t) => (t.k === 'broke' ? eo(t.goal) + ' in your purse' : Pt(t.goal));
+  Yl = (t) => (t.k === 'broke' ? eo(t.goal) + ' in your purse' : Bt(t.goal));
 
 function Wl(t) {
   const e = bi(),
@@ -13311,14 +13311,14 @@ function Xl(t, e) {
     lv: o.lv,
   };
   if (t) {
-    Jl(o.k, o.lv);
+    Kl(o.k, o.lv);
   } else {
     iT('lost');
   }
-  PM(true);
+  BM(true);
 }
 
-function Jl(t, e) {
+function Kl(t, e) {
   const n = c.ow;
   (n.tv = n.tv || {})[t] = Math.max(bl(t), e);
   nt();
@@ -13326,7 +13326,7 @@ function Jl(t, e) {
   l('toast').textContent = 'Trial beaten: ' + jl.find((e) => e[0] === t)[3] + '.';
 }
 
-function Kl(t) {
+function Jl(t) {
   const e = c.ow.tm,
     n = t ? e.V - e.p : 0;
   e.on = 0;
@@ -13373,7 +13373,7 @@ setInterval(() => {
     n.p += 1;
     const t = n.D.filter((t) => t >= n.p).length;
     if (!t) {
-      Kl(true);
+      Jl(true);
       return sr();
     }
     if (t !== n.lf) {
@@ -13424,7 +13424,7 @@ function $l(t) {
     e.v = 'house';
   }
   l('toast').textContent = 'Trial: ' + Yl(o) + '.';
-  PM(true);
+  BM(true);
   mM();
 }
 
@@ -13445,11 +13445,11 @@ function Zl(t) {
       ? ''
       : n.k === 'broke'
         ? 'Not this time'
-        : 'You reached ' + Pt(Math.max(0, se())) + ' of ' + Pt(n.goal),
+        : 'You reached ' + Bt(Math.max(0, se())) + ' of ' + Bt(n.goal),
     lv: n.lv,
   };
   if (t) {
-    Jl(n.k, n.lv);
+    Kl(n.k, n.lv);
   }
   nt();
 }
@@ -13616,7 +13616,7 @@ function rc() {
         '</button>';
     } else {
       a +=
-        Bl(e.b, 'Worth ' + Math.round(100 * e.v) + ' to you. Your bid', 100, sc(Math.round(100 * e.v), e.b)) +
+        Pl(e.b, 'Worth ' + Math.round(100 * e.v) + ' to you. Your bid', 100, sc(Math.round(100 * e.v), e.b)) +
         ac(e) +
         '<button class="run" data-ow="seal">Seal it</button>';
     }
@@ -13753,14 +13753,14 @@ const lc = [
     ],
   ],
   cc = () => lc.reduce((t, e) => t + [0, 1, 3, 6, 10, 15][(c.ow.rt || {})[e[0]] || 0], 0),
-  hc = () => Pi().l - cc();
+  hc = () => Bi().l - cc();
 
 function dc() {
   const t = bi(),
     e = hc(),
     n = t.rtA !== oM();
   return (
-    Pl('Reputation', e + ' to spend') +
+    Bl('Reputation', e + ' to spend') +
     lc
       .map((n) => {
         const o = (t.rt || {})[n[0]] || 0;
@@ -13805,7 +13805,7 @@ const uc = [
     ['res', 'Researcher', 'new Scarce and better lots appraise 10% higher'],
     ['acc', 'Accountant', 'your cut is 5% bigger'],
   ],
-  fc = () => (Pi().l >= 18 ? 3 : Pi().l >= 12 ? 2 : Pi().l >= 6 ? 1 : 0),
+  fc = () => (Bi().l >= 18 ? 3 : Bi().l >= 12 ? 2 : Bi().l >= 6 ? 1 : 0),
   pc = () => Ll(6e4, 2, Object.keys((c.ow && c.ow.sph) || {}).length);
 
 function bc() {
@@ -13813,7 +13813,7 @@ function bc() {
     e = pc(),
     n = (t.sp || []).length;
   return (
-    Pl('Staff', n + ' of ' + fc() + ' seats') +
+    Bl('Staff', n + ' of ' + fc() + ' seats') +
     uc
       .map((o) => {
         const s = (t.sph || {})[o[0]],
@@ -13964,7 +13964,7 @@ function kc() {
   }
   const e = t.cs.pop();
   c.lb += Math.round(0.5 * e.pay);
-  c.ow.rp += Pi().l;
+  c.ow.rp += Bi().l;
   t.won++;
   (c.ow.mgN = c.ow.mgN || {}).r = (c.ow.mgN.r || 0) + 1;
   Tc();
@@ -13976,7 +13976,7 @@ function xc() {
     return;
   }
   t.bl.pop();
-  c.lb += Math.round(Pc() * 0.25);
+  c.lb += Math.round(Bc() * 0.25);
   t.n++;
   (c.ow.mgN = c.ow.mgN || {}).x = (c.ow.mgN.x || 0) + 1;
 }
@@ -14028,7 +14028,7 @@ function Sc() {
   };
   t.bs = null;
   t.bk = null;
-  PM(true);
+  BM(true);
 }
 
 function qc() {
@@ -14127,9 +14127,9 @@ const Ac = [
     ['Market maker', 80],
   ],
   Nc = () => Ac.reduce((t, e, n) => (((c.ow && c.ow.ex && c.ow.ex.xp) || 0) >= e[1] ? n : t), 0),
-  Pc = () => lr(jr.PAY) * (1 + 0.1 * Nc()) * (1 + 0.1 * yl('size')) * (gl('d', 3) ? 1.5 : 1) * sh('ex');
+  Bc = () => lr(jr.PAY) * (1 + 0.1 * Nc()) * (1 + 0.1 * yl('size')) * (gl('d', 3) ? 1.5 : 1) * sh('ex');
 
-function Bc() {
+function Pc() {
   const t = Or(),
     e = Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(6.283 * Math.random());
   t.px = Math.round(Math.max(50, Math.min(160, 100 + 0.65 * ((t.px || 100) - 100) + 13 * e)));
@@ -14333,20 +14333,20 @@ function Uc(t) {
     bb: 0,
     ha: 1,
   };
-  Jc();
+  Kc();
 }
 
 const _c = (t, e) => (t.r === 3 || (t.r === 4 && t.ru[e] === 3) ? (t.vs[e] < 6 ? 3.5 : 8) : t.vs[e]);
 
 const Xc = (t) => (t.r === 5 ? t.rr || 0 : t.r < 4 ? t.r : t.ru[t.i]);
 
-function Jc() {
+function Kc() {
   const t = c.ow.dm;
   const e = t.vs.reduce((e, n, o) => e + (o < t.i ? 0 : _c(t, o)), 0);
   t.b = Math.round((t.me * _c(t, t.i)) / e);
 }
 
-function Kc(t) {
+function Jc(t) {
   const e = c.ow.dm,
     n = Xc(e),
     o = 7 - e.i,
@@ -14380,9 +14380,9 @@ function Kc(t) {
       n = e.a >= e.bb;
     if (e.r === 5) {
       c.ow.dm = null;
-      Pd(n);
+      Bd(n);
       Ed().last.sc = [e.a, e.bb, e.wn || 0];
-      return PM(true);
+      return BM(true);
     }
     const o = t.w[e.r] >= 3,
       s = o ? hr() : 1,
@@ -14405,9 +14405,9 @@ function Kc(t) {
       nt();
       GM('S');
     }
-    PM(true);
+    BM(true);
   } else {
-    Jc();
+    Kc();
   }
 }
 
@@ -14461,7 +14461,7 @@ function Qc() {
       '</small><div class="rr"><small>They have</small><b>' +
       n.th +
       '</b></div></div>' +
-      Bl(n.b, 'Your bid', n.me) +
+      Pl(n.b, 'Your bid', n.me) +
       '<button class="run" data-ow="rbid">Bid</button><button class="passb" data-ow="rquit">Walk out</button>'
     );
   }
@@ -14502,7 +14502,7 @@ function Qc() {
       : '') +
     '<div class="tcs one">' +
     Vc.map((t, n) => {
-      const o = !c.phT && Pi().l < zc[n],
+      const o = !c.phT && Bi().l < zc[n],
         a = e.w[n];
       return (
         '<div class="tc' +
@@ -14563,7 +14563,7 @@ function $c(t, e) {
     n.tm.on = 1;
     n.tm.lf = n.tm.R.length;
   } else if (t === 'bout') {
-    Kl(false);
+    Jl(false);
   } else if (t === 'rt') {
     const t = (n.rt = n.rt || {})[o] || 0;
     if (t < 5 && hc() >= t + 1) {
@@ -14660,11 +14660,11 @@ function $c(t, e) {
   } else if (t === 'rgo') {
     Uc(s);
   } else if (t === 'rbid') {
-    Kc(n.dm.b);
+    Jc(n.dm.b);
   } else if (t === 'rquit') {
     n.dm = null;
     if (n.v === 'nem') {
-      Pd(false);
+      Bd(false);
     }
   } else {
     Sy(t, e);
@@ -15068,7 +15068,7 @@ const gh = [
       (t) => eo(Math.pow(10, t)) + ' in all',
       () => zt(Math.max(1, c.tt.lb || 0)),
     ],
-    ['Reach Renown', (t) => 2 + 2 * t + Math.floor((t * t) / 40), (t) => '' + t, () => (c.ow ? Pi().l : 0)],
+    ['Reach Renown', (t) => 2 + 2 * t + Math.floor((t * t) / 40), (t) => '' + t, () => (c.ow ? Bi().l : 0)],
   ],
   wh = ['b', 'm', 'h'],
   vh = ['a', 's', 'w'],
@@ -15119,8 +15119,8 @@ const Ch = (t) => !yh(t) && !qh(t) && dh[t][2] <= Sh(),
   Ah = () => sh('sh') * ih('sh'),
   Nh = () => sh('hall') * Math.pow(1.5, ch('scholar'));
 
-let Ph = '',
-  Bh = 0;
+let Bh = '',
+  Ph = 0;
 
 function jh(t) {
   c.tt.n = t;
@@ -15189,26 +15189,26 @@ const Ih = () => c.tt.ra !== oM() && Mh() > 0;
 
 function Fh(t) {
   if (t === 'buy') {
-    if (Oh(Ph)) {
+    if (Oh(Bh)) {
       iT('coin');
     }
   } else if (t === 'back') {
     if (!Ih()) {
       return;
     }
-    if (!Bh) {
-      Bh = 1;
+    if (!Ph) {
+      Ph = 1;
     } else {
-      Bh = 0;
+      Ph = 0;
       jh({});
       c.tt.ra = oM();
     }
   } else {
-    Ph = Ph === t ? '' : t;
-    Bh = 0;
+    Bh = Bh === t ? '' : t;
+    Ph = 0;
   }
   nt();
-  PM(true);
+  BM(true);
   mM();
 }
 
@@ -15239,7 +15239,7 @@ function Yh() {
     }
   });
   const a = Sh(),
-    i = dh[Ph],
+    i = dh[Bh],
     r = mh(c.tt.n);
   let l =
     '<div class="owtop pth"><b>Upgrade tree</b><span>' +
@@ -15300,9 +15300,9 @@ function Yh() {
           e +
           '" class="' +
           (yh(e) ? 'on' : Ch(e) ? 'nx' : qh(e) ? 'no' : '') +
-          (Ph === e ? ' sel' : '') +
+          (Bh === e ? ' sel' : '') +
           '" aria-pressed="' +
-          (Ph === e) +
+          (Bh === e) +
           '" style="left:' +
           n[0] +
           '%;top:' +
@@ -15317,15 +15317,15 @@ function Yh() {
       .join('') +
     '</div>';
   if (i) {
-    const t = yh(Ph),
+    const t = yh(Bh),
       e = Object.assign({}, c.tt.n);
     if (t) {
-      delete e[Ph];
+      delete e[Bh];
     } else {
-      e[Ph] = 1;
+      e[Bh] = 1;
     }
     const n = mh(e),
-      o = qh(Ph),
+      o = qh(Bh),
       s = (t, e) => bh[e][1](t[e] === undefined ? (ah[e] !== undefined ? ah[e] : e === 'inc' ? 0 : 1) : t[e]);
     l +=
       '<div class="tcd"><div><b>' +
@@ -15350,7 +15350,7 @@ function Yh() {
         : o
           ? '<em>' + o + '</em>'
           : '<button class="run" data-pth="buy"' +
-            (Ch(Ph) ? '' : ' disabled') +
+            (Ch(Bh) ? '' : ' disabled') +
             '>Buy<span>' +
             i[2] +
             (i[2] === 1 ? ' point' : ' points') +
@@ -15362,7 +15362,7 @@ function Yh() {
     '<button class="passb" data-pth="back"' +
     (Ih() ? '' : ' disabled') +
     '>' +
-    (Bh
+    (Ph
       ? 'Yes, take every point back'
       : Ih() || !Mh()
         ? 'Take every point back'
@@ -15426,7 +15426,7 @@ function _h() {
       c: {},
     },
     n = (t, e) => e && (t[e] = (t[e] || 0) + 1);
-  K().forEach((t) => {
+  J().forEach((t) => {
     const o = String(t.nm || '').split(', ');
     if (o.length < 3) {
       return;
@@ -15461,7 +15461,7 @@ const Xh = () => {
   );
 };
 
-function Jh() {
+function Kh() {
   const t = (c.gr = c.gr || {
     c: [],
     dt: 20,
@@ -15478,7 +15478,7 @@ function Jh() {
   }
 }
 
-function Kh() {
+function Jh() {
   const t = c.gr;
   if (!t) {
     return;
@@ -15629,7 +15629,7 @@ function ad() {
     }
     GM(e >= 0.95 ? 'S' : 'A');
   }
-  PM(true);
+  BM(true);
 }
 
 const id = (t, e) =>
@@ -15691,7 +15691,7 @@ function rd() {
   return (
     o +
     id(s.R) +
-    Bl(
+    Pl(
       t.b,
       'Worth ' + Math.round(100 * s.v) + ' to you. Your bid',
       100,
@@ -15764,7 +15764,7 @@ function ud() {
   t.g = n;
   t.pay = e;
   iT(t.me ? 'sold' : 'lost');
-  PM(true);
+  BM(true);
 }
 
 function fd() {
@@ -16084,7 +16084,7 @@ function Cd() {
   const t = Md(),
     e = t.cs[0],
     n = t.last;
-  let o = Pl('The desk', t.st + ' in a row');
+  let o = Bl('The desk', t.st + ' in a row');
   if (n) {
     o +=
       '<div class="owres"><em class="g' +
@@ -16196,7 +16196,7 @@ function Ed() {
         i: c.nid++,
         v: t.v,
         x: t.x,
-        p: B(t.n * (1 + 0.25 * e.n)),
+        p: P(t.n * (1 + 0.25 * e.n)),
         r: 4,
         q: t.q,
         nm: gt(t),
@@ -16214,7 +16214,7 @@ const Nd = () =>
     .filter((t) => !Q(t.i) && !_y(t.i) && !t.lk && (t.r === 3 || t.r === 4))
     .sort((t, e) => e.r - t.r || e.p - t.p);
 
-function Pd(t) {
+function Bd(t) {
   const e = Ed(),
     n = c.inv.findIndex((t) => t.i === e.sk);
   if (e.fr) {
@@ -16270,7 +16270,7 @@ function Pd(t) {
   nt();
 }
 
-function Bd() {
+function Pd() {
   const t = Ed(),
     e = Ld[t.n % Ld.length],
     n = t.last,
@@ -16293,7 +16293,7 @@ function Bd() {
     Ad(t.p) +
     '</small></button>';
   return (
-    Pl(e, t.beat ? dk(t.beat, 'collector') + ' cleaned out' : t.P.length + ' pieces') +
+    Bl(e, t.beat ? dk(t.beat, 'collector') + ' cleaned out' : t.P.length + ' pieces') +
     (n
       ? '<div class="owres"><em class="g' +
         (n.ok ? 'S' : 'C') +
@@ -16420,7 +16420,7 @@ function Id() {
 
 let Fd = 0;
 
-const Dd = () => 2 + Math.floor(Pi().l / 6);
+const Dd = () => 2 + Math.floor(Bi().l / 6);
 
 function Yd() {
   const t = bi(),
@@ -16429,7 +16429,7 @@ function Yd() {
     o = e.last,
     s = e.cr.length >= Dd();
   return (
-    Pl('Cities', e.cr.length + ' of ' + Dd() + ' crates out') +
+    Bl('Cities', e.cr.length + ' of ' + Dd() + ' crates out') +
     (o
       ? '<div class="owres"><em class="g' +
         (o.p >= o.x ? 'S' : 'C') +
@@ -16558,7 +16558,7 @@ function Xd() {
     e.add(n[0]);
   }
   return (
-    Pl('The family', t.n ? 'Generation ' + (t.n + 1) : 'First generation') +
+    Bl('The family', t.n ? 'Generation ' + (t.n + 1) : 'First generation') +
     (t.n
       ? '<div class="stl">' +
         t.tr
@@ -16602,7 +16602,7 @@ function Xd() {
   );
 }
 
-function Jd(t) {
+function Kd(t) {
   const e = c.gn;
   if (!Ud() || !e.of[t]) {
     return;
@@ -16625,11 +16625,11 @@ function Jd(t) {
     e.n === 1
       ? e.nm[0] + ' runs the house now. You have a city to build.'
       : e.nm[e.n - 1] + ' runs the house too now.';
-  PM(true);
+  BM(true);
   mM();
 }
 
-const Kd = {
+const Jd = {
     ho: ['Homes', '2 visitors, wherever they go.'],
     sh: ['Shop', '1 visitor, and 1 more for each different kind of building next door.'],
     au: ['Auction house', '1 visitor, and 2 more for each Homes next door.'],
@@ -17370,7 +17370,7 @@ const Tu = 3,
   Au = () => !gp() && Lu().length < Tu && Zd.slice(0, $d).some((t, e) => $u(e)),
   Nu = (t) => nu(t.i).P.every((e) => t.b[e]) && wp(t.i, su(ou(t.i, t.b))) > 0;
 
-function Pu(t) {
+function Bu(t) {
   const e = c.str,
     n = (e.op || []).findIndex((e) => e.i === t);
   if (n < 0) {
@@ -17385,7 +17385,7 @@ function Pu(t) {
   return true;
 }
 
-function Bu(t, e) {
+function Pu(t, e) {
   const n = c.str;
   if (n.i === t) {
     return e();
@@ -17644,13 +17644,13 @@ function _u() {
     t.o = e;
   }
   if (t.dn[t.i] && t.op.length) {
-    Pu(Lu()[0].i);
+    Bu(Lu()[0].i);
   }
   return t;
 }
 
 const Xu = 4,
-  Ju = Array.from(
+  Ku = Array.from(
     {
       length: $d,
     },
@@ -17659,13 +17659,13 @@ const Xu = 4,
     const n = (t) => Math.abs((t % 4) - 1) + Math.abs(Math.floor(t / 4) - 2);
     return n(t) - n(e) || t - e;
   }),
-  Ku = Ju.reduce((t, e, n) => ((t[e] = n), t), []),
+  Ju = Ku.reduce((t, e, n) => ((t[e] = n), t), []),
   Qu = (t) => {
-    const e = Ju[t],
+    const e = Ku[t],
       n = e % Xu;
     return [e - Xu, n < Xu - 1 ? e + 1 : -1, e + Xu, n ? e - 1 : -1]
       .filter((t) => t >= 0 && t < $d)
-      .map((t) => Ku[t]);
+      .map((t) => Ju[t]);
   },
   $u = (t) => !c.str.dn[t] && !Eu(t) && Qu(t).some((t) => c.str.dn[t]),
   Zu = () => !gp() && !!c.str.dn[c.str.i],
@@ -17843,9 +17843,9 @@ const uf = $d,
   Af = () => gp() && Ef();
 
 let Nf = null,
-  Pf = null;
+  Bf = null;
 
-function Bf(t) {
+function Pf(t) {
   const e = c.str.cv || 0;
   if (!Nf || Nf.S !== c || Nf.cv !== e) {
     Nf = {
@@ -17857,7 +17857,7 @@ function Bf(t) {
   return Nf.v[t] || (Nf.v[t] = ou(uf + t, c.str.ds.D[t].b));
 }
 
-const jf = (t) => Bf(t).map((e, n) => e * (1 + wf * (c.str.ds.D[t].l[n] || 0))),
+const jf = (t) => Pf(t).map((e, n) => e * (1 + wf * (c.str.ds.D[t].l[n] || 0))),
   Of = (t) => Math.floor(su(jf(t)));
 
 function Hf(t) {
@@ -17877,7 +17877,7 @@ function Rf(t) {
   const e = c.str;
   let n = 0;
   Lf((e, o) => {
-    const s = Bf(e);
+    const s = Pf(e);
     s.forEach((e, s) => {
       if (!e) {
         return;
@@ -17966,10 +17966,10 @@ function Vf(t) {
   const e = c.str,
     n = e.ds.D[t],
     o = nu(uf + t),
-    s = Bf(t),
+    s = Pf(t),
     a = jf(t),
-    i = typeof Pf === 'string' ? (Pf[0] === 'b' ? Pf : null) : Pf != null && n.b[Pf] ? Pf : null,
-    r = typeof Pf === 'string' && Pf[0] === 'z' ? Pf[2] : null;
+    i = typeof Bf === 'string' ? (Bf[0] === 'b' ? Bf : null) : Bf != null && n.b[Bf] ? Bf : null,
+    r = typeof Bf === 'string' && Bf[0] === 'z' ? Bf[2] : null;
   return (
     '<div class="stg w7" style="grid-template-columns:repeat(7,minmax(0,1fr))">' +
     o.c
@@ -17984,8 +17984,8 @@ function Vf(t) {
           return '<div class="su">' + ru('x') + '</div>';
         }
         const s = n.b[o],
-          l = Jf(t),
-          c = Pf === o ? ' sel' : l && !l.no && (l.x === o || l.y === o) ? ' lit' : '',
+          l = Kf(t),
+          c = Bf === o ? ' sel' : l && !l.no && (l.x === o || l.y === o) ? ' lit' : '',
           h = '" data-st="dsp" data-k="' + o + '"';
         if (!Cf(t, o)) {
           return (
@@ -18016,7 +18016,7 @@ function Vf(t) {
           au[s] +
           h +
           ' aria-label="' +
-          Kd[s][0] +
+          Jd[s][0] +
           '">' +
           ru(s) +
           '<b>' +
@@ -18038,7 +18038,7 @@ const zf = (t) =>
 const Gf = (t) => {
   const e = c.str.ds.D[t],
     n = [];
-  Bf(t).forEach((t, o) => {
+  Pf(t).forEach((t, o) => {
     let s = -(e.p[o] || 0);
     for (let a = e.l[o] || 0; t && a < 4 && t >= mf[a + 1]; a++) {
       n.push([(s = Math.max(0, s + gf[a + 1])), t * wf]);
@@ -18088,9 +18088,9 @@ const _f = (t) => {
 
 let Xf = null;
 
-const Jf = (t) => (Xf && Xf.d === t && Xf.b === c.str.ds.D[t].b.join() ? Xf : null);
+const Kf = (t) => (Xf && Xf.d === t && Xf.b === c.str.ds.D[t].b.join() ? Xf : null);
 
-function Kf(t) {
+function Jf(t) {
   const e = c.str,
     n = e.ds.D[t],
     o = n.b.slice(),
@@ -18162,8 +18162,8 @@ function Kf(t) {
 
 function Qf(t) {
   const e = c.str.ds.D[t],
-    n = Jf(t),
-    o = (t) => Kd[t][0],
+    n = Kf(t),
+    o = (t) => Jd[t][0],
     s = (t) =>
       t.y != null
         ? e.b[t.x] && e.b[t.y]
@@ -18213,8 +18213,8 @@ function Zf(t) {
       '<small>' +
       lu(o) +
       '</small></button>';
-  if (typeof Pf === 'string' && Pf[0] === 'z') {
-    const e = Pf[2],
+  if (typeof Bf === 'string' && Bf[0] === 'z') {
+    const e = Bf[2],
       n = nu(uf + t).P.filter((n) => pf[t].z[n] === e).length;
     return (
       '<div class="stin"><b>Uncleared land</b><p>' +
@@ -18226,14 +18226,14 @@ function Zf(t) {
       '</div>'
     );
   }
-  if (typeof Pf === 'string') {
-    const n = Pf.slice(2),
+  if (typeof Bf === 'string') {
+    const n = Bf.slice(2),
       o = Tf(t, n);
     return (
       '<div class="stin"><b>' +
-      Kd[n][0] +
+      Jd[n][0] +
       '</b><p>' +
-      Kd[n][1] +
+      Jd[n][1] +
       (n === 'ar' ? ' Markets too.' : '') +
       '</p><p class="mu">' +
       (e.g < o
@@ -18242,18 +18242,18 @@ function Zf(t) {
       '</p></div>'
     );
   }
-  if (Pf != null && n.b[Pf]) {
-    const e = n.b[Pf],
-      s = n.l[Pf] || 0,
-      a = Bf(t)[Pf];
+  if (Bf != null && n.b[Bf]) {
+    const e = n.b[Bf],
+      s = n.l[Bf] || 0,
+      a = Pf(t)[Bf];
     return (
       '<div class="stin"><b>' +
-      Kd[e][0] +
+      Jd[e][0] +
       '</b><p>' +
-      Kd[e][1] +
+      Jd[e][1] +
       (e === 'ar' ? ' Markets too.' : '') +
       '</p><p>' +
-      Dp(uf + t, n.b, Pf) +
+      Dp(uf + t, n.b, Bf) +
       '</p>' +
       (Qd[e]
         ? ''
@@ -18265,7 +18265,7 @@ function Zf(t) {
           (s > 3
             ? 'That’s as big as it gets.'
             : a >= mf[s + 1]
-              ? 'Growing, ' + zf(gf[s + 1] - (n.p[Pf] || 0)) + ' to go.'
+              ? 'Growing, ' + zf(gf[s + 1] - (n.p[Bf] || 0)) + ' to go.'
               : 'Give it ' + mf[s + 1] + ' visitors here and it’ll grow.') +
           '</p>') +
       (Ff(t, e) ? o('dss', 'Sell it', Ff(t, e)) : '') +
@@ -18335,13 +18335,13 @@ function tp() {
       ? '<button class="run" data-st="dsn">Start ' +
         pf[e + 1].n +
         '<span>new: ' +
-        Kd[pf[e + 1].nw][0] +
+        Jd[pf[e + 1].nw][0] +
         '</span></button>'
       : '') +
     (Af() && e === a ? '<button class="run" data-gm="inn">Walk into your buildings</button>' : '') +
     Vf(e) +
     Zf(e) +
-    (Pf == null ? Qf(e) : '') +
+    (Bf == null ? Qf(e) : '') +
     '<h3 class="ph">Build<span class="mu" id="stH">you have ' +
     lu(t.g) +
     '</span></h3><div class="stbx ds">' +
@@ -18352,7 +18352,7 @@ function tp() {
           '<button style="--k:' +
           au[n] +
           '" class="' +
-          (Pf === 'b:' + n ? 'sel' : t.g < s ? 'poor' : '') +
+          (Bf === 'b:' + n ? 'sel' : t.g < s ? 'poor' : '') +
           '" data-st="dsb" data-k="' +
           n +
           '" data-c="' +
@@ -18360,7 +18360,7 @@ function tp() {
           '">' +
           (n === o.nw && !Mf(e, n) ? '<em>new</em>' : '') +
           ru(n) +
-          Kd[n][0] +
+          Jd[n][0] +
           '<small>' +
           lu(s) +
           '</small></button>'
@@ -18394,7 +18394,7 @@ function tp() {
     vf +
     ' for good, and a thriving district doubles it, even if you move things later.</li><li><b>Reach the number at the top</b> and the next district opens. You can keep building in the old ones. After the fifth, you can walk into every building in the city.</li>' +
     xf(e)
-      .map((t) => '<li><b>' + Kd[t][0] + '.</b> ' + Kd[t][1] + (t === 'ar' ? ' Markets too.' : '') + '</li>')
+      .map((t) => '<li><b>' + Jd[t][0] + '.</b> ' + Jd[t][1] + (t === 'ar' ? ' Markets too.' : '') + '</li>')
       .join('') +
     '</ol></details>'
   );
@@ -18405,9 +18405,9 @@ function ep(t, e) {
     o = n.ds.v,
     s = n.ds.D[o];
   if (t === 'dsh') {
-    Xf = Kf(o);
+    Xf = Jf(o);
   } else if (t === 'dsg') {
-    const t = Jf(o);
+    const t = Kf(o);
     if (!t || t.no || t.c > n.g) {
       return;
     }
@@ -18422,7 +18422,7 @@ function ep(t, e) {
     Xf = null;
     iT('coin');
   } else if (t === 'dsb') {
-    Pf = Pf === 'b:' + e ? null : 'b:' + e;
+    Bf = Bf === 'b:' + e ? null : 'b:' + e;
   } else if (t === 'dsv' || t === 'dsn') {
     if (t === 'dsn') {
       if (!s.hit || n.ds.D[o + 1] || o >= pf.length - 1) {
@@ -18433,45 +18433,45 @@ function ep(t, e) {
     } else {
       n.ds.v = +e;
     }
-    Pf = null;
-    PM(true);
+    Bf = null;
+    BM(true);
     mM();
     return window.scrollTo(0, 0);
   } else if (t === 'dsl') {
     const t = qf(o),
-      e = Pf && Pf[2];
+      e = Bf && Bf[2];
     if (!e || t > n.g || s.z.includes(e) || !Wf(o, e)) {
       return;
     }
     n.g -= t;
     s.z.push(e);
-    Pf = null;
+    Bf = null;
     iT('sold');
   } else if (t === 'dss') {
-    Df(o, Pf);
-    Pf = null;
+    Df(o, Bf);
+    Bf = null;
     iT('coin');
   } else if (t === 'dsp') {
     const t = +e;
     if (!Cf(o, t)) {
-      Pf = Pf === 'z:' + pf[o].z[t] ? null : 'z:' + pf[o].z[t];
-    } else if (typeof Pf === 'string' && Pf[0] === 'b' && !s.b[t]) {
-      if (If(o, Pf.slice(2), t)) {
+      Bf = Bf === 'z:' + pf[o].z[t] ? null : 'z:' + pf[o].z[t];
+    } else if (typeof Bf === 'string' && Bf[0] === 'b' && !s.b[t]) {
+      if (If(o, Bf.slice(2), t)) {
         iT('coin');
       } else {
-        l('toast').textContent = 'You need ' + lu(Tf(o, Pf.slice(2))) + ' for that.';
+        l('toast').textContent = 'You need ' + lu(Tf(o, Bf.slice(2))) + ' for that.';
       }
-    } else if (typeof Pf === 'number' && s.b[Pf] && t !== Pf) {
-      Yf(o, Pf, t);
-      Pf = null;
+    } else if (typeof Bf === 'number' && s.b[Bf] && t !== Bf) {
+      Yf(o, Bf, t);
+      Bf = null;
       iT('coin');
     } else {
-      Pf = Pf === t || !s.b[t] ? null : t;
+      Bf = Bf === t || !s.b[t] ? null : t;
     }
   }
   n.cv = (n.cv || 0) + 1;
   Rf(0);
-  PM();
+  BM();
   cb();
 }
 
@@ -18702,7 +18702,7 @@ function Ap() {
   }
   let n = null;
   e.forEach((e) =>
-    Bu(e, () => {
+    Pu(e, () => {
       const o = hp();
       if (t.g >= o && (!n || o < n.V) && ip().length) {
         n = {
@@ -18716,7 +18716,7 @@ function Ap() {
     return;
   }
   t.agN = c.bt + 8;
-  Bu(n.i, () => {
+  Pu(n.i, () => {
     const t = ip().sort((t, e) => t - e)[0],
       e = Sp(t),
       o = e.reduce((t, e) => (e.v > t.v ? e : t), e[0]),
@@ -18734,7 +18734,7 @@ function Np(t) {
   const e = c.str;
   let n = Infinity,
     o = 0;
-  t.forEach((t) => Bu(t, () => e.ow.filter(Boolean).length < nu(t).P.length && (n = Math.min(n, hp()))));
+  t.forEach((t) => Pu(t, () => e.ow.filter(Boolean).length < nu(t).P.length && (n = Math.min(n, hp()))));
   if (gp()) {
     n = 0;
   } else if (n === Infinity) {
@@ -18768,13 +18768,13 @@ function Np(t) {
   return o;
 }
 
-function Pp(t) {
+function Bp(t) {
   const e = c.str,
     n = hp();
   if (yu || !ip().includes(t) || e.g < n * uu) {
     return;
   }
-  Bp({
+  Pp({
     k: t,
     V: n,
     R: Sp(t),
@@ -18795,7 +18795,7 @@ function Pp(t) {
   });
 }
 
-function Bp(t) {
+function Pp(t) {
   yu = Object.assign(
     {
       p: uu,
@@ -18845,7 +18845,7 @@ function jp(t, e) {
     n.lose(t.w, Math.max(n.p, o, uu), e);
     iT('lost');
   }
-  PM();
+  BM();
   TM();
   Hp();
 }
@@ -18991,20 +18991,20 @@ function Yp(t, e) {
     const t = xu.slice(2);
     return (
       '<div class="stin"><b>' +
-      Kd[t][0] +
+      Jd[t][0] +
       '</b><p>' +
-      Kd[t][1] +
+      Jd[t][1] +
       '</p><p class="mu">Tap an empty plot. The number is what it would add.</p></div>'
     );
   }
   if (xu != null && t.b[xu]) {
     return (
       '<div class="stin"><b>' +
-      Kd[t.b[xu]][0] +
+      Jd[t.b[xu]][0] +
       '</b>' +
       Xp(t) +
       '<p>' +
-      Kd[t.b[xu]][1] +
+      Jd[t.b[xu]][1] +
       '</p><p>' +
       Dp(t.i, t.b, xu) +
       '</p>' +
@@ -19077,7 +19077,7 @@ function Yp(t, e) {
         (pu() ? 'New here' : 'What’s in your box') +
         '</b>' +
         h
-          .map((t) => '<p style="--k:' + au[t] + '"><b class="kn">' + Kd[t][0] + '</b> ' + Kd[t][1] + '</p>')
+          .map((t) => '<p style="--k:' + au[t] + '"><b class="kn">' + Jd[t][0] + '</b> ' + Jd[t][1] + '</p>')
           .join('') +
         '<p class="mu">Tap a building, then an empty plot.</p>'
       : d && a
@@ -19183,7 +19183,7 @@ const _p = (t) => (Wp && Wp.i === t.i && Wp.b === t.b.join() && xu === Wp.x ? Wp
     if (!e) {
       return '';
     }
-    const n = 'Swap this ' + Kd[t.b[e.x]][0] + ' with the lit ' + Kd[t.b[e.y]][0];
+    const n = 'Swap this ' + Jd[t.b[e.x]][0] + ' with the lit ' + Jd[t.b[e.y]][0];
     return (
       '<p class="hnt">' +
       (e.d2
@@ -19197,7 +19197,7 @@ const _p = (t) => (Wp && Wp.i === t.i && Wp.b === t.b.join() && xu === Wp.x ? Wp
       '</p>'
     );
   },
-  Jp = (t) => {
+  Kp = (t) => {
     if (yu || !nu(t.i).P.every((e) => t.b[e])) {
       return '';
     }
@@ -19220,7 +19220,7 @@ const _p = (t) => (Wp && Wp.i === t.i && Wp.b === t.b.join() && xu === Wp.x ? Wp
       : '<button class="passb" data-st="hint">Show me a swap</button>';
   };
 
-function Kp(t, e) {
+function Jp(t, e) {
   const n = c.str,
     o = nu(t.i),
     s = ou(t.i, t.b),
@@ -19282,7 +19282,7 @@ function Kp(t, e) {
             '" data-st="p" data-k="' +
             r +
             '" aria-label="' +
-            Kd[h][0] +
+            Jd[h][0] +
             '">' +
             ru(h) +
             '<b>' +
@@ -19360,7 +19360,7 @@ const $p = (t) => {
 const Zp = () =>
   ae() > 0
     ? 'The old house has made ' +
-      Pt(ae()) +
+      Bt(ae()) +
       '. That’s rent ×' +
       Et(vu()) +
       ', and every 139 more digits doubles it.'
@@ -19494,7 +19494,7 @@ function ab() {
     fu() +
     ' ★</span></div>' +
     '<div class="ctm">' +
-    Ku.map((e) => {
+    Ju.map((e) => {
       const o = t.dn[e],
         a = !!Eu(e) && !o,
         i = $u(e);
@@ -19551,7 +19551,7 @@ function ab() {
             : 'Finish a street next to it first.') +
           '</p><p class="mu">' +
           Object.keys(i.b)
-            .map((t) => Kd[t][0] + ' ×' + i.b[t])
+            .map((t) => Jd[t][0] + ' ×' + i.b[t])
             .join(' · ') +
           '</p>' +
           ($u(s) && n
@@ -19794,8 +19794,8 @@ function cb() {
         .map((t, e) => '<i class="' + (a >= t ? 'on' : '') + '">' + '★'.repeat(e + 1) + ' ' + t + '</i>')
         .join('') +
       '</span></div>' +
-      Kp(n, s) +
-      Jp(n) +
+      Jp(n, s) +
+      Kp(n) +
       Yp(n, s) +
       (r.length
         ? '<h3 class="ph">Your box<span class="mu">' +
@@ -19818,7 +19818,7 @@ function cb() {
                 '</i>' +
                 (l >= 0 ? '<em>+' + Fp(n.i, n.b, 'b:' + t, l) + '</em>' : '') +
                 ru(t) +
-                Kd[t][0] +
+                Jd[t][0] +
                 '</button>',
             )
             .join('') +
@@ -19854,7 +19854,7 @@ function cb() {
             : '')) +
       '<details class="guide"><summary>How the street works</summary><ol><li><b>Visitors</b> pay your rent, so every extra one earns more, even after three stars. A street that’s completely full pays 50% more on top. How many you get depends on where things are. “Next door” means the four sides. Parks also reach the corners.</li>' +
       Object.keys(o.b)
-        .map((t) => '<li><b>' + Kd[t][0] + '.</b> ' + Kd[t][1] + '</li>')
+        .map((t) => '<li><b>' + Jd[t][0] + '.</b> ' + Jd[t][1] + '</li>')
         .join('') +
       eb() +
       '<li><b>Jobs</b> are small plots to fill for quick money. One turns up every five minutes, and up to six wait for you.</li><li><b>Land.</b> The auction climbs until one bidder is left. Bidders who want the whole street hold back early on and go further near the end. If you lose, the plot comes up again, and after a few near misses the room cools down.</li><li><b>The going rate</b> is the same for every plot on a street. It never moves, whoever buys and whatever you paid for the others.</li><li><b>Finishing</b> takes every plot filled and one star. The street stays in your city and keeps paying. Guineas, upgrades, stars and deeds are all yours to keep.</li><li><b>The old house</b> keeps running. The more florins it has made, the more your visitors spend: every 139 digits doubles your rent. Stars, Old money and later games all make it grow faster.</li></ol></details>';
@@ -20033,7 +20033,7 @@ function fb(t) {
     const t = su(ou(99, Rb.b)),
       e = Xm(t, Rb.top);
     xu = null;
-    Km(
+    Jm(
       'str',
       e === 1 ? 1 : 0,
       '+' + lu(wm('str', e)),
@@ -20056,7 +20056,7 @@ function fb(t) {
     );
     xu = t ? t.x : null;
   } else if (o === 'bid') {
-    return Pp(xu);
+    return Bp(xu);
   } else if (o === 'up' || o === 'mx') {
     const t = cu.find((t) => t[0] === s);
     let e = 0;
@@ -20083,7 +20083,7 @@ function fb(t) {
     n.v = 'city';
     n.rv = {};
     if (n.op.length) {
-      Pu(Lu()[0].i);
+      Bu(Lu()[0].i);
     }
     nb = -1;
     xu = null;
@@ -20092,7 +20092,7 @@ function fb(t) {
     LT('S');
     l('toast').textContent = e + ' is open: ' + dk(t, 'star') + ', ' + dk(t, 'deed') + ' to spend.';
     Hb = Rb = null;
-    PM(true);
+    BM(true);
     mM();
     return window.scrollTo(0, 0);
   } else if (o === 'dd') {
@@ -20105,14 +20105,14 @@ function fb(t) {
   } else if (o === 'ddb') {
     n.dd = {};
   } else if (o === 'see') {
-    n.see = +s >= 0 && !n.dn[+s] && Pu(+s) ? -1 : +s;
+    n.see = +s >= 0 && !n.dn[+s] && Bu(+s) ? -1 : +s;
     n.v = +s < 0 && Zu() ? 'city' : 'map';
     xu = null;
-    PM();
+    BM();
     mM();
     return window.scrollTo(0, 0);
   } else if (o === 'sw') {
-    Pu(+s);
+    Bu(+s);
   } else if (o === 'fl1') {
     if (zu(i.i, xu)) {
       iT('coin');
@@ -20139,7 +20139,7 @@ function fb(t) {
     Mu(+s);
     n.v = 'map';
     n.see = -1;
-    PM(true);
+    BM(true);
     mM();
     return window.scrollTo(0, 0);
   } else if (o === 'pza') {
@@ -20165,7 +20165,7 @@ function fb(t) {
     ob = 0;
   }
   n.cv = (n.cv || 0) + 1;
-  PM();
+  BM();
   cb();
 }
 
@@ -20177,7 +20177,7 @@ function pb() {
   for (let e = 0; e < 20; e++) {
     const e = [];
     pi.forEach(
-      (n) => mi(n[0]) < n[5] && Pi().l >= Ci(n[0]) && e.push([Ni(n), () => (t.up[n[0]] = mi(n[0]) + 1)]),
+      (n) => mi(n[0]) < n[5] && Bi().l >= Ci(n[0]) && e.push([Ni(n), () => (t.up[n[0]] = mi(n[0]) + 1)]),
     );
     [
       ['pat', 'ring'],
@@ -20406,7 +20406,7 @@ const Sb = ['rb', 'eq'],
       from: 'the Rulebook',
       N: 20,
       pc: (t) => 4 + Math.round(0.55 * t),
-      name: (t) => Pb[t].n,
+      name: (t) => Bb[t].n,
       pn: 'Write a line of working',
       pw: '+25% to everything, and it’s needed to finish',
       up: [
@@ -20613,7 +20613,7 @@ const Nb = [
   },
 ];
 
-const Pb = [
+const Bb = [
   {
     n: 'First Principles',
     f: ['*', 0, 1],
@@ -20756,7 +20756,7 @@ const Pb = [
   },
 ];
 
-const Bb = (t, e) =>
+const Pb = (t, e) =>
   Math.pow(
     {
       rb: 0.19,
@@ -20838,12 +20838,12 @@ function Xb(t) {
       mn: 3,
       mN: 0,
     };
-    Jb(t, 0);
+    Kb(t, 0);
   }
   return c.cg[t];
 }
 
-function Jb(t, e) {
+function Kb(t, e) {
   const n = c.cg[t];
   n.i = e;
   n.t = 0;
@@ -20855,7 +20855,7 @@ function Jb(t, e) {
   };
   n.n = Math.min(Yb(t, 'beg'), 3);
   n.best = 0;
-  n.g = e < Lb[t].N ? 20 * Bb(t, e) * jb[t][e][0] : 0;
+  n.g = e < Lb[t].N ? 20 * Pb(t, e) * jb[t][e][0] : 0;
   n.q = 1;
   if (t === 'rb') {
     if (e < Lb.rb.N) {
@@ -20870,8 +20870,8 @@ function Jb(t, e) {
   Ob = null;
 }
 
-const Kb = (t, e) => {
-  const n = Pb[t].v.length,
+const Jb = (t, e) => {
+  const n = Bb[t].v.length,
     o = Lb.eq.pc(t);
   let s = 2;
   for (let t = 0; t < n - 2; t++) {
@@ -20882,10 +20882,10 @@ const Kb = (t, e) => {
   return Math.min(n, s);
 };
 
-const Qb = (t) => (t.i < 20 && t.n < Lb.eq.pc(t.i) && Kb(t.i, t.n + 1) > Kb(t.i, t.n) ? Kb(t.i, t.n) : -1),
+const Qb = (t) => (t.i < 20 && t.n < Lb.eq.pc(t.i) && Jb(t.i, t.n + 1) > Jb(t.i, t.n) ? Jb(t.i, t.n) : -1),
   $b = 'abqesmp',
-  Zb = (t, e) => Mb(Pb[t].f, (n) => (e[n] == null ? null : Pb[t].v[e[n]])) || 1,
-  tm = (t, e) => Tb(Pb[t].f).every((t) => e[t] != null),
+  Zb = (t, e) => Mb(Bb[t].f, (n) => (e[n] == null ? null : Bb[t].v[e[n]])) || 1,
+  tm = (t, e) => Tb(Bb[t].f).every((t) => e[t] != null),
   em = (t) =>
     t >= 1e12
       ? Et(t)
@@ -20911,7 +20911,7 @@ function im(t) {
   if (t === 'rb') {
     return 100 * n * Math.pow(am(t) && Hb ? Hb.now : sm(e.i, e.R), 3);
   }
-  return 100 * n * Math.pow(Math.min(1, Zb(e.i, e.p) / Pb[e.i].top), 0.12);
+  return 100 * n * Math.pow(Math.min(1, Zb(e.i, e.p) / Bb[e.i].top), 0.12);
 }
 
 const rm = (t, e, n) => {
@@ -20922,7 +20922,7 @@ const rm = (t, e, n) => {
     !c.cg || !c.cg[t] || zb(t) ? 0 : im(t) * Cb.reduce((e, n) => e * rm(t, n[0]), 1) * Gb(t) * Ub(t),
   cm = (t, e) =>
     e[1] *
-    Bb(t, c.cg[t].i) *
+    Pb(t, c.cg[t].i) *
     jb[t][c.cg[t].i][0] *
     Math.pow(e[2], c.cg[t].u[e[0]] || 0) *
     Math.pow(0.8, Yb(t, 'ups')),
@@ -20930,7 +20930,7 @@ const rm = (t, e, n) => {
     const e = c.cg[t],
       n = jb[t][e.i];
     return (
-      Bb(t, e.i) *
+      Pb(t, e.i) *
       n[1] *
       Math.pow(n[2], Math.max(0, e.n - 0.5 * Math.min(3, Yb(t, 'beg')))) *
       Math.pow(0.85, Yb(t, 'pcs')) *
@@ -21221,14 +21221,14 @@ function Am(t, e) {
   return n(t);
 }
 
-const Nm = (t, e) => '<b>' + xb[$b[e]] + '</b><small>' + Pb[t].v[e] + '</small>';
+const Nm = (t, e) => '<b>' + xb[$b[e]] + '</b><small>' + Bb[t].v[e] + '</small>';
 
-function Pm(t, e) {
+function Bm(t, e) {
   const n = c.cg.eq,
-    o = Pb[t],
+    o = Bb[t],
     s = e ? n.dn[t].p : n.p,
     a = e ? n.dn[t].m : n.m,
-    i = e ? o.v.length : Kb(t, n.n),
+    i = e ? o.v.length : Jb(t, n.n),
     r = Zb(t, s),
     l = Object.values(s),
     h = tm(t, s);
@@ -21302,7 +21302,7 @@ function Pm(t, e) {
   );
 }
 
-const Bm = (t, e, n) => {
+const Pm = (t, e, n) => {
   const o = c.cg[t];
   return (
     '<div class="buy"><b>' +
@@ -21347,7 +21347,7 @@ function jm(t) {
       ' done</span></h3><div class="stin"><b>The letter ' +
       xb[$b[a]] +
       ', worth ' +
-      Pb[e.i].v[a] +
+      Bb[e.i].v[a] +
       '</b><p>Going rate <b>' +
       fm(t, s) +
       '</b>.</p><div class="strv">' +
@@ -21501,7 +21501,7 @@ function Rm() {
         ? Rp('Going for the letter', (e) => fm(t, e), 'every letter', 'this one', 'data-cg="drop"')
         : {
             rb: Sm,
-            eq: Pm,
+            eq: Bm,
           }[t](a, s));
     if (s) {
       o +=
@@ -21529,7 +21529,7 @@ function Rm() {
             : '') +
         jm(t) +
         '<h3 class="ph">Earnings<span id="cgR2" class="mu"></span></h3>' +
-        Cb.map((e, o) => Bm(t, e, n.up[o])).join('');
+        Cb.map((e, o) => Pm(t, e, n.up[o])).join('');
     }
     o += Im(t);
   }
@@ -21824,7 +21824,7 @@ function Um(t) {
     '">full pay from ' +
     _m(a.top) +
     '</i></span></div>' +
-    Kp(
+    Jp(
       {
         i: 99,
         b: a.b,
@@ -21848,14 +21848,14 @@ function Um(t) {
               '</i>' +
               (h >= 0 ? '<em>+' + Fp(99, a.b, 'b:' + t, h) + '</em>' : '') +
               ru(t) +
-              Kd[t][0] +
+              Jd[t][0] +
               '</button>',
           )
           .join('') +
         '</div>'
       : '') +
     (typeof xu === 'string'
-      ? '<p class="rule">' + Kd[xu.slice(2)][0] + ': ' + Kd[xu.slice(2)][1] + '</p>'
+      ? '<p class="rule">' + Jd[xu.slice(2)][0] + ': ' + Jd[xu.slice(2)][1] + '</p>'
       : '') +
     Xp({
       i: 99,
@@ -21863,14 +21863,14 @@ function Um(t) {
     }) +
     (l.length
       ? ''
-      : Jp({
+      : Kp({
           i: 99,
           b: a.b,
         })) +
     '<button class="run" data-st="hand"' +
     (l.length ? ' disabled' : '') +
     '>Hand it in<span>' +
-    (l.length ? 'use every building' : 'pays ' + Jm(Xm(i, a.top))) +
+    (l.length ? 'use every building' : 'pays ' + Km(Xm(i, a.top))) +
     '</span></button><p class="rule">A small corner for somebody else. It doesn’t have to be perfect: ' +
     _m(a.top) +
     ' visitors gets full pay, and close gets you some of it.</p>'
@@ -21879,9 +21879,9 @@ function Um(t) {
 
 const _m = (t) => Math.ceil(0.9 * t),
   Xm = (t, e) => (t >= _m(e) ? 1 : t >= 0.8 * e ? 0.6 : t >= 0.65 * e ? 0.3 : 0.1),
-  Jm = (t) => (bp() > 20 ? Math.round(gm('str', t) / bp() / 60) + ' minutes of rent' : lu(gm('str', t)));
+  Km = (t) => (bp() > 20 ? Math.round(gm('str', t) / bp() / 60) + ' minutes of rent' : lu(gm('str', t)));
 
-function Km(t, e, n, o) {
+function Jm(t, e, n, o) {
   (t === 'str' ? c.str : c.cg[t]).ml = {
     ok: e,
     a: n,
@@ -21890,7 +21890,7 @@ function Km(t, e, n, o) {
   Rb = null;
   Ob = null;
   iT(e ? 'sold' : 'lost');
-  PM();
+  BM();
 }
 
 function Qm(t, e, n) {
@@ -21926,7 +21926,7 @@ function $m(t) {
       return;
     }
     xm(t.R.slice(1).concat(a));
-    return PM();
+    return BM();
   }
   if (s === 'slot' || s === 'hand') {
     const t = o.see >= 0,
@@ -21936,13 +21936,13 @@ function $m(t) {
     Zm(n.p, s === 'slot' ? 's' : 'h', +a);
     if (tm(e, n.p)) {
       const o = Zb(e, n.p);
-      if (o >= Pb[e].s[0] * 0.999999) {
+      if (o >= Bb[e].s[0] * 0.999999) {
         n.m |= 1;
       }
-      if (Math.abs(o - Pb[e].s[1]) < 1e-6) {
+      if (Math.abs(o - Bb[e].s[1]) < 1e-6) {
         n.m |= 2;
       }
-      if (Math.abs(o - Pb[e].s[2]) < 1e-6) {
+      if (Math.abs(o - Bb[e].s[2]) < 1e-6) {
         n.m |= 4;
       }
       if (n.m !== i) {
@@ -21961,13 +21961,13 @@ function $m(t) {
   } else if (s === 'prove') {
     const t = Mb(Rb.f, (t) => Rb.v[Rb.p[t]]);
     if (Math.abs(t - Rb.t) < 1e-6) {
-      Km(n, 1, '+' + fm(n, wm(n, 1)), 'It makes ' + em(t) + '.');
+      Jm(n, 1, '+' + fm(n, wm(n, 1)), 'It makes ' + em(t) + '.');
     } else if (!Rb.tr) {
       Rb.tr = 1;
       l('toast').textContent = 'That makes ' + em(t) + '. One more try.';
       iT('lost');
     } else {
-      Km(
+      Jm(
         n,
         0,
         Yb('eq', 'sp') ? '+' + fm(n, wm(n, 0.15 * Yb('eq', 'sp'))) : (wm(n, 0), 'No'),
@@ -21975,11 +21975,11 @@ function $m(t) {
       );
     }
   } else if (s === 'pskip') {
-    (wm(n, 0), Km(n, 0, 'Skipped', ''));
+    (wm(n, 0), Jm(n, 0, 'Skipped', ''));
   } else if (s === 'say') {
     const t = Rb,
       e = a === t.t;
-    Km(n, e ? 1 : 0, e ? '+' + fm(n, wm(n, 1)) : (wm(n, 0), 'No'), 'It was: ' + Dm[t.t].toLowerCase() + '.');
+    Jm(n, e ? 1 : 0, e ? '+' + fm(n, wm(n, 1)) : (wm(n, 0), 'No'), 'It was: ' + Dm[t.t].toLowerCase() + '.');
   } else if (s === 'up' || s === 'mx') {
     const t = Cb.find((t) => t[0] === a);
     let e = 0;
@@ -22005,7 +22005,7 @@ function $m(t) {
     if (e < 0 || o.g < t * uu) {
       return;
     }
-    Bp({
+    Pp({
       V: t,
       R: Hm(o).map(([t, e]) => ({
         w: t,
@@ -22020,7 +22020,7 @@ function $m(t) {
         o.rv = null;
         o.q = Math.max(0.1, Math.min(4, (o.q || 1) * Math.pow(n, 0.35)));
         if (Yb('eq', 'au')) {
-          const t = Tb(Pb[o.i].f)
+          const t = Tb(Bb[o.i].f)
             .filter((t) => o.p[t] == null)
             .map((t) => [
               Zb(
@@ -22065,11 +22065,11 @@ function $m(t) {
           }
         : {},
     );
-    Jb(n, o.i + 1);
+    Kb(n, o.i + 1);
     iT('sold');
     LT('S');
     l('toast').textContent = e + ' is finished: ' + dk(t, 'star') + '.';
-    PM(true);
+    BM(true);
     mM();
     return window.scrollTo(0, 0);
   } else if (s === 'dd') {
@@ -22085,11 +22085,11 @@ function $m(t) {
     o.v = 'main';
     Ob = null;
     Hb = null;
-    PM();
+    BM();
     mM();
     return window.scrollTo(0, 0);
   }
-  PM();
+  BM();
   Rm();
 }
 
@@ -22132,7 +22132,7 @@ function tg() {
     Fv(c.eqn) +
     '</div></div><div class="stin"><p>Every florin, every price and every room ran on this. You bought it one letter at a time.</p><p>So change it. Write any equation you want, watch it run, and when you find one you like, start the whole game over in a reality that runs on that instead. This one stays here, and you can come back to it whenever you want.</p></div>' +
     '<button class="run" data-wr="sand">' +
-    (Bv().list.some((t) => t.id === 'box') ? 'Back to your equation' : 'Write your own equation') +
+    (Pv().list.some((t) => t.id === 'box') ? 'Back to your equation' : 'Write your own equation') +
     '</button>' +
     '<div class="stl">' +
     [
@@ -22157,7 +22157,7 @@ const eg = ['mi', 'mk', 'ho', 'pa', 'sh', 'fa', 'cl', 'li', 'st', 'th', 'hl', 'a
       fw: 'Trees hold the rain',
       g: 1e6,
       hp: 'River keeper',
-      do: 'Spin the wheel with your finger. It keeps coasting after you let go.',
+      do: 'Swipe the wheel to spin it. It keeps coasting after you let go.',
       up: [
         ['a', 'Bigger buckets', 'more water each turn', 10, 1.15],
         ['b', 'Wider wheel', 'water ×1.6', 150, 7, 0, 1.6],
@@ -22569,7 +22569,7 @@ const qg = (t) => {
 function Ag(t) {
   const e = c.inn.r[t];
   if (t === 'ba') {
-    return e.n * Pg();
+    return e.n * Bg();
   }
   let n = Eg(t) * Lg(t);
   if (t === 'li') {
@@ -22585,9 +22585,9 @@ function Ag(t) {
 }
 
 const Ng = () => (0.2 + c.inn.r.li.x.t[0]) * Math.pow(1.15, vg('li', 't0')),
-  Pg = () =>
+  Bg = () =>
     0.0015 * (1 + 0.25 * vg('ba', 'i')) * (1 + 0.15 * Math.log10(Lg('ba'))) * (c.inn.r.ba.h ? 1 : 0.5),
-  Bg = () => Math.min(1e300, 100 * Math.pow(5, vg('ba', 'v')));
+  Pg = () => Math.min(1e300, 100 * Math.pow(5, vg('ba', 'v')));
 
 const jg = (t) => (c.inn.r[t].h ? 1 / 3 : 0.07),
   Og = () => 14 * Math.pow(1.5, vg('mi', 'c')),
@@ -22606,7 +22606,7 @@ function Ig(t) {
     return (e.h ? 1 : 0.2) + (Hg() > 0.5 ? 1 : 0);
   }
   if (t === 'ba') {
-    return e.n < Bg() ? 1 : 0;
+    return e.n < Pg() ? 1 : 0;
   }
   return e.h ? 1 : 0.2;
 }
@@ -22619,7 +22619,7 @@ function Dg(t, e) {
     return 0;
   }
   if (t === 'ba') {
-    e = Math.max(0, Math.min(e, Bg() - n.n));
+    e = Math.max(0, Math.min(e, Pg() - n.n));
     n.n += e;
     n.m = Math.max(n.m, n.n);
   } else {
@@ -22642,9 +22642,9 @@ function Yg(t) {
       return;
     }
     if (o === 'ba') {
-      const e = Bg();
+      const e = Pg();
       if (s.n < e) {
-        Dg(o, s.n * (Math.exp(Math.min(50, Pg() * t * n)) - 1));
+        Dg(o, s.n * (Math.exp(Math.min(50, Bg() * t * n)) - 1));
       }
     } else if (o === 'li') {
       const e = s.x.t;
@@ -22680,9 +22680,9 @@ function Yg(t) {
       if (!wn) {
         l('toast').textContent = fg()
           ? 'Every building in the city is running. The Rulebook is open.'
-          : Kd[o][0] +
+          : Jd[o][0] +
             ' finished. Every building pays double' +
-            (t ? ', and the ' + Kd[t][0] + ' is open.' : '.');
+            (t ? ', and the ' + Jd[t][0] + ' is open.' : '.');
         iT('sgrade');
         LT('S');
       }
@@ -22703,7 +22703,7 @@ function zg(t, e) {
 
 const Gg = (t, e) =>
     e[0] === 'v'
-      ? Bg() * 0.5
+      ? Pg() * 0.5
       : e[0] === 'i'
         ? 40 * Math.pow(1e3, Math.pow(vg(t, 'i'), 1.25))
         : e[3] * Math.pow(e[4], vg(t, e[0])),
@@ -22735,10 +22735,10 @@ function Xg(t) {
     return (e.x.p || 0) >= ig(e.x.l || 0);
   }
   if (t === 'th') {
-    return c.bt - (e.x.at || 0) >= Jg();
+    return c.bt - (e.x.at || 0) >= Kg();
   }
   if (t === 'ba') {
-    return e.n >= Bg() * 0.999 && !e.hit;
+    return e.n >= Pg() * 0.999 && !e.hit;
   }
   if (t === 'cl') {
     return Hg() <= (e.h ? 0.5 : 0);
@@ -22749,8 +22749,8 @@ function Xg(t) {
   return false;
 }
 
-const Jg = () => 45 + 10 * vg('th', 'c'),
-  Kg = (t) => 0.55 * Math.pow(Math.min(t, Jg()), 1.32),
+const Kg = () => 45 + 10 * vg('th', 'c'),
+  Jg = (t) => 0.55 * Math.pow(Math.min(t, Kg()), 1.32),
   Qg = [6, 14, 32, 75, 180],
   $g = () => Qg.slice(0, 3 + vg('st', 'c'));
 
@@ -22903,32 +22903,30 @@ const dw = {
       aw('speed', 298, 184, 11, '#a9c6d8');
       aw(Math.round(100 * o) + '%', 298, 28, 12, '#e9f6ff');
     },
-    at: (t, e) => Math.atan2(e - 118, t - 180),
     down(t, e, n) {
-      t.p = this.at(e, n);
+      t.p = [e, n];
     },
     move(t, e, n) {
-      if (t.p == null) {
-        return (t.p = this.at(e, n));
+      if (!t.p) {
+        return (t.p = [e, n]);
       }
-      const o = this.at(e, n);
-      let s = o - t.p;
-      if (s > Math.PI) {
-        s -= tw;
-      }
-      if (s < -Math.PI) {
-        s += tw;
-      }
-      t.p = o;
-      if (Math.abs(s) < 0.004) {
+      const o = e - t.p[0],
+        s = n - t.p[1],
+        a = Math.hypot(o, s);
+      if (a < 1) {
         return;
       }
-      if (Math.abs(s) > 0.03) {
-        t.dir = s > 0 ? 1 : -1;
+      const i = (t.p[0] - 180) * s - (t.p[1] - 118) * o;
+      t.p = [e, n];
+      if (Math.abs(i) > a * 12) {
+        t.dir = i > 0 ? 1 : -1;
       }
-      const a = c.inn.r.mi;
-      a.x.w = Math.min(1, Math.max(a.x.w || 0, jg('mi')) + Math.min(0.4, Math.abs(s)) * 0.055);
-      t.a += s * 0.35;
+      const r = c.inn.r.mi;
+      r.x.w = Math.min(1, Math.max(r.x.w || 0, jg('mi')) + Math.min(120, a) * 0.0022);
+      t.a += (t.dir * a) / 230;
+    },
+    up(t) {
+      t.p = null;
     },
   },
   mk: {
@@ -23641,8 +23639,8 @@ const dw = {
     },
     draw(t, e) {
       const n = c.inn.r.th,
-        o = Math.min(Jg(), c.bt - (n.x.at || 0)),
-        s = o / Jg();
+        o = Math.min(Kg(), c.bt - (n.x.at || 0)),
+        s = o / Kg();
       nw(0, 0, 360, 240, 0, '#2a1210');
       Zg.fillStyle = 'rgba(255,226,160,' + (0.12 + 0.25 * s) + ')';
       Zg.beginPath();
@@ -23704,10 +23702,10 @@ const dw = {
       }
       o.x.at = c.bt;
       t.f = 1.2;
-      rw('th', Kg(s), 180, 60, 1);
+      rw('th', Jg(s), 180, 60, 1);
       lw(180, 90, 10 + Math.min(40, s), '#ffe08a', 130);
       mw('coin');
-      if (s >= Jg()) {
+      if (s >= Kg()) {
         iT('sold');
       }
     },
@@ -23955,7 +23953,7 @@ const dw = {
     },
     draw(t, e) {
       const n = c.inn.r.ba,
-        o = Math.min(1, n.n / Bg());
+        o = Math.min(1, n.n / Pg());
       nw(0, 0, 360, 240, 0, '#1b1a26');
       nw(54, 20, 252, 206, 14, '#4a4a5e');
       nw(68, 34, 224, 178, 8, '#12111a');
@@ -23999,14 +23997,14 @@ const dw = {
         return;
       }
       const n = c.inn.r.ba;
-      if (n.n >= Bg()) {
+      if (n.n >= Pg()) {
         return;
       }
       t.b.push({
         x: Math.max(90, Math.min(270, e)),
         t: 0,
       });
-      const o = Dg('ba', n.n * Math.max(0.004, Pg() * 0.8));
+      const o = Dg('ba', n.n * Math.max(0.004, Bg() * 0.8));
       cg.F.push({
         x: e,
         y: 60,
@@ -24332,7 +24330,7 @@ function Ew() {
           '<button data-in="go" data-k="' +
           e +
           '" aria-label="' +
-          Kd[e][0] +
+          Jd[e][0] +
           '" class="' +
           (t.v === e ? 'on' : '') +
           '" style="--k:' +
@@ -24367,16 +24365,16 @@ const Aw = (t, e) => {
       return 'you have ' + pm(c.inn.r.li.x.t[+e[0][1]]);
     }
     if (e[0] === 'v') {
-      return 'holds ' + pm(Bg());
+      return 'holds ' + pm(Pg());
     }
     if (e[0] === 'i') {
-      return '+' + (Pg() * 100).toFixed(Pg() < 0.1 ? 2 : 0) + '% a second now';
+      return '+' + (Bg() * 100).toFixed(Bg() < 0.1 ? 2 : 0) + '% a second now';
     }
     return '';
   },
   Nw = (t) => (t >= 1.095 ? Math.round(100 * (t - 1)) : (100 * (t - 1)).toFixed(1)) + '%';
 
-function Pw(t, e) {
+function Bw(t, e) {
   const n = vg(t, e[0]);
   return (
     '<div class="buy"><b>' +
@@ -24404,7 +24402,7 @@ function Pw(t, e) {
   );
 }
 
-const Bw = () => {
+const Pw = () => {
   const t = c.inn.r.au.x,
     e = t.l || 0,
     n = ag[e % ag.length],
@@ -24438,7 +24436,7 @@ const jw = () => pm(Math.pow(10, Math.min(300, c.inn.r.au.x.p || 0)));
 
 function Ow() {
   if (l('inAu')) {
-    l('inAu').innerHTML = Bw();
+    l('inAu').innerHTML = Pw();
   }
 }
 
@@ -24449,7 +24447,7 @@ function Hw(t) {
     s = e.n[t] || 0,
     a = [];
   a.push([
-    o ? sg[t].fw : 'The ' + Kd[n][0] + ' will help here once it opens',
+    o ? sg[t].fw : 'The ' + Jd[n][0] + ' will help here once it opens',
     o ? Lw(qg(t)) : '',
     o ? n : '',
   ]);
@@ -24458,7 +24456,7 @@ function Hw(t) {
       ? 'You built ' +
         dk(
           s,
-          Kd[t][0],
+          Jd[t][0],
           {
             ho: 'Homes',
             li: 'Libraries',
@@ -24503,7 +24501,7 @@ function Rw(t) {
     ';--k:' +
     au[t] +
     '"><div class="stt"><b>' +
-    Kd[t][0] +
+    Jd[t][0] +
     '</b><span>' +
     (e.hit ? 'finished, and still running' : 'makes ' + n.it) +
     '</span></div>' +
@@ -24514,7 +24512,7 @@ function Rw(t) {
     '"></canvas></div><p class="indo">' +
     n.do +
     '</p>' +
-    (t === 'au' ? '<div id="inAu">' + Bw() + '</div>' : '') +
+    (t === 'au' ? '<div id="inAu">' + Pw() + '</div>' : '') +
     (e.hit
       ? '<p class="rule">' +
         (t === 'ba'
@@ -24554,7 +24552,7 @@ function Rw(t) {
         lu(mg(t)) +
         '</button></div>') +
     '<h3 class="ph">Upgrades<button class="inall" data-in="all">Buy all I can</button></h3>' +
-    n.up.map((e) => Pw(t, e)).join('') +
+    n.up.map((e) => Bw(t, e)).join('') +
     Hw(t) +
     '<details class="guide"><summary>How this one works</summary><ol>' +
     n.how.map((t) => '<li>' + t + '</li>').join('') +
@@ -24586,7 +24584,7 @@ function Iw() {
               '">' +
               qw(n) +
               '<b>' +
-              Kd[n][0] +
+              Jd[n][0] +
               '</b><small id="ina_' +
               n +
               '"></small><em id="inr_' +
@@ -24601,7 +24599,7 @@ function Iw() {
               '">' +
               qw(n) +
               '<b>' +
-              Kd[n][0] +
+              Jd[n][0] +
               '</b><small>' +
               (o === ng + e ? 'opens next' : 'locked') +
               '</small></div>';
@@ -24786,7 +24784,7 @@ function Ww(t) {
     LT('S');
   }
   hg = null;
-  PM();
+  BM();
   Fw();
 }
 
@@ -24917,7 +24915,7 @@ function _w() {
     b === 'inn' ? Ew() : Uw();
   }
   const s = {
-    old: () => Pt(ne()),
+    old: () => Bt(ne()),
     str: () => pm(bp()) + '/s',
     inn: () => (c.inn ? ug() + ' / ' + eg.length : 'new'),
   };
@@ -25010,11 +25008,11 @@ const Xw = (t, e, n) => {
     }
     return [t, e, n];
   },
-  Jw = (t) => (t === Infinity ? null : Xw(t < 0 ? -1 : 1, 0, Math.abs(t))),
-  Kw = (t) => Xw(1, 1, t),
+  Kw = (t) => (t === Infinity ? null : Xw(t < 0 ? -1 : 1, 0, Math.abs(t))),
+  Jw = (t) => Xw(1, 1, t),
   Qw = (t) => [t[0] ? 1 : 0, t[1], t[2]],
   $w = (t) =>
-    !t || t[0] <= 0 ? null : t[1] === 0 ? Jw(Math.log10(t[2])) : t[2] < 0 ? Jw(t[2]) : Xw(1, t[1] - 1, t[2]),
+    !t || t[0] <= 0 ? null : t[1] === 0 ? Kw(Math.log10(t[2])) : t[2] < 0 ? Kw(t[2]) : Xw(1, t[1] - 1, t[2]),
   Zw = (t) =>
     !t
       ? null
@@ -25050,7 +25048,7 @@ function nv(t, e) {
     return t;
   }
   if (t[1] === 0 && e[1] === 0) {
-    return Jw(t[0] * t[2] + e[0] * e[2]);
+    return Kw(t[0] * t[2] + e[0] * e[2]);
   }
   if (ev(Qw(t), Qw(e)) < 0) {
     [t, e] = [e, t];
@@ -25121,7 +25119,7 @@ function iv(t) {
     while (e < 12) {
       n += Math.log10(++e);
     }
-    return Kw(
+    return Jw(
       e * (Math.log10(e) - 0.4342944819) +
         0.5 * Math.log10(2 * Math.PI * e) +
         0.4342944819 / (12 * e) -
@@ -25129,7 +25127,7 @@ function iv(t) {
         n,
     );
   }
-  return t[2] < 0 ? [1, 0, 1] : Zw(ov(t, nv($w(t), Jw(-0.4342944819))));
+  return t[2] < 0 ? [1, 0, 1] : Zw(ov(t, nv($w(t), Kw(-0.4342944819))));
 }
 
 function rv(t) {
@@ -25283,7 +25281,7 @@ function dv(t) {
 
 function uv(t, e) {
   if (typeof t === 'number') {
-    return Jw(t);
+    return Kw(t);
   }
   if (typeof t === 'string') {
     return e[t];
@@ -25401,13 +25399,13 @@ function mv(t) {
 
 const gv = (t) => 1 + t.t / Math.max(1, t.q),
   wv = (t) => ({
-    a: Kw(t.a),
-    b: Kw(t.b),
-    q: Kw(t.q),
-    e: Jw(gv(t)),
-    s: Kw(t.s),
-    m: Kw(t.m),
-    p: Kw(t.p),
+    a: Jw(t.a),
+    b: Jw(t.b),
+    q: Jw(t.q),
+    e: Kw(gv(t)),
+    s: Jw(t.s),
+    m: Jw(t.m),
+    p: Jw(t.p),
   }),
   vv = (t) => t.a + t.b + t.q + t.t + t.s + t.m + t.p;
 
@@ -25463,9 +25461,9 @@ let Lv = null,
   Ev = 999,
   Av = 0,
   Nv = [],
-  Pv = null;
+  Bv = null;
 
-function Bv() {
+function Pv() {
   if (!Lv) {
     try {
       Lv = JSON.parse(Cv(Tv) || 'null');
@@ -25480,10 +25478,10 @@ function Bv() {
   return Lv;
 }
 
-const jv = () => !!c && (!!c.box || !!c.rid || Bv().list.length > 0),
+const jv = () => !!c && (!!c.box || !!c.rid || Pv().list.length > 0),
   Ov = (t) => (t === 'box' ? 'The sandbox' : t === 0 ? 'The first reality' : 'Reality ' + (t + 1)),
   Hv = () => !!(c.cg && c.cg.eq && zb('eq')),
-  Rv = () => c.box || Hv() || Bv().list.some((t) => t.id === 'box'),
+  Rv = () => c.box || Hv() || Pv().list.some((t) => t.id === 'box'),
   Iv = () =>
     c.box
       ? 'nothing to lose'
@@ -25493,14 +25491,14 @@ const jv = () => !!c && (!!c.box || !!c.rid || Bv().list.length > 0),
           ? 'on ' +
             (Fb('eq') ? 'the Equation' : Fb('rb') ? 'the Rulebook' : dg() ? 'the buildings' : 'the City')
           : Ga()
-            ? 'Renown ' + Pi().l
+            ? 'Renown ' + Bi().l
             : (c.st.prest || 0) > 0
               ? 'prestige ' + c.st.prest
               : 'just started',
   Fv = (t) => pv(dv(dv(t || hv).ok ? t || hv : hv).f);
 
 function Dv() {
-  const t = Bv(),
+  const t = Pv(),
     e = Sv(),
     n =
       t.list.find((t) => t.id === e) ||
@@ -25510,7 +25508,7 @@ function Dv() {
       t.list[t.list.length - 1]);
   n.eqn = c.eqn || '';
   n.at = Iv();
-  n.d = Pt(ae());
+  n.d = Bt(ae());
   n.s = c.box ? 0 : fu() + Sb.reduce((t, e) => t + Db(e), 0);
   n.t = Date.now();
   qv(Tv, JSON.stringify(t));
@@ -25546,7 +25544,7 @@ function Wv(t, e) {
   Av = 0;
   Ev = 999;
   Nv = [];
-  Jk.length = 0;
+  Kk.length = 0;
   m = 'a';
   if (e) {
     c = Ft();
@@ -25554,7 +25552,7 @@ function Wv(t, e) {
     c.ts = c.tHi = Date.now();
   } else {
     n.opt = o;
-    BM(n, true);
+    PM(n, true);
   }
   c.opt = o;
   c.hp = Object.assign({}, s, c.hp);
@@ -25567,7 +25565,7 @@ function Wv(t, e) {
     c.lastTab && c.lastTab !== 'set' && c.lastTab !== 're' && bn(c.lastTab) ? c.lastTab : c.box ? 'wr' : 'a';
   gS();
   nt();
-  PM(true);
+  BM(true);
   mM();
   window.scrollTo(0, 0);
   return true;
@@ -25588,7 +25586,7 @@ function Vv(t, e) {
 
 const zv = () => (Cv(Tv + 'box') ? Wv('box') : Wv('box', (t) => Vv(t))),
   Gv = (t) => {
-    const e = Bv(),
+    const e = Pv(),
       n = e.n;
     if (
       Wv(n, (e) => {
@@ -25613,10 +25611,10 @@ const _v = (t, e, n) => ({
     m: zt(on()),
     p: zt(sn()),
   }),
-  Xv = () => _v(rn(), rt(), Pe()),
-  Jv = () => uv(kv(c.eqn).f, wv(Xv()));
+  Xv = () => _v(rn(), rt(), Be()),
+  Kv = () => uv(kv(c.eqn).f, wv(Xv()));
 
-function Kv(t, e) {
+function Jv(t, e) {
   const n = kv(t).f,
     o = (t) => {
       const e = uv(n, wv(t));
@@ -25653,7 +25651,7 @@ function ty() {
   if (e > (c.shT || 0)) {
     c.shT = e;
   }
-  const n = Jv();
+  const n = Kv();
   if (n && (!c.bx || ev(n, c.bx) > 0)) {
     c.bx = n;
   }
@@ -25804,7 +25802,7 @@ function ry(t) {
   const e = dv(t).f,
     n = new Set(fv(e)),
     o = 'abqesmp'.split('').filter((t) => !n.has(t)),
-    s = Kv(t, mv(120)),
+    s = Jv(t, mv(120)),
     a = 'abqes'.split('').filter((t) => n.has(t) && s[t][0] < 0 && ev(s[t], [-1, 0, 0.005]) < 0),
     i = (t) =>
       t
@@ -25814,7 +25812,7 @@ function ry(t) {
     r = 'abqesmp'.split('').sort((t, e) => ev(s[e], s[t]))[0],
     l = Qv(t, 120),
     c = $v(t),
-    h = Bv().list.filter((t) => t.id !== 'box').length >= Uv;
+    h = Pv().list.filter((t) => t.id !== 'box').length >= Uv;
   return (
     '<div class="stin wra"><b>Start over on this?</b>' +
     '<p>You get the whole game again from the first tool, and every game after it. Where you are now stays exactly as it is, and you can go back whenever you want.</p>' +
@@ -25823,15 +25821,15 @@ function ry(t) {
       ? 'And this one <b>doesn’t grow</b> as you play, so you’d be stuck close to the start. You can still try it.</p>'
       : (l > 132
           ? 'Where the first equation paid ' +
-            Pt(120) +
+            Bt(120) +
             ' a second, this one pays <b>' +
-            Pt(l) +
+            Bt(l) +
             '</b>. You’ll blow right through it.'
           : l < 108
             ? 'Where the first equation paid ' +
-              Pt(120) +
+              Bt(120) +
               ' a second, this one pays <b>' +
-              Pt(l) +
+              Bt(l) +
               '</b>. That’s a harder game than the one you beat, and maybe one you can’t finish.'
             : 'It pays about what the first one did, so it should feel about as long.') + '</p>') +
     (c
@@ -25865,13 +25863,13 @@ function ry(t) {
       : '') +
     (h ? '<p>You have ' + Uv + ' realities, and that’s the most there can be. Erase one first.</p>' : '') +
     '<div class="bkd two">' +
-    (!h ? '<button class="on" data-wr="new">Start ' + Ov(Bv().n) + '</button>' : '') +
+    (!h ? '<button class="on" data-wr="new">Start ' + Ov(Pv().n) + '</button>' : '') +
     '<button data-wr="no">Keep playing here</button></div></div>'
   );
 }
 
 function ly() {
-  const t = Bv().list,
+  const t = Pv().list,
     e = Sv(),
     n = (t) =>
       '<div class="rer"><div class="wrp">' +
@@ -25888,7 +25886,7 @@ function ly() {
         ? '<button data-wr="del" data-k="' +
           t.id +
           '">' +
-          (Pv === String(t.id) ? 'Tap again to erase it' : 'Erase') +
+          (Bv === String(t.id) ? 'Tap again to erase it' : 'Erase') +
           '</button>'
         : '') +
       '</div></div>',
@@ -25935,7 +25933,7 @@ function hy(t) {
   const n = e.dataset.wr,
     o = e.dataset.k;
   if (n !== 'del') {
-    Pv = null;
+    Bv = null;
   }
   if (n === 'at') {
     Ev = +o;
@@ -25986,10 +25984,10 @@ function hy(t) {
   } else if (n === 'to') {
     return Wv(o === 'box' ? o : +o);
   } else if (n === 'del') {
-    if (Pv !== o) {
-      Pv = o;
+    if (Bv !== o) {
+      Bv = o;
     } else {
-      Pv = null;
+      Bv = null;
       Lv.list = Lv.list.filter((t) => String(t.id) !== o);
       qv(Tv, JSON.stringify(Lv));
       try {
@@ -26002,7 +26000,7 @@ function hy(t) {
       }
     }
   }
-  PM();
+  BM();
   cy();
 }
 
@@ -26027,7 +26025,7 @@ function dy() {
       Fv(c.eqn) +
       '</span><b id="eqV"></b></button>';
   }
-  const o = Jv();
+  const o = Kv();
   l('eqV').textContent = '= ' + rv(o);
   if (b !== 'wr' && b !== 're') {
     return;
@@ -26040,7 +26038,7 @@ function dy() {
   }
   if (l('ww_a')) {
     const t = Xv(),
-      e = Kv(c.eqn, t),
+      e = Jv(c.eqn, t),
       n = wv(t);
     for (const t of 'abqesmp') {
       l('wv_' + t).textContent = rv(n[t]);
@@ -26079,7 +26077,7 @@ async function uy() {
     if (!e || !Array.isArray(e.list)) {
       return;
     }
-    const n = Bv();
+    const n = Pv();
     for (const o of e.list) {
       if (!n.list.some((t) => t.id === o.id)) {
         n.list.push(o);
@@ -26255,7 +26253,7 @@ const xy = () => 3 * Math.min(1, Math.max(0.2, ae() / 60)),
 
 function Ty() {
   Vh();
-  Jh();
+  Kh();
 }
 
 function Sy(t, e) {
@@ -26302,7 +26300,7 @@ function Sy(t, e) {
     iT('coin');
   } else if (t === 'heir') {
     if (c.gn.ask === o) {
-      return Jd(o);
+      return Kd(o);
     }
     c.gn.ask = o;
   } else {
@@ -26312,7 +26310,7 @@ function Sy(t, e) {
 
 function qy() {
   const t = c.ow,
-    e = Pi().l,
+    e = Bi().l,
     n = [],
     o = t.cl
       .slice()
@@ -26361,7 +26359,7 @@ const Cy = (t, e) =>
   );
 
 function Ly() {
-  const t = Pi(),
+  const t = Bi(),
     e = ir.find((t) => !rr(t[0])),
     n = rr('riv') ? zc.findIndex((e) => e > t.l) : -1,
     o = Math.max(1, Math.ceil(t.n - t.x)),
@@ -26420,7 +26418,7 @@ function Ly() {
 
 const Ey = () => {
   const t = c.ow,
-    e = Pi().l,
+    e = Bi().l,
     n = (t, n, o, s, a) =>
       '<button data-ow="view" data-k="' +
       t +
@@ -26480,9 +26478,9 @@ function Ny() {
   return t.cm;
 }
 
-function Py() {
+function By() {
   const t = Math.random() < 0.15 && ka() >= 3 ? 4 : Math.random() < 0.5 ? 3 : 2,
-    e = t < 4 && Math.random() < 0.25 ? P[ql(0, P.length - 1)] : '';
+    e = t < 4 && Math.random() < 0.25 ? B[ql(0, B.length - 1)] : '';
   return {
     w: ql(0, 11),
     k: k[ql(0, k.length - 1)],
@@ -26492,14 +26490,14 @@ function Py() {
   };
 }
 
-const By = (t) => lr([0, 0, 6, 14, 45][t.r] * (t.t ? 2.5 : 1) * dr(t)),
+const Py = (t) => lr([0, 0, 6, 14, 45][t.r] * (t.t ? 2.5 : 1) * dr(t)),
   jy = (t) => Math.round(dr(t) * Ml([0, 0, 8, 18, 60][t.r] * (t.t ? 2.5 : 1)));
 
 function Oy() {
   const t = Ny();
   t.cs = t.cs.filter((t) => c.bt < t.end);
   if (!t.next) {
-    t.cs.push(Py(), Py());
+    t.cs.push(By(), By());
     t.next = c.bt + 1200;
   }
   while (c.bt >= t.next) {
@@ -26508,7 +26506,7 @@ function Oy() {
       pr(t.cs);
     }
     if (t.cs.length < 4) {
-      t.cs.push(Py());
+      t.cs.push(By());
     } else {
       t.next = c.bt + 1200;
     }
@@ -26519,7 +26517,7 @@ function Hy() {
   const t = Ny(),
     e = t.last;
   return (
-    Pl('Requests', t.n + ' filled') +
+    Bl('Requests', t.n + ' filled') +
     (e
       ? '<div class="owres"><em class="gS">✓</em><div><b>+' +
         eo(e.p) +
@@ -26555,7 +26553,7 @@ function Hy() {
           '"' +
           (n ? '' : ' disabled') +
           '>' +
-          eo(By(t)) +
+          eo(Py(t)) +
           '</button></div>'
         );
       })
@@ -26579,7 +26577,7 @@ const Iy = (t) => {
   },
   Fy = [3, 8, 18, 35, 60],
   Dy = () =>
-    Pl('Regulars', fi.reduce((t, e, n) => t + Iy(n), 0) + ' / 60') +
+    Bl('Regulars', fi.reduce((t, e, n) => t + Iy(n), 0) + ' / 60') +
     fi
       .map((t, e) => {
         const n = c.ow.reg[e],
@@ -26613,7 +26611,7 @@ function Yy(t, e) {
     }
     s.m.forEach((t) => t && c.inl.push(t));
     c.inv.splice(c.inv.indexOf(s), 1);
-    const a = By(e),
+    const a = Py(e),
       i = jy(e);
     c.lb += a;
     n.rp += i;
@@ -26638,7 +26636,7 @@ const Wy = {
 };
 
 function Vy() {
-  const t = Pi().l,
+  const t = Bi().l,
     e = c.ow.op || (c.ow.op = {});
   ir.forEach((n) => {
     if (!e[n[0]] && t >= n[2]) {
@@ -26686,14 +26684,14 @@ function Vy() {
       }
     }
     if (Wr() && c.bt >= t.ru.end) {
-      Jr();
+      Kr();
     }
     if (!t.mv) {
       t.mv = c.bt + jr.STK;
     }
     for (let e = 0; c.bt >= t.mv && e < 40; e++) {
       t.mv += jr.STK;
-      Bc();
+      Pc();
     }
     if (c.bt >= t.mv) {
       t.mv = c.bt + jr.STK;
@@ -26760,7 +26758,7 @@ function zy(t, e) {
       t.seq.push(n);
     }
   } else if (t === 'send') {
-    Kr();
+    Jr();
   } else if (t === 'rush') {
     Xr();
   } else if (t === 'more') {
@@ -26859,7 +26857,7 @@ function Xy(t) {
   nt();
 }
 
-const Jy = [
+const Ky = [
   [0.95, 0.99, 0.998, 0.9995],
   [0.9, 0.975, 0.993, 0.998],
   [0.82, 0.94, 0.98, 0.994],
@@ -26867,16 +26865,16 @@ const Jy = [
   [0.4, 0.68, 0.83, 0.92],
 ];
 
-const Ky = () =>
+const Jy = () =>
   Math.min(4, 1 + 0.5 * Math.log2(1 + (c.st.merges || 0) / 10)) * Math.pow(1.5, v('hey')) * Tl();
 
 const Qy = 0.5,
   $y = (t) => {
     const e = t.slice().sort((t, e) => e - t);
-    return B(e[0] + Qy * e.slice(1).reduce((t, e) => t + e, 0));
+    return P(e[0] + Qy * e.slice(1).reduce((t, e) => t + e, 0));
   };
 
-const Zy = (t) => B(Math.max(0.1, (L + 0.1 * (t.r || 0) + 0.05 * w('jwl')) * t.p));
+const Zy = (t) => P(Math.max(0.1, (L + 0.1 * (t.r || 0) + 0.05 * w('jwl')) * t.p));
 
 function tk(t, e) {
   const n = {
@@ -26884,7 +26882,7 @@ function tk(t, e) {
     eq: c.eq.filter(Boolean),
     m: {},
   };
-  K().forEach((t) => {
+  J().forEach((t) => {
     n.m[t.i] = t.m.map((t) => (t ? t.i : 0));
   });
   if (e >= 0) {
@@ -26901,12 +26899,12 @@ function ek(t) {
   c.eq = c.eq.map(() => 0);
   let e = 0;
   t.eq.forEach((t) => {
-    if (J(t) && e < c.eq.length) {
+    if (K(t) && e < c.eq.length) {
       c.eq[e++] = t;
     }
   });
   Object.keys(t.m || {}).forEach((e) => {
-    const n = J(+e);
+    const n = K(+e);
     if (!n) {
       return;
     }
@@ -27025,11 +27023,11 @@ const fk = (t, e, n) => {
 const pk = [225, 250, 300, 350, 400, 500, 600, 800, 1e3, 1500, 2e3, 3e3, 5e3, 1e4];
 
 const bk = [
-  ['inc', 'Growth', (t) => 'Earn ' + Pt(t) + ' a second', () => c.st.peakEverL, uk(1, 199, 2).concat(pk), 1],
+  ['inc', 'Growth', (t) => 'Earn ' + Bt(t) + ' a second', () => c.st.peakEverL, uk(1, 199, 2).concat(pk), 1],
   [
     'cap',
     'Bank',
-    (t) => 'Hold ' + Pt(t) + ' at once',
+    (t) => 'Hold ' + Bt(t) + ' at once',
     () => Math.max(0, ne()),
     uk(2, 150, 2).concat([175], pk),
     1,
@@ -27072,7 +27070,7 @@ const bk = [
     'eval',
     'Temper',
     (t) => 'Raise Temper to ' + Et(t),
-    () => Gt(Math.min(300, Pe())),
+    () => Gt(Math.min(300, Be())),
     [0.1, 0.25, 0.5, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 1e4, 1e5, 1e6, 1e8, 1e10],
   ],
   ['dist', 'Temper', (t) => 'Smelt ' + hk(t), () => c.st.distills, [1, 3, 10, 30, 100, 300, 1e3, 3e3, 1e4]],
@@ -27276,7 +27274,7 @@ function vk() {
     if (!qb(b)) {
       l('toast').textContent = e || 'Medal: ' + t;
     }
-    PM(true);
+    BM(true);
     mM();
   }
 }
@@ -27332,7 +27330,7 @@ function kk() {
       : 'First piece'
     : b === 'cab'
       ? 'Back'
-      : K().length + ' / ' + X();
+      : J().length + ' / ' + X();
 }
 
 function xk() {
@@ -27419,7 +27417,7 @@ function Sk() {
   Lk();
   UT();
   if (t - f > 1e3 * (c.opt.as || 5)) {
-    PM();
+    BM();
   }
 }
 
@@ -27461,8 +27459,8 @@ function Lk() {
       _();
     }
   }
-  l('capital').textContent = Pt(ne());
-  l('income').textContent = '+' + Pt(hn() + zt(Ln().per));
+  l('capital').textContent = Bt(ne());
+  l('income').textContent = '+' + Bt(hn() + zt(Ln().per));
   l('incU').textContent = {
     1: '/s',
     60: '/min',
@@ -27471,7 +27469,7 @@ function Lk() {
   {
     const t = rn(),
       e = rt(),
-      n = Pe();
+      n = Be();
     const o = c.eqn ? '' : '×';
     l('va').textContent = o + At(De('a', e, n, t.a));
     l('vb').textContent = o + At(De('b', e, n, t.b));
@@ -27535,7 +27533,7 @@ function Lk() {
     if (e) {
       e.disabled = !(t > 0);
       l('preNote').textContent =
-        t > 0 ? '+' + Gx(t) + ' shards' : se() >= eM() ? 'needs a longer run' : 'needs ' + Pt(eM());
+        t > 0 ? '+' + Gx(t) + ' shards' : se() >= eM() ? 'needs a longer run' : 'needs ' + Bt(eM());
       const n = l('preRate'),
         o = Zx();
       if (n && n.textContent !== o) {
@@ -27548,8 +27546,8 @@ function Lk() {
         e.disabled = c.sh < uM(t);
       }
     });
-  } else if (Bt[b]) {
-    const t = Bt[b];
+  } else if (Pt[b]) {
+    const t = Pt[b];
     t.ups.forEach((t) => {
       const e = jt[t[0]],
         n = l('b_' + e.id),
@@ -27564,13 +27562,13 @@ function Lk() {
                 n: 1,
               }
             : En(e, Ln().amt);
-        n.textContent = t ? 'max' : a.n > 1 ? Pt(a.sumL) + ' ×' + a.n : Pt(Tn(e));
+        n.textContent = t ? 'max' : a.n > 1 ? Bt(a.sumL) + ' ×' + a.n : Bt(Tn(e));
         if (o) {
           o.disabled = !s;
         }
         const i = l('g_' + e.id);
         if (i) {
-          const t = Bk(e);
+          const t = Pk(e);
           if (i.innerHTML !== t) {
             i.innerHTML = t;
           }
@@ -27638,10 +27636,10 @@ function Lk() {
     }
     if (b === 'e') {
       const t = rt(),
-        o = Pe(),
+        o = Be(),
         s = Ie(t, 'e'),
         a = Ne(),
-        i = Be();
+        i = Pe();
       e.textContent = '×' + At(Ve(t, o));
       n.innerHTML =
         '<span>record batch</span><span>' +
@@ -27741,7 +27739,7 @@ const Ak = (t, e) => {
 
 function Nk(t) {
   const e = rt(),
-    n = Be(),
+    n = Pe(),
     o = () =>
       cn(
         {
@@ -27751,7 +27749,7 @@ function Nk(t) {
           s: Xt(Xe()) + zt(Ze()),
         },
         e,
-        Ee(c.eL + zt(Be() / n)) + zt(Ne()),
+        Ee(c.eL + zt(Pe() / n)) + zt(Ne()),
       ),
     s = o(),
     a = c.n[t.id];
@@ -27765,7 +27763,7 @@ function Nk(t) {
   return Math.expm1(Math.min(i, 600));
 }
 
-const Pk = {
+const Bk = {
   aap: 'grows with time',
   qaf: 'grows with time',
   ere: 'pays at each smelt',
@@ -27773,7 +27771,7 @@ const Pk = {
   sin: 'only if you overpay',
 };
 
-const Bk = (t) => {
+const Pk = (t) => {
   if (g(t.id) >= t.max) {
     return '';
   }
@@ -27796,7 +27794,7 @@ const Bk = (t) => {
             (-100 * e < 10 ? (-100 * e).toFixed(1) : Math.round(-100 * e)) +
             '%</span>'
           : '';
-  return '<span>' + (a || Pk[t.id] || 'no gain now') + '</span><span>' + s + '</span>';
+  return '<span>' + (a || Bk[t.id] || 'no gain now') + '</span><span>' + s + '</span>';
 };
 
 const jk = () => c.st.prest > 0,
@@ -27850,7 +27848,7 @@ function Rk(t) {
     '<i class="ug" id="g_' +
     e.id +
     '">' +
-    Bk(e) +
+    Pk(e) +
     '</i></small><button id="b_' +
     e.id +
     '"></button><button class="mx" id="m_' +
@@ -27881,7 +27879,7 @@ const Fk = {
 let Dk = false;
 
 function Yk() {
-  const t = Bt[b],
+  const t = Pt[b],
     e = i[b],
     n = rt()[b],
     o = t.ups.filter((t) => !jt[t[0]].ok());
@@ -27935,7 +27933,7 @@ function Yk() {
         (c.auto.dist !== false ? 'on' : 'off') +
         '</button></div>'
       : '') +
-    (Bn(b)
+    (Pn(b)
       ? '<div class="tog"><span>Autobuyer<q>buys any upgrade here that costs ' +
         Math.round(100 * Ln().abs) +
         '% of your capital or less, cheapest first</q></span><button id="autoT" aria-pressed="' +
@@ -28000,7 +27998,7 @@ function Yk() {
       }
       da = 0;
       if (mn()) {
-        PM(true);
+        BM(true);
         mM();
       }
     };
@@ -28009,7 +28007,7 @@ function Yk() {
   if (s) {
     s.onclick = () => {
       c.auto.dist = c.auto.dist === false;
-      PM(true);
+      BM(true);
       mM();
     };
   }
@@ -28017,7 +28015,7 @@ function Yk() {
   if (a) {
     a.onclick = () => {
       c.auto[b] = !c.auto[b];
-      PM();
+      BM();
       mM();
     };
   }
@@ -28025,7 +28023,7 @@ function Yk() {
   if (h) {
     h.onclick = () => {
       c.auto.lab = c.auto.lab === false;
-      PM();
+      BM();
       mM();
     };
   }
@@ -28327,14 +28325,14 @@ function Uk() {
 let _k = '',
   Xk = 0;
 
-const Jk = [],
-  Kk = {};
+const Kk = [],
+  Jk = {};
 
 window.addEventListener(
   'scroll',
   () => {
     if (!Xk && _k) {
-      Kk[_k] = window.scrollY;
+      Jk[_k] = window.scrollY;
     }
   },
   {
@@ -28524,14 +28522,14 @@ function $k() {
   if (!Fs || Fs.n !== t.n || Fs.j !== t.j) {
     _s();
   }
-  l('lvB').onclick = Js;
+  l('lvB').onclick = Ks;
   l('lvD').onclick = Qs;
   if (l('pass')) {
     l('pass').onclick = () => {
       const t = xo() <= ps().top * Os + 1e-9;
       Fs = null;
       AM(0);
-      Ks(t);
+      Js(t);
     };
   }
   ha();
@@ -28545,7 +28543,7 @@ function $k() {
       Vn();
       l('recap').innerHTML =
         '<section class="card rec"><h2>You left the sale</h2><p>The piece was worth nothing to you, so there was nothing to bid for. No grade, no penalty. Back to the board.</p></section>';
-      PM();
+      BM();
       mM();
       window.scrollTo(0, 0);
     };
@@ -28561,7 +28559,7 @@ function Zk() {
     n = t.vl || xo();
   l('myV').textContent = ws(n * t.lot.V) + ' · ' + (n > 9.99 ? 'over 999%' : nk(n));
   {
-    const e = Math.expm1(Math.min(50, Ps()));
+    const e = Math.expm1(Math.min(50, Bs()));
     l('myG').textContent = t.vl
       ? 'fixed for this sale when it opened'
       : (e >= 9 ? '×' + Et(1 + e) : '+' + (100 * e < 10 ? (100 * e).toFixed(1) : Math.round(100 * e)) + '%') +
@@ -28657,7 +28655,7 @@ function cx(t, e) {
 }
 
 function hx() {
-  const t = sx && J(sx);
+  const t = sx && K(sx);
   if (!t) {
     return '';
   }
@@ -28814,7 +28812,7 @@ const qx = 60 * 24 * 270 * 5 * 16;
 function Cx(t) {
   const e = (t.nm || '').split(', '),
     n = (N[t.v] || []).indexOf(e[0]),
-    o = P.indexOf(e[1]),
+    o = B.indexOf(e[1]),
     s = +e[2];
   if (e.length !== 3 || n < 0 || o < 0 || !(s >= 1620)) {
     return t.r >= 5 ? 'T' + t.nm : null;
@@ -28922,7 +28920,7 @@ function Nx() {
       )
       .join('') +
     '</div><div class="pk" style="margin-top:6px">' +
-    P.map(
+    B.map(
       (t, e) =>
         '<button class="cchip" data-bt="' + e + '" aria-pressed="' + (Sx === e) + '">' + t + '</button>',
     ).join('') +
@@ -28930,7 +28928,7 @@ function Nx() {
     '<p class="rule">' +
     ht(Tx) +
     ' pieces from ' +
-    P[Sx] +
+    B[Sx] +
     '. Each row is an item, each box a rarity from Replica to Masterwork. A lit box shows how many versions of it you have found.</p>';
   N[Tx].forEach((e, n) => {
     o +=
@@ -28975,7 +28973,7 @@ function Nx() {
   );
 }
 
-function Px() {
+function Bx() {
   l('coach').textContent = 'Tap the inlays you want to merge, then merge them.';
   gx = gx.filter((t) => c.inl.some((e) => e.i === t));
   const t = gx.map((t) => c.inl.find((e) => e.i === t));
@@ -29162,7 +29160,7 @@ function Px() {
       l('toast').textContent = 'Merged ' + dk(t + h.length, 'inlay') + ' into ' + h.length + '.';
       iT('coin');
       nt();
-      PM(true);
+      BM(true);
       mM();
     };
   }
@@ -29192,7 +29190,7 @@ function Px() {
       wx = false;
       iT('coin');
       nt();
-      PM(true);
+      BM(true);
       mM();
     };
     l('mgN').onclick = () => {
@@ -29212,7 +29210,7 @@ function Px() {
       c.inl = c.inl.filter((t) => t.i !== e.i);
       gx = [];
       nt();
-      PM(true);
+      BM(true);
       mM();
     };
   }
@@ -29236,15 +29234,15 @@ function Px() {
   });
 }
 
-function Bx(t) {
+function Px(t) {
   if (!yx) {
     return '';
   }
   kx = kx.filter((t) => {
-    const e = J(t);
+    const e = K(t);
     return Ea(e);
   });
-  const e = kx.map(J),
+  const e = kx.map(K),
     n = e.reduce((t, e) => t + La(e), 0),
     o = e.filter((t) => Ca(t.i)).length;
   const s = [0, 1, 2, 3].filter((e) => t.some((t) => t.r === e && !Ca(t.i)));
@@ -29289,7 +29287,7 @@ const Hx = () => {
 function Rx() {
   Hx();
   if (mx === 'inl') {
-    return Px();
+    return Bx();
   }
   if (mx === 'book') {
     return Nx();
@@ -29374,14 +29372,14 @@ function Rx() {
         k.map((t) => o('filt', t, ex, r[t])).join('') +
         '</div>' +
         (e.length
-          ? Bx(e) + '<div class="pg3">' + e.map((t) => d(t, -1)).join('') + '</div>'
+          ? Px(e) + '<div class="pg3">' + e.map((t) => d(t, -1)).join('') + '</div>'
           : '<p class="rule">None of that type.</p>');
     } else {
       u += '<p class="rule">Pieces you win that are not equipped wait here.</p>';
     }
   };
   if (mx === 'piece') {
-    const t = J(sx);
+    const t = K(sx);
     if (!t) {
       mx = '';
       return Rx();
@@ -29532,7 +29530,7 @@ function Rx() {
               : '<button data-act="conopen" data-id="' + t.i + '">Auction it</button>')) +
       '</div>';
   } else if (mx === 'con') {
-    const t = J(sx);
+    const t = K(sx);
     if (!t || Q(t.i) || !Ga()) {
       mx = 'piece';
       return Rx();
@@ -29540,7 +29538,7 @@ function Rx() {
     l('coach').textContent = 'Set the lowest price you will take.';
     u += li(t, h);
   } else if (mx === 'mount') {
-    const t = nx && J(nx.id);
+    const t = nx && K(nx.id);
     if (!t) {
       mx = 'piece';
       return Rx();
@@ -29621,7 +29619,7 @@ function Rx() {
       ' saved.</p>' +
       c.lo
         .map((t, e) => {
-          const n = t.eq.map(J).filter(Boolean);
+          const n = t.eq.map(K).filter(Boolean);
           return (
             '<div class="lo"><div><b>' +
             dx(t.nm) +
@@ -29657,7 +29655,7 @@ function Rx() {
         : '<p class="rule">Nothing is equipped.</p>') + Xh();
     u += '<div class="slots" id="eqG">';
     for (let e = 0; e < t; e++) {
-      const t = c.eq[e] ? J(c.eq[e]) : null;
+      const t = c.eq[e] ? K(c.eq[e]) : null;
       u += t ? d(t, e) : '<button class="ctile empty" data-act="pg" data-v="pieces">+</button>';
     }
     for (let e = t; e < 8; e++) {
@@ -29695,7 +29693,7 @@ function Rx() {
       ' lots won. Slots and pieces survive a prestige.</li></ol></details>';
   }
   u += '</div>';
-  if (sx && !J(sx)) {
+  if (sx && !K(sx)) {
     sx = 0;
   }
   const p = l('loN') ? l('loN').value : '';
@@ -29764,7 +29762,7 @@ function Rx() {
           c.eq[n] = c.eq[t] || 0;
           c.eq[t] = e;
           nt();
-          PM();
+          BM();
           mM();
         }
       };
@@ -29789,7 +29787,7 @@ function Rx() {
       r = 0;
     let h = 0;
     if (n === 'sel') {
-      const t = Ox && mx === 'pieces' && Ga() && J(o) && J(o).r < 5;
+      const t = Ox && mx === 'pieces' && Ga() && K(o) && K(o).r < 5;
       bx = mx === 'pieces' ? 'pieces' : '';
       sx = o;
       if (t) {
@@ -29851,7 +29849,7 @@ function Rx() {
       kx = [];
       xx = false;
     } else if (n === 'msel') {
-      const t = J(o),
+      const t = K(o),
         e = kx.indexOf(o);
       xx = false;
       if (e >= 0) {
@@ -29889,7 +29887,7 @@ function Rx() {
       c.eq[+e.dataset.j] = 0;
       nt();
     } else if (n === 'equip') {
-      const t = J(o);
+      const t = K(o);
       if (t && !Q(o)) {
         for (let t = 0; t < X(); t++) {
           if (!c.eq[t]) {
@@ -29900,7 +29898,7 @@ function Rx() {
         }
       }
     } else if (n === 'lkp') {
-      const t = J(o);
+      const t = K(o);
       if (t) {
         t.lk = t.lk ? 0 : 1;
       }
@@ -29910,7 +29908,7 @@ function Rx() {
       }
     } else if (n === 'conopen') {
       const t = bi();
-      if ((J(o) || {}).lk) {
+      if ((K(o) || {}).lk) {
         return void (l('toast').textContent = 'That piece is locked.');
       }
       if (!t.L && !Hi(o) && t.cat.length < xi()) {
@@ -29926,7 +29924,7 @@ function Rx() {
     } else if (n === 'conct') {
       ii.ct = ii.ct ? 0 : 1;
     } else if (n === 'conwin') {
-      const t = J(o);
+      const t = K(o);
       if (t && si(o, ii.nr ? 0 : (ii.p / 100) * Ua(t), ii.ct)) {
         l('toast').textContent = 'Sent to sale. The hammer falls in 20 minutes.';
         mx = bx;
@@ -29978,7 +29976,7 @@ function Rx() {
     } else if (n === 'mcancel') {
       nx = null;
     } else if (n === 'mput') {
-      const t = nx && J(nx.id);
+      const t = nx && K(nx.id);
       if (t && !t.m[nx.k]) {
         const e = qa(o);
         if (e) {
@@ -29990,7 +29988,7 @@ function Rx() {
       h = 1;
       nt();
     } else if (n === 'mrem') {
-      const t = J(o);
+      const t = K(o);
       if (t && t.m[s]) {
         c.inl.push(t.m[s]);
         t.m[s] = null;
@@ -30025,7 +30023,7 @@ function Rx() {
     if (n !== 'mset') {
       nx = null;
     }
-    PM();
+    BM();
     mM();
     if (h) {
       window.scrollTo(0, 0);
@@ -30117,8 +30115,8 @@ const Wx = () => 0.05 * w('gav') + 0.1 * v('hwn'),
   Ux = 0.06,
   _x = 1e3,
   Xx = 100,
-  Jx = (t) => (t > zt(_x) ? Xx * (Gt(Math.min(280, Ux * (t - zt(_x)))) - 1) : 0),
-  Kx = () => Ah() * (gl('d', 5) ? 10 : 1) * Math.pow(1.1, w('shp')) * Math.pow(10, v('hsh')) * zx(),
+  Kx = (t) => (t > zt(_x) ? Xx * (Gt(Math.min(280, Ux * (t - zt(_x)))) - 1) : 0),
+  Jx = () => Ah() * (gl('d', 5) ? 10 : 1) * Math.pow(1.1, w('shp')) * Math.pow(10, v('hsh')) * zx(),
   Qx = 1800,
   $x = () => (c.rT == null ? 1 : Math.min(1, c.rT / Eh())),
   Zx = () => {
@@ -30143,8 +30141,8 @@ const Wx = () => 0.05 * w('gav') + 0.1 * v('hwn'),
           : ' · still rising')
     );
   },
-  tM = () => Math.min(1e300, Math.floor(Math.max(0, Jx(se()) - (c.shB || 0)) * Kx() * $x())),
-  eM = () => zt(_x) + zt(((c.shB || 0) + 1 / Kx()) / Xx + 1) / Ux;
+  tM = () => Math.min(1e300, Math.floor(Math.max(0, Kx(se()) - (c.shB || 0)) * Jx() * $x())),
+  eM = () => zt(_x) + zt(((c.shB || 0) + 1 / Jx()) / Xx + 1) / Ux;
 
 const nM = 1e6,
   oM = () => (c.st && c.st.asc) || 0,
@@ -30215,7 +30213,7 @@ function hM() {
     At(ln()) +
     '.' +
     (c.st.asc === 1 ? ' Your own auction house is open.' : '');
-  PM(true);
+  BM(true);
   mM();
 }
 
@@ -30257,11 +30255,11 @@ function pM() {
     ')</span><span>shards ×' +
     Et(zx()) +
     '</span><span>most capital this run</span><span>' +
-    Pt(se()) +
+    Bt(se()) +
     '</span><span>' +
     'shards start past' +
     '</span><span>' +
-    Pt(eM()) +
+    Bt(eM()) +
     '</span><span class="tot">π</span><span class="tot">×' +
     Et(sn()) +
     '</span></div>' +
@@ -30401,7 +30399,7 @@ function pM() {
             c.ptS = (c.bt || 0) - $s() * Zs();
           }
           nt();
-          PM(true);
+          BM(true);
           mM();
         };
       }
@@ -30435,9 +30433,9 @@ function pM() {
         c.sh -= e;
         c.pn[t[0]] = w(t[0]) + 1;
         if (t[0] === 'aut') {
-          c.auto[Pn[w('aut') - 1]] = true;
+          c.auto[Bn[w('aut') - 1]] = true;
         }
-        PM(true);
+        BM(true);
         mM();
       };
     }
@@ -30448,12 +30446,12 @@ function bM(t) {
   if (ml() && !c.ow.tl.nw) {
     Zl(0);
   }
-  Kh();
+  Jh();
   const e = 0.2 * w('qst');
   c.sh = Math.min(1e300, c.sh + t);
   c.shT = Math.min(1e300, c.shT + t);
   c.st.prest++;
-  c.shB = Math.max(c.shB || 0, Jx(se()));
+  c.shB = Math.max(c.shB || 0, Kx(se()));
   oe(w('hst'));
   c.rT = 0;
   c.rPk = 0;
@@ -30500,7 +30498,7 @@ function bM(t) {
   l('recap').innerHTML = '';
   l('toast').textContent = 'Prestige ' + c.st.prest + ': +' + Gx(t) + ' shards. π is now ×' + Et(sn()) + '.';
   b = 'pre';
-  PM(true);
+  BM(true);
   mM();
 }
 
@@ -30565,21 +30563,21 @@ function mM() {
                   : ''),
       e = l('stage');
     if (t !== _k) {
-      const n = Jk.indexOf(t),
+      const n = Kk.indexOf(t),
         o = n >= 0;
       if (o) {
-        Jk.length = n + 1;
+        Kk.length = n + 1;
       } else {
-        Jk.push(t);
+        Kk.push(t);
       }
-      if (Jk.length > 12) {
-        Jk.shift();
+      if (Kk.length > 12) {
+        Kk.shift();
       }
       _k = t;
       e.classList.remove('navF', 'navB');
       void e.offsetWidth;
       e.classList.add(o ? 'navB' : 'navF');
-      const s = o ? Kk[t] || 0 : 0;
+      const s = o ? Jk[t] || 0 : 0;
       Xk = 1;
       requestAnimationFrame(() => {
         window.scrollTo(0, s);
@@ -31194,7 +31192,7 @@ document.addEventListener('click', (t) => {
   yM = vM ? wM : '';
   if (!vM) {
     (c.hp = c.hp || {})[wM] = 1;
-    PM(true);
+    BM(true);
   }
   TM();
 });
@@ -31304,14 +31302,14 @@ function qM() {
   if (!Fs || Fs.n !== t.n || Fs.j !== (t.j || 0)) {
     _s();
   }
-  l('lvB').onclick = Js;
+  l('lvB').onclick = Ks;
   l('lvD').onclick = Qs;
   if (l('pass')) {
     l('pass').onclick = () => {
-      const t = !Po(c.sale, xo());
+      const t = !Bo(c.sale, xo());
       Fs = null;
       CM(0);
-      Ks(t);
+      Js(t);
     };
   }
   ha();
@@ -31328,7 +31326,7 @@ function CM(t) {
     h = xo(),
     d = Ao(e),
     u = No(e),
-    f = Po(e, h),
+    f = Bo(e, h),
     p = e.rm === 'after' ? [] : e.ov.filter((t) => t >= u);
   const b = e.rm === 'after' ? Math.max(0.5, e.present ? e.vi : 0) : e.rho,
     m = e.present && e.vi >= b ? e.vi : 0,
@@ -31494,7 +31492,7 @@ function CM(t) {
     Gs(M) +
     '</section>';
   mM();
-  PM(true);
+  BM(true);
   window.scrollTo(0, 0);
 }
 
@@ -31561,7 +31559,7 @@ function LM() {
     '<span>Here for this lot only<i>fresh each lot, each bids its own value: anywhere from 0 to ' +
     ws(e.V) +
     '</i></span><b>' +
-    (n === 0 ? Bo : jo) +
+    (n === 0 ? Po : jo) +
     '</b>' +
     (n === 0 ? '<span>Here for the last lot only</span><b>' + jo + '</b>' : '') +
     '<span>A rival who’d pay up to<i>a weaker long-lived buyer. If he is here he is worth somewhere up to this, bids low now, and bids his full value on the last lot</i></span><b>' +
@@ -31596,7 +31594,7 @@ function LM() {
   if (!Fs || Fs.n !== t.n || Fs.j !== (t.j || 0)) {
     _s();
   }
-  l('lvB').onclick = Js;
+  l('lvB').onclick = Ks;
   l('lvD').onclick = Qs;
   if (l('pass')) {
     l('pass').onclick = () => {
@@ -31604,7 +31602,7 @@ function LM() {
         e = (t.vl || 0) <= Go(t).top + 1e-9;
       Fs = null;
       EM(0);
-      Ks(e);
+      Js(e);
     };
   }
   if ((t.vl || 0) < Hs - 1e-9 && l('pass') && !l('leaveH')) {
@@ -31622,7 +31620,7 @@ function LM() {
       Vn();
       l('recap').innerHTML =
         '<section class="card rec"><h2>You left the sale</h2><p>The piece was worth less to you than the opening bid. No grade, no penalty. Back to the board.</p></section>';
-      PM();
+      BM();
       mM();
       window.scrollTo(0, 0);
     };
@@ -31820,7 +31818,7 @@ function EM(t) {
   GM(w);
   l('recap').innerHTML = m + '</section>';
   mM();
-  PM(true);
+  BM(true);
   window.scrollTo(0, 0);
 }
 
@@ -32095,7 +32093,7 @@ function AM(t) {
   GM(b);
   l('recap').innerHTML = p + '</section>';
   mM();
-  PM(true);
+  BM(true);
   window.scrollTo(0, 0);
 }
 
@@ -32121,7 +32119,7 @@ function NM() {
     : '';
 }
 
-function PM(t) {
+function BM(t) {
   c.saveTs = Date.now();
   f = c.saveTs;
   const e = JSON.parse(JSON.stringify(c));
@@ -32145,7 +32143,7 @@ function PM(t) {
   }
 }
 
-function BM(t, e) {
+function PM(t, e) {
   if (!t || (t.v !== 5 && t.v !== 6 && t.v !== 7 && t.v !== 8) || typeof t.k !== 'number') {
     return false;
   }
@@ -32236,7 +32234,7 @@ function BM(t, e) {
       .slice()
       .sort((t, e) => e.p - t.p)
       .forEach((t) => {
-        const e = Bs(t);
+        const e = Ps(t);
         if (e.j >= 0 && e.g > 0 && !e.o) {
           c.eq[e.j] = t.i;
           nt();
@@ -32436,7 +32434,7 @@ function BM(t, e) {
   if (!t.inlFix) {
     const t = (t) => {
       if (t && t.r === undefined) {
-        t.p = B((t.p * 0.5) / L);
+        t.p = P((t.p * 0.5) / L);
         t.r = 2;
       }
     };
@@ -32509,7 +32507,7 @@ function BM(t, e) {
   if (!t.bandFix) {
     const t = (t) => {
       if (t && t.r < 5 && t.p > 0) {
-        t.p = B((t.p * S[Math.min(4, t.r || 0)]) / M[Math.min(4, t.r || 0)]);
+        t.p = P((t.p * S[Math.min(4, t.r || 0)]) / M[Math.min(4, t.r || 0)]);
       }
     };
     c.inv.forEach((e) => {
@@ -32577,7 +32575,7 @@ function OM(t) {
       'While you were away (' +
       (e >= 3600 ? (e / 3600).toFixed(1) + ' h' : Math.round(e / 60) + ' min') +
       '): +' +
-      Pt(ee(ne(), n)) +
+      Bt(ee(ne(), n)) +
       ' and +' +
       eo(Math.max(0, c.lb - o));
   }
@@ -32618,7 +32616,7 @@ function RM() {
       l('recap').innerHTML = '';
       l('toast').textContent = '';
       HM(1);
-      PM(true);
+      BM(true);
       mM();
       RM();
     };
@@ -32799,9 +32797,9 @@ function FM() {
       t.innerHTML = '';
       return;
     }
-    PM();
+    BM();
     const e = Object.assign({}, c);
-    if (Bv().list.length) {
+    if (Pv().list.length) {
       Dv();
       e.rls = {
         m: Lv,
@@ -32884,13 +32882,13 @@ function FM() {
       e.ts = Date.now();
       const n = e.rls;
       delete e.rls;
-      if (BM(e, false)) {
+      if (PM(e, false)) {
         if (n && n.m && Array.isArray(n.m.list)) {
           Lv = n.m;
           Object.entries(n.s || {}).forEach(([t, e]) => e && qv(Tv + t, e));
           qv(Tv, JSON.stringify(Lv));
         }
-        PM(true);
+        BM(true);
         t.innerHTML = '';
         b = 'a';
         l('recap').innerHTML = '';
@@ -32914,11 +32912,11 @@ function DM(t) {
   } catch (t) {}
   let e = false;
   if (t && t.v === 5) {
-    e = BM(t, false);
+    e = PM(t, false);
   }
   if (!e) {
     try {
-      e = BM(JSON.parse(localStorage.getItem('bestresponse.save5') || 'null'), true);
+      e = PM(JSON.parse(localStorage.getItem('bestresponse.save5') || 'null'), true);
     } catch (t) {}
   }
   {
@@ -32988,7 +32986,7 @@ async function YM() {
     if (o.exists) {
       const t = o.data();
       if (t && t.saveTs > c.saveTs && !p && !Sv()) {
-        BM(JSON.parse(JSON.stringify(t)), true);
+        PM(JSON.parse(JSON.stringify(t)), true);
         HM(c.speed || 1);
         mM();
       }
@@ -33127,7 +33125,7 @@ if (WM) {
   document.addEventListener('visibilitychange', () => {
     const t = document.visibilityState === 'hidden';
     if (t && c) {
-      PM();
+      BM();
     }
     UM(t);
   });
@@ -33191,8 +33189,8 @@ function _M() {
 }
 
 let XM = 0,
-  JM = 'easy',
-  KM = '';
+  KM = 'easy',
+  JM = '';
 
 let QM = null;
 
@@ -34063,7 +34061,7 @@ function ET() {
 function AT() {
   const t = () => {
     gS();
-    PM(true);
+    BM(true);
   };
   document.querySelectorAll('#stage .lkc,#stage .swr').forEach((t) => {
     const e = t.querySelector('[aria-pressed="true"]');
@@ -34136,8 +34134,8 @@ function AT() {
 }
 
 let NT = false,
-  PT = false,
-  BT = Date.now(),
+  BT = false,
+  PT = Date.now(),
   jT = 0,
   OT = 0,
   HT = null,
@@ -34221,7 +34219,7 @@ function YT() {
 
 function WT() {
   const t = Ln();
-  if (Bt[b] && t.all) {
+  if (Pt[b] && t.all) {
     const t = document.querySelector('#stage .buy'),
       e = document.createElement('div');
     e.className = 'two allb';
@@ -34233,7 +34231,7 @@ function WT() {
     e.onclick = (t) => {
       const e = t.target.closest('[data-ba]');
       if (e) {
-        Nn(e.dataset.ba === '1' ? [b] : Pn);
+        Nn(e.dataset.ba === '1' ? [b] : Bn);
       }
     };
   }
@@ -34241,12 +34239,12 @@ function WT() {
 
 function VT() {
   document.querySelectorAll('#stage .bestb').forEach((t) => t.classList.remove('bestb'));
-  if (!Ln().best || !Bt[b]) {
+  if (!Ln().best || !Pt[b]) {
     return;
   }
   let t = -Infinity,
     e = '';
-  Bt[b].ups.forEach((n) => {
+  Pt[b].ups.forEach((n) => {
     const o = jt[n[0]];
     if (!o.ok() || g(o.id) >= o.max) {
       return;
@@ -34278,10 +34276,10 @@ function zT() {
       e.pre = (Ln().prx && GT()) || Lh();
     }
     if (t === 'all') {
-      Pn.forEach(
+      Bn.forEach(
         (t) =>
           (e[t === 'e' ? 'q' : t] =
-            e[t === 'e' ? 'q' : t] || (bn(t) && b !== t && Bt[t].ups.some((t) => Cn(jt[t[0]])))),
+            e[t === 'e' ? 'q' : t] || (bn(t) && b !== t && Pt[t].ups.some((t) => Cn(jt[t[0]])))),
       );
     }
   }
@@ -34293,8 +34291,8 @@ const GT = () => Ln().prx > 0 && bn('pre') && tM() >= Ln().prx * Math.max(1, c.s
 function UT() {
   const t = Date.now(),
     e = Ln();
-  if (e.idle && !PT && t - BT > 6e4 && !(Fs && Fs.go) && !(c.ow && c.ow.L)) {
-    PT = true;
+  if (e.idle && !BT && t - PT > 6e4 && !(Fs && Fs.go) && !(c.ow && c.ow.L)) {
+    BT = true;
     document.documentElement.toggleAttribute('data-idle', true);
     clearInterval(XM);
     XM = setInterval(Sk, 1e3);
@@ -34349,7 +34347,7 @@ function UT() {
           [o ? dk(o, 'piece') + ' equipped' : '', s ? dk(s, 'piece') + ' broken down' : '']
             .filter((t) => t)
             .join(', ') + '.';
-        PM(true);
+        BM(true);
       }
     }
     c.hk = c.nid;
@@ -34409,7 +34407,7 @@ function XT(t) {
   }
 }
 
-function JT() {
+function KT() {
   if (!WM) {
     return;
   }
@@ -34440,7 +34438,7 @@ function JT() {
   }
 }
 
-function KT(t) {
+function JT(t) {
   if (t === 'hd.brk' || t === 'hd.eqw') {
     c.hk = c.nid;
   }
@@ -34461,11 +34459,11 @@ function KT(t) {
         l('toast').textContent = 'Turn on notifications for Hammer Price in your phone’s settings.';
       }
       if (t === 'hd.day') {
-        JT();
+        KT();
       }
     });
   } else if (t === 'hd.day') {
-    JT();
+    KT();
   }
 }
 
@@ -34634,12 +34632,12 @@ document.addEventListener('pointercancel', () => (eS = null), true);
 document.addEventListener(
   'pointerdown',
   (t) => {
-    BT = Date.now();
+    PT = Date.now();
     if (!c) {
       return;
     }
-    if (PT) {
-      PT = false;
+    if (BT) {
+      BT = false;
       document.documentElement.toggleAttribute('data-idle', false);
       gS();
     }
@@ -34662,7 +34660,7 @@ document.addEventListener(
         }, 110);
       }, 420);
     } else if (n && Ln().tile && !n.disabled) {
-      const t = n.dataset.tab === 'q' ? ['q', 'e'] : Pn.includes(n.dataset.tab) ? [n.dataset.tab] : null;
+      const t = n.dataset.tab === 'q' ? ['q', 'e'] : Bn.includes(n.dataset.tab) ? [n.dataset.tab] : null;
       if (t) {
         QT = setTimeout(() => {
           jT = performance.now() + 1e9;
@@ -34705,7 +34703,7 @@ document.addEventListener(
     if (c && t.target.closest('#capital') && Ln().tap) {
       const t = Ln().tap;
       if (t === 'all') {
-        Nn(Pn);
+        Nn(Bn);
       } else if (bn(t)) {
         b = b === t ? m : t;
         mM();
@@ -34796,7 +34794,7 @@ const fS = (t) => '<h3 class="lkh">' + t + '</h3>',
     '">Off</button></div></div>';
 
 function bS() {
-  const t = Pn.filter((t) => Bn(t)),
+  const t = Bn.filter((t) => Pn(t)),
     e = ['Replica', 'Common', 'Regional', 'Scarce', 'Masterwork'],
     n = Ga();
   return (
@@ -34828,7 +34826,7 @@ function bS() {
     ]) +
     fS('Automatic') +
     (t.length
-      ? t.map((t) => pS(t, 'Autobuyer · ' + Bt[t].t, !!c.auto[t])).join('') +
+      ? t.map((t) => pS(t, 'Autobuyer · ' + Pt[t].t, !!c.auto[t])).join('') +
         yS('hd.abs', 'Autobuyers spend up to', 'on one upgrade', [
           [0.05, '5%'],
           [0.1, '10%'],
@@ -34986,7 +34984,7 @@ function mS() {
         } else {
           c.auto[e] = n;
         }
-        PM(true);
+        BM(true);
         mM();
       }),
   );
@@ -35007,7 +35005,7 @@ function gS() {
   Is = t.wait;
   Rs = t.inc;
   clearInterval(XM);
-  XM = setInterval(Sk, PT ? Math.max(1e3, t.ups) : t.ups);
+  XM = setInterval(Sk, BT ? Math.max(1e3, t.ups) : t.ups);
 }
 
 const wS = (t) => t.split('.').reduce((t, e) => t[e], c.opt),
@@ -35083,9 +35081,9 @@ function MS() {
       ['Ascensions', vt(c.st.asc || 0)],
       ['Hallmarks earned', vt(c.hmT || 0)],
       ['Medals', vt(en())],
-      ['Peak income this run', Pt(t.peakL) + '/s'],
-      ['Peak income ever', Pt(t.peakEverL) + '/s'],
-      ['Most capital held', Pt(ae())],
+      ['Peak income this run', Bt(t.peakL) + '/s'],
+      ['Peak income ever', Bt(t.peakEverL) + '/s'],
+      ['Most capital held', Bt(ae())],
     ];
   return (
     '<div class="brk">' +
@@ -35105,7 +35103,7 @@ document.addEventListener('click', (t) => {
   }
   c.phT = !c.phT;
   l('toast').textContent = c.phT ? 'Test mode: every phase open.' : 'Test mode off.';
-  PM(true);
+  BM(true);
   mM();
 });
 
@@ -35120,19 +35118,19 @@ function SS() {
     ['fx', 'Animations & feedback'],
     ['stats', 'Statistics'],
   ];
-  const e = (t) => KM || JM === t;
+  const e = (t) => JM || KM === t;
   let n =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 30 J · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 30 K · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Sv()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
     '<input id="setQ" type="search" placeholder="Search settings" aria-label="Search settings" autocomplete="off" value="' +
-    dx(KM) +
+    dx(JM) +
     '"><div class="otabs">' +
     t
       .map(
         (t) =>
-          '<button data-st="' + t[0] + '" aria-pressed="' + (JM === t[0] && !KM) + '">' + t[1] + '</button>',
+          '<button data-st="' + t[0] + '" aria-pressed="' + (KM === t[0] && !JM) + '">' + t[1] + '</button>',
       )
       .join('') +
     '</div>';
@@ -35239,7 +35237,7 @@ function SS() {
           '<div class="orow"><span>Check the buzz and notifications</span><span id="natBox"></span></div>'
         : '<p class="rule">Haptics and notifications are in the iPhone app.</p>');
   }
-  if (JM === 'stats' && !KM) {
+  if (KM === 'stats' && !JM) {
     n += MS();
   }
   const o = document.activeElement && document.activeElement.id === 'setQ';
@@ -35247,31 +35245,31 @@ function SS() {
   {
     const t = l('setQ'),
       e = () => {
-        const t = KM.toLowerCase().trim().split(/\s+/);
+        const t = JM.toLowerCase().trim().split(/\s+/);
         let e = 0;
         document.querySelectorAll('#stage .orow, #stage .lkr').forEach((n) => {
           const o = t.every((t) => n.textContent.toLowerCase().includes(t));
           n.hidden = !o;
           e += o;
         });
-        document.documentElement.toggleAttribute('data-find', !!KM);
-        l('setN').textContent = KM && !e ? 'Nothing by that name.' : '';
+        document.documentElement.toggleAttribute('data-find', !!JM);
+        l('setN').textContent = JM && !e ? 'Nothing by that name.' : '';
       };
     t.insertAdjacentHTML('afterend', '<p class="rule" id="setN"></p>');
     t.oninput = () => {
-      const n = !!KM;
-      KM = t.value;
-      if (n !== !!KM) {
+      const n = !!JM;
+      JM = t.value;
+      if (n !== !!JM) {
         SS();
-      } else if (KM) {
+      } else if (JM) {
         e();
       }
     };
     if (o) {
       t.focus();
-      t.setSelectionRange(KM.length, KM.length);
+      t.setSelectionRange(JM.length, JM.length);
     }
-    if (KM) {
+    if (JM) {
       e();
     } else {
       document.documentElement.toggleAttribute('data-find', false);
@@ -35280,8 +35278,8 @@ function SS() {
   document.querySelectorAll('[data-st]').forEach(
     (t) =>
       (t.onclick = () => {
-        JM = t.dataset.st;
-        KM = '';
+        KM = t.dataset.st;
+        JM = '';
         mM();
       }),
   );
@@ -35290,10 +35288,10 @@ function SS() {
       (t.onclick = () => {
         vS(t.dataset.o, JSON.parse(t.dataset.v));
         if (t.dataset.o.startsWith('hd.')) {
-          KT(t.dataset.o);
+          JT(t.dataset.o);
         }
         gS();
-        PM(true);
+        BM(true);
         mM();
         if (t.dataset.o === 'vol' || t.dataset.o === 'snd') {
           tT();
@@ -35305,11 +35303,11 @@ function SS() {
   );
   if (l('ntPrev')) {
     l('ntPrev').textContent =
-      'Your capital: ' + Pt(ne()) + '   ·   1.23e15 → ' + Et(1234e12) + '   ·   4.56e42 → ' + Et(4567e39);
+      'Your capital: ' + Bt(ne()) + '   ·   1.23e15 → ' + Et(1234e12) + '   ·   4.56e42 → ' + Et(4567e39);
   }
   if (l('saveNow')) {
     l('saveNow').onclick = () => {
-      PM(true);
+      BM(true);
       l('toast').textContent = 'Saved.';
     };
   }
@@ -35347,10 +35345,10 @@ function SS() {
       }
       const e = JSON.parse(localStorage.getItem('bestresponse.beforenight'));
       e.ts = e.tHi = Date.now();
-      if (BM(e, false)) {
+      if (PM(e, false)) {
         $h = '';
         ld = null;
-        PM(true);
+        BM(true);
         b = 'a';
         mM();
         l('toast').textContent = 'Back to your old save.';
@@ -35360,7 +35358,7 @@ function SS() {
   if (l('cfOff')) {
     l('cfOff').onclick = () => {
       Object.keys(c.opt.cf).forEach((t) => (c.opt.cf[t] = false));
-      PM(true);
+      BM(true);
       mM();
     };
   }
@@ -35375,8 +35373,8 @@ function SS() {
         lks: c.opt.lks,
       });
       gS();
-      JT();
-      PM(true);
+      KT();
+      BM(true);
       mM();
       l('toast').textContent = 'Settings are back to how they came.';
     };
