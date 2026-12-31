@@ -23516,7 +23516,22 @@ const mw = {
     },
   },
   pa: {
-    N: ['pond', 'bench', 'swings', 'ices'],
+    flower(t) {
+      const e = (this.fl = this.fl || {});
+      if (e[t]) {
+        return e[t];
+      }
+      const n = (e[t] = document.createElement('canvas')),
+        o = ew;
+      n.width = n.height = 48;
+      ew = n.getContext('2d');
+      for (let e = 0; e < 5; e++) {
+        aw(24 + Math.cos((e * nw) / 5) * 14, 24 + Math.sin((e * nw) / 5) * 14, 8.7, t);
+      }
+      aw(24, 24, 7, '#f7e08a');
+      ew = o;
+      return n;
+    },
     init() {
       const t = c.inn.r.pa.x,
         e = {
@@ -23657,10 +23672,7 @@ const mw = {
           const s = 3.6 * t.fl[e],
             a = uw[(e * 13 + Math.floor(e / 36) * 5) % 6],
             i = n + 5 + ((e * 5) % 5) - 2;
-          for (let t = 0; t < 5; t++) {
-            aw(i + Math.cos((t * nw) / 5) * s, o + 5 + Math.sin((t * nw) / 5) * s, s * 0.62, a);
-          }
-          aw(i, o + 5, s * 0.5, '#f7e08a');
+          ew.drawImage(this.flower(a), i - s * 1.7, o + 5 - s * 1.7, s * 3.4, s * 3.4);
         }
       }
       if (t.h >= 0) {
@@ -36777,7 +36789,7 @@ function PS() {
   ];
   const e = (t) => oT || nT === t;
   let n =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 31 C · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 31 D · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Pv()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
