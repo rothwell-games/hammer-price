@@ -3769,7 +3769,7 @@
       .ing .lk { opacity: 0.5; border-style: dashed; }
       .inr .run { background: var(--accent); }
       .incv { margin: 7px 0 0; border: 1.5px solid color-mix(in srgb, var(--k) 45%, var(--line)); border-radius: 13px; overflow: hidden; aspect-ratio: 3 / 2; background: #15130f; }
-      .incv canvas { width: 100%; height: 100%; display: block; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; cursor: pointer; }
+      .incv canvas { width: 100%; height: 100%; display: block; touch-action: none; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; cursor: pointer; }
       .incv canvas.tap { touch-action: pan-y; }
       .intn { margin: 0 2px 8px; font: 500 13px/1.35 var(--body); color: var(--mute); } .intn b { color: var(--good); }
       .indo { margin: 6px 2px 8px; font: 500 13.5px/1.35 var(--body); color: var(--ink); text-align: center; }
@@ -22293,7 +22293,7 @@ const eg = ['mi', 'mk', 'ho', 'pa', 'sh', 'fa', 'cl', 'li', 'st', 'th', 'hl', 'a
       fw: 'Parts keep it going',
       g: 1e22,
       hp: 'Clock keeper',
-      do: 'Tap a number and the hand goes and gets it. They keep doubling until they glow, so wait for the big ones.',
+      do: 'Tap a number and the hand goes and gets it. They keep doubling until they glow. Tap the middle over and over to speed it all up.',
       up: [
         ['a', 'More gears', 'more ticks', 14, 1.16],
         ['b', 'Heavier weights', 'ticks ×1.7', 260, 8.4, 0, 1.7],
@@ -22303,6 +22303,7 @@ const eg = ['mi', 'mk', 'ho', 'pa', 'sh', 'fa', 'cl', 'li', 'st', 'th', 'hl', 'a
         'Every number doubles again and again until it’s full. Then it glows and stops. Blue ones fill up fast but stop at 16, green ones stop at 64, and red ones are slow but get to 256.',
         'Tap one and the hand goes there the short way round and collects it. A new one starts growing in its place.',
         'Moving uses up the spring, one bit for every hour the hand passes. It winds itself back up.',
+        'Tap the wheel in the middle as fast as you want. Every tap makes the numbers grow and fills up some of the spring.',
         'So wait for them to glow, and get the ones close to the hand.',
         'Everything you collect winds the clock, and while it’s wound every other building runs faster.',
         'Your clock keeper never lets it stop, but he only winds it halfway. Halfway still counts.',
@@ -24427,6 +24428,8 @@ const ww = {
       });
       t.s = Math.min(12, t.s + e * 1.2);
       t.no = Math.max(0, t.no - e);
+      t.g = (t.g || 0) + ((t.gt || 0) - (t.g || 0)) * Math.min(1, e * 16);
+      t.pu = Math.max(0, (t.pu || 0) - e * 5);
       if (t.to < 0) {
         return;
       }
@@ -24490,8 +24493,22 @@ const ww = {
       rw(122, 120, 107, '#f7f1de');
       const [i, r] = this.xy(t.a, 60);
       lw('#2c2b3a', 6, 122, 120, i, r);
-      rw(122, 120, 9, '#c0564a');
       rw(i, r, 6, '#c0564a');
+      const l = 25 + (t.pu || 0) * 4;
+      for (let e = 0; e < 10; e++) {
+        const o = (t.g || 0) + (e * sw) / 10;
+        lw(
+          '#c0564a',
+          9,
+          122 + Math.cos(o) * l * 0.7,
+          120 + Math.sin(o) * l * 0.7,
+          122 + Math.cos(o) * (l + 4),
+          120 + Math.sin(o) * (l + 4),
+        );
+      }
+      rw(122, 120, l, '#c0564a');
+      rw(122, 120, l - 5, '#d8705f');
+      cw('TAP', 122, 121, 14, '#fff', 'center', 700);
       t.H.forEach((o, n) => {
         const [s, a] = this.xy(n),
           [, i, r] = this.K[o.k],
@@ -24524,14 +24541,14 @@ const ww = {
       for (let e = 0; e < 12; e++) {
         iw(238 + e * 9.6, 169, 7.6, 15, 2, e < Math.floor(t.s + 1e-6) ? '#ffe08a' : 'rgba(255,255,255,.17)');
       }
-      const l = Math.max(0, Yg());
+      const c = Math.max(0, Yg());
       cw('Clock wound', 238, 201, 12, '#e6e3f2', 'left', 600);
       iw(238, 210, 113, 7, 3, 'rgba(255,255,255,.17)');
-      if (l > 0.02) {
-        iw(238, 210, 113 * Math.min(1, l), 7, 3, '#86d79b');
+      if (c > 0.02) {
+        iw(238, 210, 113 * Math.min(1, c), 7, 3, '#86d79b');
       }
       cw(
-        l > 0 ? 'other buildings ×' + Ng().cl.toFixed(1) : 'other buildings ×1',
+        c > 0 ? 'other buildings ×' + Ng().cl.toFixed(1) : 'other buildings ×1',
         238,
         228,
         12,
@@ -24541,21 +24558,35 @@ const ww = {
       );
     },
     down(t, e, o) {
-      if (t.to >= 0 || Math.hypot(e - 122, o - 120) > 122) {
+      const n = Math.hypot(e - 122, o - 120);
+      if (n < 58) {
+        t.H.forEach((t) => {
+          const e = this.val(t);
+          t.t += 0.35;
+          if (this.val(t) > e) {
+            t.b = 1;
+          }
+        });
+        t.s = Math.min(12, t.s + 0.42);
+        t.gt = (t.gt || 0) + sw / 10;
+        t.pu = 1;
+        return Tw('tick');
+      }
+      if (t.to >= 0 || n > 122) {
         return;
       }
-      const n = t.H.map((t, n) => [Math.hypot(this.xy(n)[0] - e, this.xy(n)[1] - o), n]).sort(
+      const s = t.H.map((t, n) => [Math.hypot(this.xy(n)[0] - e, this.xy(n)[1] - o), n]).sort(
         (t, e) => t[0] - e[0],
       )[0];
-      if (n[0] > 34) {
+      if (s[0] > 34) {
         return;
       }
-      const s = n[1] === t.p ? 0 : this.far(t.p, n[1]);
-      if (s > Math.floor(t.s + 1e-6)) {
+      const a = s[1] === t.p ? 0 : this.far(t.p, s[1]);
+      if (a > Math.floor(t.s + 1e-6)) {
         return void (t.no = 1.3);
       }
-      t.s -= s;
-      t.to = n[1];
+      t.s -= a;
+      t.to = s[1];
       Tw('tick');
     },
   },
@@ -26469,7 +26500,7 @@ const Ow = {
     ],
   },
   cl: {
-    v: 2,
+    v: 3,
     set(t) {
       t.H = [
         [0, 1],
@@ -26515,6 +26546,18 @@ const Ow = {
           yield* t.wait(2);
           yield* t.tap(...o.xy(6));
           yield* t.wait(2);
+        },
+      },
+      {
+        t: 'Don’t want to wait? Tap the wheel in the middle over and over. Every tap makes all the numbers grow and fills up the spring.',
+        live: 1,
+        set: (t) => ((t.s = 2), t.H.forEach((t) => (t.t *= 0.4))),
+        *go(t) {
+          yield* t.to(122, 128, 0.7);
+          for (let e = 0; e < 18; e++) {
+            yield* t.tap(122, 128, 0.05);
+          }
+          yield* t.wait(1.5);
         },
       },
       {
@@ -27201,13 +27244,13 @@ function Dw() {
         a.id = 0;
       }
     },
-    *tap(t, e) {
-      yield* a.to(t, e, 0.6);
-      yield* a.wait(0.15);
+    *tap(t, e, o) {
+      yield* a.to(t, e, o || 0.6);
+      yield* a.wait(o || 0.15);
       a.on = 1;
       a.tp = 0;
       s('down', [t, e]);
-      yield* a.wait(0.16);
+      yield* a.wait(o || 0.16);
       s('up', []);
       a.on = 0;
     },
@@ -38365,7 +38408,7 @@ function tq() {
   ];
   const e = (t) => ST || TT === t;
   let o =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 31 J · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 31 K · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !tv()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
