@@ -27192,7 +27192,7 @@ function Dw(t) {
   };
   Ww();
   by();
-  requestAnimationFrame(Fw);
+  setTimeout(Fw, 260);
 }
 
 function Fw() {
@@ -27203,7 +27203,10 @@ function Fw() {
   const e = t.getBoundingClientRect(),
     o = e.bottom + 40 - innerHeight;
   if (o > 0) {
-    window.scrollBy(0, o);
+    window.scrollBy({
+      top: o,
+      behavior: _T() ? 'auto' : 'smooth',
+    });
   }
 }
 
@@ -38430,7 +38433,7 @@ function oq() {
   ];
   const e = (t) => ET || qT === t;
   let o =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 31 H · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Dec 31 I · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !ov()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
