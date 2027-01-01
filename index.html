@@ -21099,7 +21099,7 @@ function rm() {
         '">max</button></div>',
     ).join('') +
     (e
-      ? '<div class="stin"><b>Next: ' +
+      ? '<div class="stin" style="margin-top:12px"><b>Next: ' +
         e.l[0] +
         '</b><span>, in the ' +
         Nb[e.t].n +
@@ -21108,7 +21108,9 @@ function rm() {
       : '') +
     '<details class="guide"><summary>How crowns work</summary><ol><li><b>Your whole game pays you now.</b> Count the zeros in your ' +
     Bb.map((t, e) => t[1].toLowerCase() + ' (' + s[e] + ')').join(', your ') +
-    '. Multiply the three and that’s your income.</li><li><b>Everything else runs itself.</b> The House, the City and your buildings are done. You can still visit them, but you never have to.</li><li><b>Boosts</b> push one of the three up. You can keep buying them for ever. The cheapest one usually isn’t the best one, so look at the green line.</li><li><b>Buy</b> is where the big ones are. Own all six in the State and the Country opens, and so on up to the Laws. Then you can write your own equation.</li></ol></details>'
+    '. Multiply the three, divide by 3.6 million' +
+    (Tb('cr') ? ', then ' + Ob(Tb('cr')) + ' from the places you own' : '') +
+    '. That’s what you earn a second.</li><li><b>Everything else runs itself.</b> The House, the City and your buildings are done. You can still visit them, but you never have to.</li><li><b>Boosts</b> push one of the three up. You can keep buying them for ever. The cheapest one usually isn’t the best one, so look at the green line.</li><li><b>Buy</b> is where the big ones are. Own all six in the State and the Country opens, and so on up to the Laws. Then you can write your own equation.</li></ol></details>'
   );
 }
 
@@ -40288,7 +40290,7 @@ function vL() {
   ];
   const e = (t) => VS || GS === t;
   let n =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 G · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 H · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !vk()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
