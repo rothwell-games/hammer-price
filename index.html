@@ -21236,53 +21236,53 @@ const Gp = (t, e) => t.map((t) => [t[0], 0, [e[t[1]]]]),
       n: 'World',
       it: 'regions',
       g: Zp.world,
-      pb: 1.25,
+      pb: 1.5,
       pr: [
-        79e51, 19e53, 42e54, 87e55, 17e57, 34e58, 6.7e60, 14e61, 34e62, 76e63, 17e65, 47e66, 2e69, 9.1e70,
-        35e71, 14e73, 69e74, 31e76, 1e79, 3.8e80, 15e81, 59e82, 2e85,
+        79e51, 19e53, 42e54, 45e58, 35e62, 23e66, 19e70, 13e74, 9e78, 62e81, 56e85, 7.3e90, 14e94, 23e98,
+        25e102, 25e106, 43e110, 39e114, 31e118, 1e123, 33e125, 48e128, 48e131,
       ],
       dn: [
         ['bs', 1],
         ['cr', 0.69897],
       ],
       L: Gp(Zp.world, [
-        ['mp', 0.20412],
-        ['mg', 0.24304],
-        ['mf', 0.17609],
-        ['cr', 0.30103],
+        ['mp', 0.69897],
+        ['mg', 0.77815],
+        ['mf', 0.60206],
+        ['cr', 0.90309],
       ]),
     },
     {
       n: 'Universe',
       it: 'worlds',
-      pr: [3.8e90, 21e93, 1e97, 14e98, 14e100, 44e101, 31e103, 18e105, 42e106, 71e107],
+      pr: [31e140, 31e154, 57e163, 44e171, 26e178, 14e185, 2e192, 79e196, 1e204, 87e207],
       dn: [
         ['bs', 1],
         ['cr', 1],
       ],
       L: [
-        ['Mercury', 0, [['mp', 0.30103]]],
-        ['Venus', 0, [['cr', 0.47712]]],
-        ['The Moon', 0, [['mg', 0.30103]]],
-        ['Mars', 0, [['mf', 0.39794]]],
-        ['Jupiter', 0, [['cr', 0.69897]]],
-        ['Saturn', 0, [['mg', 0.60206]]],
-        ['Uranus', 0, [['mp', 0.47712]]],
-        ['Neptune', 0, [['mf', 0.47712]]],
-        ['Pluto', 0, [['cr', 0.39794]]],
-        ['The Sun', 0, [['cr', 1]]],
+        ['Mercury', 0, [['mp', 1.301]]],
+        ['Venus', 0, [['cr', 1.699]]],
+        ['The Moon', 0, [['mg', 1.4771]]],
+        ['Mars', 0, [['mf', 1.699]]],
+        ['Jupiter', 0, [['cr', 2.699]]],
+        ['Saturn', 0, [['mg', 2]]],
+        ['Uranus', 0, [['mp', 2]]],
+        ['Neptune', 0, [['mf', 2.301]]],
+        ['Pluto', 0, [['cr', 1.699]]],
+        ['The Sun', 0, [['cr', 4]]],
       ],
     },
     {
       n: 'Laws',
       it: 'laws',
       L: [
-        ['Growth', 12e112, [['cr', 0.4771213]], '^', 'Powers for your equation: 2, 3 or e'],
-        ['Chance', 71e114, [['mf', 0.60206]], '+', '+ for your equation'],
-        ['Mirrors', 15e116, [['mg', 0.60206]], '-/', '− and ÷ for your equation'],
-        ['Walls', 4e118, [['mp', 0.60206]], '()', 'Brackets for your equation'],
-        ['Counting', 55e118, [['cr', 0.69897]], '1234567890', 'Numbers for your equation'],
-        ['Time', 6.5e120, [['cr', 1]], '', 'Three more letters fit in your equation'],
+        ['Growth', 35e216, [['cr', 2]], '^', 'Powers for your equation: 2, 3 or e'],
+        ['Chance', 21e223, [['mf', 2.30103]], '+', '+ for your equation'],
+        ['Mirrors', 14e231, [['mg', 2.4771213]], '-/', '− and ÷ for your equation'],
+        ['Walls', 3.7e240, [['mp', 2.69897]], '()', 'Brackets for your equation'],
+        ['Counting', 48e248, [['cr', 3]], '1234567890', 'Numbers for your equation'],
+        ['Time', 44e258, [['cr', 4]], '', 'Three more letters fit in your equation'],
       ],
     },
   ],
@@ -21364,7 +21364,7 @@ function Lm(t) {
 const rm = (t) => {
   const e = Lm(t) / Dp();
   return e >= 2
-    ? 'income ×' + (e < 10 ? e.toFixed(1) : Math.round(e))
+    ? 'income ×' + (e < 10 ? e.toFixed(1).replace('.0', '') : Math.round(e).toLocaleString('en-US'))
     : 'income +' + (e < 1.1 ? (100 * (e - 1)).toFixed(1) : Math.round(100 * (e - 1))) + '%';
 };
 
@@ -21422,7 +21422,7 @@ function hm(t, e) {
 const dm = () => (l.wd.et == null ? qv : l.wd.et),
   um = () => !!(l && l.wd && l.wd.o.Growth),
   fm = () => 7 + (l.wd.o.Time ? 3 : 0) + (l.wd.rm || 0),
-  pm = () => 195e119 * Math.pow(40, l.wd.rm || 0),
+  pm = () => 1.32e260 * Math.pow(40, l.wd.rm || 0),
   mm = () => 'abqesmp*' + Vp[4].L.reduce((t, e) => t + (l.wd.o[e[0]] ? e[3] : ''), ''),
   bm = (t) => t.split('').filter((t) => 'abqesmp'.includes(t)).length;
 
@@ -21856,7 +21856,7 @@ function Em() {
     qm(n, e) +
     '<details class="guide"><summary>How crowns work</summary><ol><li><b>Your whole game pays you now.</b> Count the zeros in your florins (the most you’ve ever had), pounds and guineas (all you’ve ever earned). Multiply the three, divide by 3.6 million' +
     (Rp('cr') ? ', then ' + tm(Rp('cr')) + ' from everything you’ve bought' : '') +
-    '. That’s what you earn a second, even when you’re away.</li><li><b>Boosts first.</b> They’re cheap, and every tenth one of each doubles all your crowns. That’s how the big prices get small.</li><li><b>Then buy the map.</b> Pick whichever you like, because the next one costs the same wherever it is. The colour tells you what it multiplies. Crowns are the strongest, then guineas, pounds and florins.</li><li><b>Go for ones that touch.</b> Every pair of states next to each other makes all your crowns 10% bigger, and every pair of regions 25%.</li><li><b>Own a whole map</b> and every boost counts for more, even the ones you’ve got. The last place always goes to auction.</li><li><b>Everything else runs itself.</b> You can visit the House, the City and your buildings, but you never have to.</li></ol></details>'
+    '. That’s what you earn a second, even when you’re away.</li><li><b>Boosts first.</b> They’re cheap, and every tenth one of each doubles all your crowns. That’s how the big prices get small.</li><li><b>Then buy the map.</b> Pick whichever you like, because the next one costs the same wherever it is. The colour tells you what it multiplies. Crowns are the strongest, then guineas, pounds and florins.</li><li><b>Go for ones that touch.</b> Every pair of states next to each other makes all your crowns 10% bigger, and every pair of regions 50%.</li><li><b>Own a whole map</b> and every boost counts for more, even the ones you’ve got. The last place always goes to auction.</li><li><b>Everything else runs itself.</b> You can visit the House, the City and your buildings, but you never have to.</li></ol></details>'
   );
 }
 
@@ -41083,7 +41083,7 @@ function _q() {
   ];
   const e = (t) => yS || wS === t;
   let n =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 L · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 M · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Yv()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
