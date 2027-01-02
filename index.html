@@ -21278,8 +21278,8 @@ const tm = (t, e) => t.map((t) => [t[0], 0, [e[t[1]]]]),
       g: $p.world,
       pb: 1.5,
       pr: [
-        79e51, 19e53, 42e54, 45e58, 35e62, 23e66, 19e70, 13e74, 9e78, 62e81, 56e85, 7.3e90, 14e94, 23e98,
-        25e102, 25e106, 43e110, 39e114, 31e118, 1e123, 33e125, 48e128, 48e131,
+        79e51, 19e53, 42e54, 45e58, 35e62, 23e66, 19e70, 13e74, 9e78, 83e82, 1.3e90, 41e96, 18e104, 54e110,
+        78e115, 8e120, 14e124, 12e128, 98e131, 33e135, 1e140, 15e142, 15e145,
       ],
       dn: [
         ['bs', 1],
@@ -21295,7 +21295,7 @@ const tm = (t, e) => t.map((t) => [t[0], 0, [e[t[1]]]]),
     {
       n: 'Universe',
       it: 'worlds',
-      pr: [31e140, 31e154, 57e163, 44e171, 26e178, 14e185, 2e192, 79e196, 1e204, 87e207],
+      pr: [98e153, 98e167, 18e177, 14e185, 82e191, 44e198, 63e204, 25e210, 32e216, 28e221],
       dn: [
         ['bs', 1],
         ['cr', 1],
@@ -21317,12 +21317,12 @@ const tm = (t, e) => t.map((t) => [t[0], 0, [e[t[1]]]]),
       n: 'Laws',
       it: 'laws',
       L: [
-        ['Growth', 35e216, [['cr', 2]], '^', 'Powers for your equation: 2, 3 or e'],
-        ['Chance', 21e223, [['mf', 2.30103]], '+', '+ for your equation'],
-        ['Mirrors', 14e231, [['mg', 2.4771213]], '-/', '− and ÷ for your equation'],
-        ['Walls', 3.7e240, [['mp', 2.69897]], '()', 'Brackets for your equation'],
-        ['Counting', 48e248, [['cr', 3]], '1234567890', 'Numbers for your equation'],
-        ['Time', 44e258, [['cr', 4]], '', 'Three more letters fit in your equation'],
+        ['Growth', 11e230, [['cr', 2]], '^', 'Powers for your equation: 2, 3 or e'],
+        ['Chance', 66e236, [['mf', 2.30103]], '+', '+ for your equation'],
+        ['Mirrors', 44e244, [['mg', 2.4771213]], '-/', '− and ÷ for your equation'],
+        ['Walls', 12e253, [['mp', 2.69897]], '()', 'Brackets for your equation'],
+        ['Counting', 15e262, [['cr', 3]], '1234567890', 'Numbers for your equation'],
+        ['Time', 14e272, [['cr', 4]], '', 'Three more letters fit in your equation'],
       ],
     },
   ],
@@ -21462,7 +21462,7 @@ function ym(t, e) {
 const vm = () => (l.wd.et == null ? Hv : l.wd.et),
   km = () => !!(l && l.wd && l.wd.o.Growth),
   Mm = () => 7 + (l.wd.o.Time ? 3 : 0) + (l.wd.rm || 0),
-  xm = () => 1.32e260 * Math.pow(40, l.wd.rm || 0),
+  xm = () => 42e272 * Math.pow(40, l.wd.rm || 0),
   Tm = () => 'abqesmp*' + em[4].L.reduce((t, e) => t + (l.wd.o[e[0]] ? e[3] : ''), ''),
   Sm = (t) => t.split('').filter((t) => 'abqesmp'.includes(t)).length;
 
@@ -41196,7 +41196,7 @@ function rE() {
   ];
   const e = (t) => BS || NS === t;
   let n =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 P · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 Q · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Jv()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
