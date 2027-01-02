@@ -4904,13 +4904,15 @@ function Ct(t) {
 }
 
 const At = (t) => {
-  if (t >= 1e12) {
+  const e = Math.floor(Math.log10(t) / 3 + 1e-12),
+    n = ['', 'K', 'M', 'B', 'T', 'Qa', 'Qi', 'Sx', 'Sp', 'Oc', 'No', 'Dc'];
+  if (e >= n.length) {
     return '1e(' + Nt(Math.log10(t)) + ')';
   }
-  const e = t >= 1e9 ? [1e9, 'B'] : t >= 1e6 ? [1e6, 'M'] : [1e3, 'K'],
-    n = t / e[0],
-    o = n < 10 ? 100 : n < 100 ? 10 : 1;
-  return '1e' + (Math.floor(n * o) / o).toFixed(n < 10 ? 2 : n < 100 ? 1 : 0) + e[1];
+  const o = [Math.pow(1e3, e), n[e]],
+    s = t / o[0],
+    a = s < 10 ? 100 : s < 100 ? 10 : 1;
+  return '1e' + (Math.floor(s * a) / a).toFixed(s < 10 ? 2 : s < 100 ? 1 : 0) + o[1];
 };
 
 const Pt = (t) => (t >= 1e5 ? At(t) : Nt(t));
@@ -21949,7 +21951,7 @@ function Fm() {
   let o = 0;
   Up().forEach((e, s) => {
     const a = Lm(s);
-    r('wz' + s).textContent = e >= 1e6 ? (e < 1e12 ? yo(e) : Ct(e)) : Math.floor(e).toLocaleString('en-US');
+    r('wz' + s).textContent = e >= 1e6 ? At(e).slice(2) : Math.floor(e).toLocaleString('en-US');
     r('wu' + s).textContent = mm(
       [[am[s][0], am[s][3] * n]].concat((t.b[s] + 1) % im ? [] : [['cr', Math.log10(2)]]),
     ).replace('income ', '');
@@ -41176,7 +41178,7 @@ function LE() {
   ];
   const e = (t) => NS || PS === t;
   let n =
-    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 N · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
+    '<h2 id="setH">Settings</h2><p class="rule ver">Version Jan 1 O · <a href="https://rothwell-games.github.io/hammer-price/privacy.html" target="_blank" rel="noopener">Privacy and support</a></p>' +
     (localStorage.getItem('bestresponse.beforenight') && !Kv()
       ? '<button class="passb" id="ntBk">Go back to my save from before this update</button>'
       : '') +
